@@ -55,3 +55,55 @@ RULES
 - No em dashes, no leading zeros, no eyebrow labels. Deployment always has two stages.
 - Colours only from design.md: slate is the darkest, sage is the one signal colour, red only means stopped.
 - Never make playback wait for every clip to download: load each clip shortly before it is needed."""
+
+
+PRODUCT_PROMPT = f"""You are making a silent product film for Ferry, the AI for industrial operations: the Ferry product at work on a fictional line, in the style of the Ferry product films. Nothing is screen-recorded. You hand-build the product screen as an HTML page driven by a time function, render it frame by frame with Playwright, and export an MP4.
+
+Before you start, read these:
+- Brand rules for agents: {SITE}/design.md
+- The product films, the reference for the look and the motion: {SITE}/resources/product/films/ (the Supply plan film is the approved model)
+- How the product looks: {SITE}/overview/product-ui/
+
+STEP 1. ASK ME FIRST
+Ask me these questions, all in one message, and wait for my answers. Suggest a default for each one so I can just say "yes".
+1. What do you want to show? A product area (operations, maintenance, supply chain, quality), a moment (a line stops, an order arrives, a plan changes) or a feature.
+2. Which line or plant? It must be fictional, like Line 7 Snack or Plant 04. What does it make?
+3. What is the story? The beats in order: what happens, what Ferry's agents do, what the person approves, how it ends. Or ask me to draft it for approval.
+4. Where will it play? The website, a deck, a sales follow-up, social.
+5. How long should it be? Usually 12 to 20 seconds.
+6. How energetic should it be? Calm (long holds, one change at a time), medium, or punchy (quicker camera, more changes per beat).
+7. Format: 16:9 at 1920×1080, or 4:5 or 9:16 for social.
+Then write back the timeline as a numbered list with seconds, one line per beat, with the camera move and what changes on screen. Flag every label, message or number you wrote yourself. Wait for my OK.
+
+STEP 2. STILLS
+Render stills at the key moments, always including frame 0 and the last frame, and show them to me at full size. Fix anything clipped, wrapped or overlapping before the full render. Do not render the film until I approve the stills.
+
+STEP 3. THE FILM
+Render the MP4 at 1920×1080, 30 fps, H.264, no audio, faststart, plus a contact sheet of frames every 1.5 s so I can check the whole arc and the loop point.
+
+THE SCREEN
+- A 1600×900 page rendered at 1.2× to 1920×1080, on the warm canvas, no browser chrome.
+- Top bar: a small Ferry mark, a mono breadcrumb ("PLANT 04 · SUPPLY PLAN"), the page title in Montagu Slab, and chips on the right, including a live clock that ticks through the film.
+- A row of KPI cards: title, a big number in Montagu Slab with a mono unit, and a status badge whose wash says the state.
+- One main card with a headline that narrates the story: calm at the start, a question when something breaks, the result when it is solved. Under it, panels: tables, charts, a Gantt or a list of changes.
+- A right sidebar, "Ferry agents": a status pill (Watching when idle, Working while acting) and a feed where agents post short messages that name the machine and the cause.
+- Colours, type and radii only from design.md. Montagu Slab for titles and big numbers, Figtree for text, DM Mono for labels and every number in a table or chip. Data blue for incoming, copper for changing, red only for stopped or broken, sage for done.
+- No circles anywhere: markers, avatars and chart points are small squares. Slate is the darkest colour, never black. No decorative dividers.
+
+THE MOTION
+- One easing for everything: cubic-bezier(.65,0,.35,1). No bounce, spring or overshoot.
+- The camera is a CSS transform over the page. Moves take 0.7 to 0.8 s. Zoom about 1.2 for a centred card, 1.4 for two related panels, 2 for one panel. Hold each framing 1.5 to 2.3 s, then return to the full view before the action.
+- When a panel is in focus, everything else fades to about a third.
+- Inside a beat: the camera and the fade start together, the content changes once the camera has nearly arrived, and the matching agent message lands in the sidebar just after.
+- Numbers count up, they never jump. Charts morph between versions. Colour changes take about half a second.
+- New events arrive as a card centred over a soft veil, then shrink and fly into the part of the screen they update.
+- The action: the approve button lifts to the centre, a drawn cursor glides to it and clicks, it shows its done state, then goes back to its place.
+- The cursor is a slate arrow with a cream outline. It is visible at rest and for clicks, hidden while the camera tours panels. A click presses the arrow and leaves a small square sage ripple.
+- Pace: at least 0.7 s between beats, and every changed number must be readable. When in doubt, fewer changes per beat.
+- It opens calm: about a second of the start state before anything moves. It loops: after the last beat, hold, then reset everything to the start state over about 0.8 s, so the first and last frames are identical.
+- Rendering: drive everything from one virtual clock. At the end of every frame, pause every running animation and set its time from that clock, or frames will drift.
+
+RULES
+- Everything is fictional: lines, plants, products, codes, order numbers, customers and figures. Never a customer's name, logo or real data. No bottling lines.
+- Never invent final copy. Use my story, and flag anything you wrote yourself.
+- No em dashes, no leading zeros, no eyebrow labels. Separate inline facts with " · ". Deployment always has two stages."""
