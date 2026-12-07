@@ -1,19 +1,146 @@
 # Ferry brand guide
 
-> The brand guide for Ferry, the applied AI laboratory for industrial operations: logo, colour, type, illustration, photography, components and writing rules.
+> The brand guide for Ferry, the applied AI laboratory for industrial operations: logo, colour, type, illustration, motion, components, templates and writing rules, with every file to download.
 
-Start with https://brand.deployferry.io/design.md. Put ferry.css in any HTML you make and use only its classes and tokens. Every file is listed with its URL in https://brand.deployferry.io/catalog.json.
+Start with https://brand.deployferry.io/design.md. Build with https://brand.deployferry.io/ferry.css and https://brand.deployferry.io/ferry.js. Every file is listed with its URL, size and format in https://brand.deployferry.io/catalog.json.
 
-## Rules
-- https://brand.deployferry.io/design.md: brand, priority order, set up, assets, colour, type, shape, components, writing
-- https://brand.deployferry.io/ferry.css: semantic colour tokens for light and dark (.ferry, .ferry.dark, .ferry.system, .on-ink), type classes, button, badge, card, lift
+## Kit
 
-## Assets
-- https://brand.deployferry.io/assets/logo/: ferry-logo-{dark,light,green}.svg/.png, ferry-mark-{dark,light,green}.svg
-- https://brand.deployferry.io/assets/icons/: ferry-icon-{alarm,cursor,document,gauge,lock}.webp
-- https://brand.deployferry.io/assets/illustrations/: ferry-illustration-cutaway-01..11, cutaway-11-a/b/c (build sequence), exploded-01..04
-- https://brand.deployferry.io/assets/photography/: ferry-photography-in-motion-01..04 (.jpg full, -preview.webp)
-- https://brand.deployferry.io/figures/: live HTML figures (rack, cabinet, shredder, survey, multitool)
+- https://brand.deployferry.io/design.md: The whole brand for agents. Read first.
+- https://brand.deployferry.io/ferry.css: Tokens for light and dark, type, every component.
+- https://brand.deployferry.io/ferry.js: Motion, lift, overlays, form controls, charts, toasts.
+- https://brand.deployferry.io/llms.txt: Map of the site.
+- https://brand.deployferry.io/catalog.json: Every file with its URL.
 
-## Guide pages (https://brand.deployferry.io/#name)
-home, rationale, logo, colour, type, iconography, voice, illustration, photography, figures, templates, components, agents
+## Files
+
+- https://brand.deployferry.io/assets/logo/: Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.
+- https://brand.deployferry.io/assets/favicon/: Favicons and the Apple touch icon.
+- https://brand.deployferry.io/assets/icons/: Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.
+- https://brand.deployferry.io/assets/illustrations/: Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.
+- https://brand.deployferry.io/assets/photography/: Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.
+- https://brand.deployferry.io/assets/product/: Product stills of Ferry for Operations (fictional Line 82 data).
+- https://brand.deployferry.io/assets/social/: Share image, 1200×630.
+- https://brand.deployferry.io/assets/templates/: Slide and page previews of the templates.
+- https://brand.deployferry.io/figures/: Live HTML figures that react to the pointer. Web only, one per screen.
+- https://brand.deployferry.io/media/motion/: Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.
+- https://brand.deployferry.io/media/films/: Product demo films for the website and the line scenarios.
+- https://brand.deployferry.io/media/posters/: Poster frames for every film, 960px JPG.
+- https://brand.deployferry.io/downloads/templates/: PowerPoint templates: decks, case study, LinkedIn post and banner.
+- https://brand.deployferry.io/downloads/fonts/: The three typefaces, zipped. All are also on Google Fonts.
+- https://brand.deployferry.io/downloads/colour/: Colour tokens as CSS, Tailwind and JSON.
+- https://brand.deployferry.io/tools/: Email signature generator.
+- https://brand.deployferry.io/examples/: Standalone example pages built only with ferry.css and ferry.js.
+- https://brand.deployferry.io/components/: One markdown file per component, for agents.
+
+## Start
+
+- [Ferry brand guide](https://brand.deployferry.io/): Everything for making Ferry things.
+- [For agents](https://brand.deployferry.io/agents/): One prompt and a handful of files let any AI tool design and write like Ferry. Everything on this site is also written for machines to read.
+
+## Overview
+
+- [Rationale](https://brand.deployferry.io/overview/rationale/): Why Ferry looks and sounds the way it does. Every rule in this guide comes back to one of these.
+- [Logo](https://brand.deployferry.io/overview/logo/): Two brackets and a boat, beside the lower case wordmark. Use these files; never redraw the logo or take it from a screenshot.
+- [Colour](https://brand.deployferry.io/overview/colour/): Stone is the page, ink is the contrast, sage is the signal. Use the token names; the hex values are for tools that cannot read CSS. Click a value to copy it.
+- [Type](https://brand.deployferry.io/overview/type/): Montagu Slab for headings, Figtree for reading, DM Mono for the small machine parts.
+- [Layout](https://brand.deployferry.io/overview/layout/): The grid, spacing, corners, the one shadow and the field-manual textures.
+- [Iconography](https://brand.deployferry.io/overview/iconography/): Five drawn icons, four interface glyphs and the status dots. Ferry has no icon library on purpose.
+- [Illustration](https://brand.deployferry.io/overview/illustration/): Isometric technical drawings in the style of a service manual: warm white faces, taupe and ink shade, one part in sage.
+- [Photography](https://brand.deployferry.io/overview/photography/): Working plants with the people who run them, caught in motion.
+- [Motion](https://brand.deployferry.io/overview/motion/): Rise once on one long ease, lift on hover, films that show real work. Every preset here runs on ferry.js with the website's timings.
+- [Product UI](https://brand.deployferry.io/overview/product-ui/): How the Ferry product looks in films, decks and mocks: paper panels, mono machine IDs, slab numbers, one red for a stop.
+- [Data visualisation](https://brand.deployferry.io/overview/data-viz/): Charts in the brand series order, with labels, a tooltip and a table view. All of these are the Chart component.
+- [Tone of voice](https://brand.deployferry.io/overview/voice/): Ferry writes like an engineer who has spent time on the floor. Short, concrete, sure.
+
+## Resources
+
+- [Logo files](https://brand.deployferry.io/resources/logos/): Every logo and mark file, with favicons and app icons. SVG for screens, PNG where a tool cannot take SVG.
+- [Fonts](https://brand.deployferry.io/resources/fonts/): Montagu Slab, Figtree and DM Mono, to install or load from Google Fonts.
+- [Colour tokens](https://brand.deployferry.io/resources/colour/): The colours as files: CSS variables, a Tailwind theme and design tokens, plus the full ferry.css and ferry.js.
+- [Illustrations](https://brand.deployferry.io/resources/illustrations/): Every isometric drawing, at full size and as a screen preview.
+- [Icons](https://brand.deployferry.io/resources/icons/): The five drawn icons. Interface glyphs are characters, on the Iconography page.
+- [Photography](https://brand.deployferry.io/resources/photography/): The In Motion set: real plants, people crossing the frame.
+- [Live figures](https://brand.deployferry.io/resources/figures/): The drawings as live HTML that react to the pointer.
+- [Brand films](https://brand.deployferry.io/resources/motion/): Loops of the drawings at work, for screens, social, stands and the website.
+- [Product films](https://brand.deployferry.io/resources/product/films/): The product at work: six website films and twelve line scenarios, each with a poster frame.
+- [Product stills](https://brand.deployferry.io/resources/product/stills/): Four screens of the product at 3200×1800, for slides and documents.
+- [Social](https://brand.deployferry.io/resources/social/): The share image and the sizes for every post, cover and banner.
+- [Templates](https://brand.deployferry.io/resources/templates/): Start from these instead of a blank file. Every slide is shown; the previews are rendered from the files.
+- [Email signature](https://brand.deployferry.io/resources/email-signature/): Fill in your details, then copy the signature into Gmail, Outlook or Apple Mail.
+
+## Components
+
+- [State rules](https://brand.deployferry.io/components/state-rules/): How rest, hover, focus, selected, invalid and disabled look on every control, so a new control can be drawn the same way. Markdown: https://brand.deployferry.io/components/state-rules.md
+- [Button](https://brand.deployferry.io/components/button/): Starts an action. Square-cornered, with the label in DM Mono capitals. Ported from the website's Button component. Markdown: https://brand.deployferry.io/components/button.md
+- [Button group](https://brand.deployferry.io/components/button-group/): A row of related buttons in one shared border, for switching a view or a range. Markdown: https://brand.deployferry.io/components/button-group.md
+- [Toggle](https://brand.deployferry.io/components/toggle/): A button that stays on or off, such as showing a layer on a chart or pinning a line. Markdown: https://brand.deployferry.io/components/toggle.md
+- [Text link](https://brand.deployferry.io/components/text-link/): Links inside running text, in the mark colour with a 1px underline. Markdown: https://brand.deployferry.io/components/text-link.md
+- [Chip](https://brand.deployferry.io/components/chip/): Filter chips: small mono choices with a dot, used above lists, maps and charts. From the website's FilterChips. Markdown: https://brand.deployferry.io/components/chip.md
+- [Input and field](https://brand.deployferry.io/components/field/): A text input with its label, help and error. The field is the unit: label, control and message, 8px apart. Markdown: https://brand.deployferry.io/components/field.md
+- [Textarea](https://brand.deployferry.io/components/textarea/): Several lines of text, such as a note on a shift handover. Markdown: https://brand.deployferry.io/components/textarea.md
+- [Select](https://brand.deployferry.io/components/select/): One choice from a short fixed list, using the browser's own menu. Markdown: https://brand.deployferry.io/components/select.md
+- [Checkbox](https://brand.deployferry.io/components/checkbox/): On or off for one item, or several items from a list. Markdown: https://brand.deployferry.io/components/checkbox.md
+- [Radio](https://brand.deployferry.io/components/radio/): One choice from a few visible options. Markdown: https://brand.deployferry.io/components/radio.md
+- [Switch](https://brand.deployferry.io/components/switch/): A setting that takes effect at once. Markdown: https://brand.deployferry.io/components/switch.md
+- [Choice cards](https://brand.deployferry.io/components/choice-cards/): Large answers to one question, as the line agent asks the operator. From the product's questionnaire. Markdown: https://brand.deployferry.io/components/choice-cards.md
+- [Slider](https://brand.deployferry.io/components/slider/): A value on a range, where the exact figure matters less than the position. Markdown: https://brand.deployferry.io/components/slider.md
+- [Input OTP](https://brand.deployferry.io/components/input-otp/): A one-time code, one digit per slot. Typing moves on, backspace moves back, and paste fills every slot. Markdown: https://brand.deployferry.io/components/input-otp.md
+- [Combobox](https://brand.deployferry.io/components/combobox/): Pick one or several values from a long list by typing. Markdown: https://brand.deployferry.io/components/combobox.md
+- [Calendar](https://brand.deployferry.io/components/calendar/): A month to pick a day from. Weeks start on Monday; today has a sage dot. Markdown: https://brand.deployferry.io/components/calendar.md
+- [Date picker](https://brand.deployferry.io/components/date-picker/): A field that opens a calendar. It shows "29 Oct 2026" and sends the ISO date. Markdown: https://brand.deployferry.io/components/date-picker.md
+- [Alert](https://brand.deployferry.io/components/alert/): A message in the page about the page: a notice, a success, a warning or an error. Markdown: https://brand.deployferry.io/components/alert.md
+- [Toast](https://brand.deployferry.io/components/toast/): A short note about something that just happened. Bottom right, gone after 5 seconds, paused while hovered. Markdown: https://brand.deployferry.io/components/toast.md
+- [Progress](https://brand.deployferry.io/components/progress/): How far a known job has got. Markdown: https://brand.deployferry.io/components/progress.md
+- [Spinner](https://brand.deployferry.io/components/spinner/): Work of unknown length, under a few seconds. Markdown: https://brand.deployferry.io/components/spinner.md
+- [Skeleton](https://brand.deployferry.io/components/skeleton/): Placeholder blocks in the shape of the content while it loads. Markdown: https://brand.deployferry.io/components/skeleton.md
+- [Empty state](https://brand.deployferry.io/components/empty-state/): What a view shows when there is nothing in it yet, and what to do next. Markdown: https://brand.deployferry.io/components/empty-state.md
+- [Flag](https://brand.deployferry.io/components/flag/): "Copy to come": a loud marker for unfinished copy in drafts. Never ships. Markdown: https://brand.deployferry.io/components/flag.md
+- [Dialog](https://brand.deployferry.io/components/dialog/): Interrupts to ask for a decision or a short form. Also the confirm step before something is lost. Markdown: https://brand.deployferry.io/components/dialog.md
+- [Sheet](https://brand.deployferry.io/components/sheet/): A panel from the right edge for detail or a longer form, while the page stays in view. Markdown: https://brand.deployferry.io/components/sheet.md
+- [Popover](https://brand.deployferry.io/components/popover/): Extra detail or a small form anchored to its trigger. Markdown: https://brand.deployferry.io/components/popover.md
+- [Tooltip](https://brand.deployferry.io/components/tooltip/): A short label for a control that has no visible text, or a definition. Markdown: https://brand.deployferry.io/components/tooltip.md
+- [Dropdown menu](https://brand.deployferry.io/components/dropdown-menu/): A list of actions behind a button. Markdown: https://brand.deployferry.io/components/dropdown-menu.md
+- [Context menu](https://brand.deployferry.io/components/context-menu/): The same menu on a right-click, for power users on dense views. Markdown: https://brand.deployferry.io/components/context-menu.md
+- [Command palette](https://brand.deployferry.io/components/command/): Search and jump with the keyboard. Ctrl K or ⌘K. This guide's search is this component. Markdown: https://brand.deployferry.io/components/command.md
+- [Badge](https://brand.deployferry.io/components/badge/): A status or a category in a small mono pill. From the website's Badge component. Markdown: https://brand.deployferry.io/components/badge.md
+- [Avatar](https://brand.deployferry.io/components/avatar/): A person, as a photo or initials. Markdown: https://brand.deployferry.io/components/avatar.md
+- [Keyboard key](https://brand.deployferry.io/components/kbd/): A key or a shortcut in text, menus and buttons. Markdown: https://brand.deployferry.io/components/kbd.md
+- [Marker](https://brand.deployferry.io/components/marker/): A small mono status with a dot: live, stopped, or a note. Also a labelled divider. Markdown: https://brand.deployferry.io/components/marker.md
+- [Breadcrumb](https://brand.deployferry.io/components/breadcrumb/): Where a page sits, on deep pages only. Markdown: https://brand.deployferry.io/components/breadcrumb.md
+- [Tabs](https://brand.deployferry.io/components/tabs/): Switch between views of the same thing. Chip tabs, as on the website's StepSwitcher. Markdown: https://brand.deployferry.io/components/tabs.md
+- [Pagination](https://brand.deployferry.io/components/pagination/): Move through a long list a page at a time. Markdown: https://brand.deployferry.io/components/pagination.md
+- [Table](https://brand.deployferry.io/components/table/): Rows of facts to compare. Mono headers, numbers right-aligned in tabular figures. Markdown: https://brand.deployferry.io/components/table.md
+- [Data table](https://brand.deployferry.io/components/data-table/): A table you can sort and filter. Markdown: https://brand.deployferry.io/components/data-table.md
+- [Chart](https://brand.deployferry.io/components/chart/): Bars and lines in the brand series order, with a legend or direct labels, a hover tooltip and a table view. Markdown: https://brand.deployferry.io/components/chart.md
+- [Item](https://brand.deployferry.io/components/item/): A row in a list: a thing, its detail, some meta and where it goes. Markdown: https://brand.deployferry.io/components/item.md
+- [Collapsible and FAQ](https://brand.deployferry.io/components/collapsible/): Questions and detail that open in place. From the website's Faq. Markdown: https://brand.deployferry.io/components/collapsible.md
+- [Metric tile](https://brand.deployferry.io/components/metric/): A live figure with its machine and state, as on the line overview. Markdown: https://brand.deployferry.io/components/metric.md
+- [Scroll area](https://brand.deployferry.io/components/scroll-area/): A region that scrolls on its own, with faded edges. Markdown: https://brand.deployferry.io/components/scroll-area.md
+- [Resizable panes](https://brand.deployferry.io/components/resizable/): Two panes with a handle between them. Drag it, or focus it and use the arrow keys. Markdown: https://brand.deployferry.io/components/resizable.md
+- [Agent trace](https://brand.deployferry.io/components/trace/): The line agent's log: what it saw, what it read and what it did, in time order. Markdown: https://brand.deployferry.io/components/trace.md
+- [Message thread](https://brand.deployferry.io/components/message-thread/): Messages between a person and an agent. Markdown: https://brand.deployferry.io/components/message-thread.md
+- [Sidebar rail](https://brand.deployferry.io/components/sidebar/): The product's 64px navigation rail. Markdown: https://brand.deployferry.io/components/sidebar.md
+- [Page hero](https://brand.deployferry.io/components/page-hero/): The top of an inner page: ink ground, a badge, the heading and a standfirst, centred. Markdown: https://brand.deployferry.io/components/page-hero.md
+- [Section header](https://brand.deployferry.io/components/section-header/): The heading block that opens a section: optional eyebrow, heading, standfirst. Markdown: https://brand.deployferry.io/components/section-header.md
+- [Cards](https://brand.deployferry.io/components/card/): White panels on stone: research, role, principle and person cards. Whole-card links lift on hover. Markdown: https://brand.deployferry.io/components/card.md
+- [Illustration card](https://brand.deployferry.io/components/illustration-card/): A drawing beside its copy: the website's main feature block. Markdown: https://brand.deployferry.io/components/illustration-card.md
+- [CTA band](https://brand.deployferry.io/components/cta-band/): The sage band that ends a page with one action. Markdown: https://brand.deployferry.io/components/cta-band.md
+- [Flow steps](https://brand.deployferry.io/components/steps/): A process in numbered steps. From the website's FlowSteps. Markdown: https://brand.deployferry.io/components/steps.md
+- [Timeline](https://brand.deployferry.io/components/timeline/): Dated events down a line. Markdown: https://brand.deployferry.io/components/timeline.md
+- [Navigation bar](https://brand.deployferry.io/components/nav/): The website's top bar: logo, sections, one action. Markdown: https://brand.deployferry.io/components/nav.md
+- [Footer](https://brand.deployferry.io/components/footer/): The sage field that closes every page. Markdown: https://brand.deployferry.io/components/footer.md
+- [Logo component](https://brand.deployferry.io/components/logo/): The logo as a link home. On the website it replays the mark on hover and offers the files on right-click. Markdown: https://brand.deployferry.io/components/logo.md
+- [Lift hover](https://brand.deployferry.io/components/lift/): The hover for anything that is a link as a whole: it rises 4px over a grainy shadow, terracotta on light grounds and sage on dark. Markdown: https://brand.deployferry.io/components/lift.md
+- [Live figure](https://brand.deployferry.io/components/figure/): An isometric drawing that reacts to the pointer. Made with the /ferry-figure skill. Markdown: https://brand.deployferry.io/components/figure.md
+- [Browser frame](https://brand.deployferry.io/components/browser-frame/): The frame that holds a product film on the website. Markdown: https://brand.deployferry.io/components/browser-frame.md
+- [Components](https://brand.deployferry.io/components/): 63 parts, each with a live example, its code, its states and its rules. Switch the ground under any example to see it on light, ink and sage.
+
+## Examples
+
+- [Component kit](https://brand.deployferry.io/examples/kit/): One of every ferry.css component on one page, light and dark. To make something, start from a worked example below instead.
+- [Website page](https://brand.deployferry.io/examples/website/): A page built from the website's blocks: nav, hero, section header, illustration card, linked cards, an ink statement band, steps, FAQ, CTA band and footer, with the entrances.
+- [Dashboard](https://brand.deployferry.io/examples/dashboard/): A product screen: the rail, a line overview with live tiles, two charts with table views, the plan, and the agent panel asking the operator a question.
+- [Slide deck](https://brand.deployferry.io/examples/deck/): Six slide layouts built with ferry.css at 1920×1080: cover, section, statement, numbers, product, closing.
+- [Social images](https://brand.deployferry.io/examples/social/): Templates for the share image, LinkedIn posts, banners and the X header, each at its exact size, on canvas, ink and sage.
+- [Report](https://brand.deployferry.io/examples/report/): A two-page A4 report built with ferry.css: the finding, the numbers, a chart and the next step.

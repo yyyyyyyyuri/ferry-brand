@@ -1,0 +1,90 @@
+/* Ferry colour tokens. Generated from ferry-colour.tokens.json. Do not edit by hand. */
+:root {
+  /* Palette. Use these only to define a semantic token below. */
+  --stone-50: #FCFCF4;
+  --stone-100: #F4F2EC;
+  --stone-200: #ECE9E4;
+  --stone-300: #D0CAC4;
+  --stone-400: #B3AAA3;
+  --stone-500: #98918C;
+  --stone-600: #7D7875;
+  --stone-700: #615E5E;
+  --stone-800: #464547;
+  --stone-900: #2B2C30;
+  --stone-950: #101319;
+  --sage-50: #F8FAF7;
+  --sage-100: #EFF3ED;
+  --sage-200: #DEE6DB;
+  --sage-300: #C6D2C1;
+  --sage-400: #A9B9A2;
+  --sage-500: #91A389;
+  --sage-600: #748B6A;
+  --sage-700: #5B6F53;
+  --sage-800: #41503A;
+  --sage-900: #2D3928;
+  --sage-950: #1D241A;
+  --terracotta-50: #FBF8F6;
+  --terracotta-100: #F6EEEA;
+  --terracotta-200: #ECDDD5;
+  --terracotta-300: #DCC5B7;
+  --terracotta-400: #C8A692;
+  --terracotta-500: #B78A71;
+  --terracotta-600: #A46F51;
+  --terracotta-700: #83583F;
+  --terracotta-800: #5C3F2E;
+  --terracotta-900: #3F2D22;
+  --terracotta-950: #271C17;
+  --dustyblue-50: #F7F9FA;
+  --dustyblue-100: #ECF0F3;
+  --dustyblue-200: #DAE1E7;
+  --dustyblue-300: #BECBD5;
+  --dustyblue-400: #9DB0BE;
+  --dustyblue-500: #7E97A9;
+  --dustyblue-600: #617E94;
+  --dustyblue-700: #4C6475;
+  --dustyblue-800: #374753;
+  --dustyblue-900: #283239;
+  --dustyblue-950: #1A1F23;
+  --white: #FFFFFF;
+  --sand: #E5DDD5;
+  --signal-red: #9B3A2A;
+
+  /* Semantics. These are the only names UI code should use. */
+
+  --canvas: var(--stone-100); /* Page background. The dominant warm neutral. */
+  --surface-card: var(--white); /* Card and panel surfaces. Pure white, no stroke, on the tinted canvas. */
+  --surface-paper: var(--stone-50); /* Quiet raised surface where pure white would be too hard. */
+  --surface-sand: var(--sand); /* Warm tinted band behind card modules. */
+  --ink: var(--stone-900); /* Inverted band, footer, dark section ground. */
+  --ink-deep: var(--stone-950); /* Deepest band, code blocks, photographic ground. */
+
+  --text-ink: var(--stone-900); /* All primary text. */
+  --text-muted: var(--stone-700); /* Standfirsts, captions, meta, nav links at rest. */
+  --disabled: var(--stone-500); /* Disabled text and placeholders. Never real content. */
+  --text-on-dark: var(--stone-50); /* Text on surface/ink and surface/ink-deep. */
+
+  --rule: var(--stone-200); /* 1px hairlines: section rules, table rows, nav border. */
+  --border: var(--stone-300); /* Card borders, secondary button borders, image frames. */
+  --border-strong: var(--stone-400); /* Input borders, blockquote rules, corner ticks. */
+
+  --action: var(--stone-900); /* Primary button fill at rest, with text/on-dark. */
+  --action-hover: var(--sage-700); /* Primary button fill on hover and focus. */
+
+  --mark: var(--sage-700); /* Text links, active nav underline, focus rings, checkbox fills. */
+  --mark-strong: var(--sage-800); /* Pressed state and link hover. */
+  --brand-field: var(--sage-600); /* Large flat colour only: full-bleed bands, chart series 1. Never text. */
+  --mark-on-ink: var(--sage-400); /* The only Sage permitted as text on a dark ground. */
+  --mark-wash: var(--sage-100); /* Badge background, note callout, quiet tinted band. */
+  --mark-wash-border: var(--sage-200); /* Border on anything filled with mark/wash. */
+
+  --annotation: var(--terracotta-600); /* Section eyebrows, figure numbers, margin notes. 18px and above. */
+  --annotation-strong: var(--terracotta-700); /* Annotation text at body size, and annotation link hover. */
+  --note-wash: var(--terracotta-100); /* Caveat callout background, figure caption strip. */
+
+  --data: var(--dustyblue-600); /* Chart series 3, diagram callout fills. Charts and diagrams only. */
+  --data-text: var(--dustyblue-700); /* Axis labels, data values, legend text. */
+
+  --state-success: var(--sage-700); /* Success message text and icon. */
+  --state-warning: var(--terracotta-700); /* Warning message text and icon. */
+  --state-error: var(--signal-red); /* Form validation errors, destructive confirmation. */
+}

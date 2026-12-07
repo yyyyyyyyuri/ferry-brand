@@ -1,0 +1,367 @@
+{
+  "$description": "Ferry colour tokens. Primitives are the palette. Semantics are the only names UI code should use.",
+  "colour": {
+    "stone": {
+      "50": {
+        "$type": "color",
+        "$value": "#FCFCF4"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#F4F2EC"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#ECE9E4"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#D0CAC4"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#B3AAA3"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#98918C"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#7D7875"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#615E5E"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#464547"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#2B2C30"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#101319"
+      }
+    },
+    "sage": {
+      "50": {
+        "$type": "color",
+        "$value": "#F8FAF7"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#EFF3ED"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#DEE6DB"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#C6D2C1"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#A9B9A2"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#91A389"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#748B6A"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#5B6F53"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#41503A"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#2D3928"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#1D241A"
+      }
+    },
+    "terracotta": {
+      "50": {
+        "$type": "color",
+        "$value": "#FBF8F6"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#F6EEEA"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#ECDDD5"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#DCC5B7"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#C8A692"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#B78A71"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#A46F51"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#83583F"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#5C3F2E"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#3F2D22"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#271C17"
+      }
+    },
+    "dustyblue": {
+      "50": {
+        "$type": "color",
+        "$value": "#F7F9FA"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#ECF0F3"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#DAE1E7"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#BECBD5"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#9DB0BE"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#7E97A9"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#617E94"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#4C6475"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#374753"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#283239"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#1A1F23"
+      }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "Pure white. Card and panel surfaces only, so a card lifts off the tinted canvas."
+    },
+    "sand": {
+      "$type": "color",
+      "$value": "#E5DDD5",
+      "$description": "Warm tinted band behind card modules. Sits off the ramps; see the open question in the README."
+    },
+    "signal-red": {
+      "$type": "color",
+      "$value": "#9B3A2A",
+      "$description": "Form validation and destructive confirmation. Not in the brand guidelines, awaiting sign-off."
+    }
+  },
+  "semantic": {
+    "surface": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{colour.stone.100}",
+        "$description": "Page background. The dominant warm neutral."
+      },
+      "card": {
+        "$type": "color",
+        "$value": "{colour.white}",
+        "$description": "Card and panel surfaces. Pure white, no stroke, on the tinted canvas."
+      },
+      "paper": {
+        "$type": "color",
+        "$value": "{colour.stone.50}",
+        "$description": "Quiet raised surface where pure white would be too hard."
+      },
+      "sand": {
+        "$type": "color",
+        "$value": "{colour.sand}",
+        "$description": "Warm tinted band behind card modules."
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "{colour.stone.900}",
+        "$description": "Inverted band, footer, dark section ground."
+      },
+      "ink-deep": {
+        "$type": "color",
+        "$value": "{colour.stone.950}",
+        "$description": "Deepest band, code blocks, photographic ground."
+      }
+    },
+    "text": {
+      "ink": {
+        "$type": "color",
+        "$value": "{colour.stone.900}",
+        "$description": "All primary text."
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{colour.stone.700}",
+        "$description": "Standfirsts, captions, meta, nav links at rest."
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{colour.stone.500}",
+        "$description": "Disabled text and placeholders. Never real content."
+      },
+      "on-dark": {
+        "$type": "color",
+        "$value": "{colour.stone.50}",
+        "$description": "Text on surface/ink and surface/ink-deep."
+      }
+    },
+    "line": {
+      "rule": {
+        "$type": "color",
+        "$value": "{colour.stone.200}",
+        "$description": "1px hairlines: section rules, table rows, nav border."
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{colour.stone.300}",
+        "$description": "Card borders, secondary button borders, image frames."
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "{colour.stone.400}",
+        "$description": "Input borders, blockquote rules, corner ticks."
+      }
+    },
+    "action": {
+      "rest": {
+        "$type": "color",
+        "$value": "{colour.stone.900}",
+        "$description": "Primary button fill at rest, with text/on-dark."
+      },
+      "hover": {
+        "$type": "color",
+        "$value": "{colour.sage.700}",
+        "$description": "Primary button fill on hover and focus."
+      }
+    },
+    "mark": {
+      "base": {
+        "$type": "color",
+        "$value": "{colour.sage.700}",
+        "$description": "Text links, active nav underline, focus rings, checkbox fills."
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{colour.sage.800}",
+        "$description": "Pressed state and link hover."
+      },
+      "field": {
+        "$type": "color",
+        "$value": "{colour.sage.600}",
+        "$description": "Large flat colour only: full-bleed bands, chart series 1. Never text."
+      },
+      "on-ink": {
+        "$type": "color",
+        "$value": "{colour.sage.400}",
+        "$description": "The only Sage permitted as text on a dark ground."
+      },
+      "wash": {
+        "$type": "color",
+        "$value": "{colour.sage.100}",
+        "$description": "Badge background, note callout, quiet tinted band."
+      },
+      "wash-border": {
+        "$type": "color",
+        "$value": "{colour.sage.200}",
+        "$description": "Border on anything filled with mark/wash."
+      }
+    },
+    "annotation": {
+      "base": {
+        "$type": "color",
+        "$value": "{colour.terracotta.600}",
+        "$description": "Section eyebrows, figure numbers, margin notes. 18px and above."
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{colour.terracotta.700}",
+        "$description": "Annotation text at body size, and annotation link hover."
+      },
+      "wash": {
+        "$type": "color",
+        "$value": "{colour.terracotta.100}",
+        "$description": "Caveat callout background, figure caption strip."
+      }
+    },
+    "data": {
+      "base": {
+        "$type": "color",
+        "$value": "{colour.dustyblue.600}",
+        "$description": "Chart series 3, diagram callout fills. Charts and diagrams only."
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{colour.dustyblue.700}",
+        "$description": "Axis labels, data values, legend text."
+      }
+    },
+    "state": {
+      "success": {
+        "$type": "color",
+        "$value": "{colour.sage.700}",
+        "$description": "Success message text and icon."
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{colour.terracotta.700}",
+        "$description": "Warning message text and icon."
+      },
+      "error": {
+        "$type": "color",
+        "$value": "{colour.signal-red}",
+        "$description": "Form validation errors, destructive confirmation."
+      }
+    }
+  }
+}

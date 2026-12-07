@@ -1,0 +1,1156 @@
+{
+"assets/logo/ferry-logo-dark.svg:1796636384656789374": {
+"bytes": 3411,
+"ext": "SVG",
+"w": 346,
+"h": 82
+},
+"assets/logo/ferry-logo-light.svg:1796636384664129583": {
+"bytes": 3411,
+"ext": "SVG",
+"w": 346,
+"h": 82
+},
+"assets/logo/ferry-logo-green.svg:1796636384670916958": {
+"bytes": 3411,
+"ext": "SVG",
+"w": 346,
+"h": 82
+},
+"assets/logo/ferry-mark-dark.svg:1796636384696185749": {
+"bytes": 1053,
+"ext": "SVG",
+"w": 150,
+"h": 74
+},
+"assets/logo/ferry-mark-light.svg:1796636384696313874": {
+"bytes": 1053,
+"ext": "SVG",
+"w": 150,
+"h": 74
+},
+"assets/logo/ferry-mark-green.svg:1796636384696419999": {
+"bytes": 1053,
+"ext": "SVG",
+"w": 150,
+"h": 74
+},
+"assets/icons/ferry-icon-alarm.webp:1796636385665885791": {
+"bytes": 123560,
+"ext": "WEBP",
+"w": 1476,
+"h": 1285
+},
+"assets/icons/ferry-icon-cursor.webp:1796636385727832666": {
+"bytes": 15154,
+"ext": "WEBP",
+"w": 464,
+"h": 445
+},
+"assets/icons/ferry-icon-document.webp:1796636386055981249": {
+"bytes": 175632,
+"ext": "WEBP",
+"w": 1780,
+"h": 1250
+},
+"assets/icons/ferry-icon-gauge.webp:1796636386364010583": {
+"bytes": 98754,
+"ext": "WEBP",
+"w": 1330,
+"h": 1313
+},
+"assets/icons/ferry-icon-lock.webp:1796636386438244124": {
+"bytes": 19424,
+"ext": "WEBP",
+"w": 400,
+"h": 622
+},
+"media/motion/ferry-conveyor-belt-01.mp4:1796638740707110499": {
+"bytes": 286646,
+"ext": "MP4",
+"w": 1920,
+"h": 1048,
+"fps": 24,
+"dur": 10.0
+},
+"media/films/ferry-operations.mp4:1796638742398439832": {
+"bytes": 2597458,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 14.0
+},
+"assets/logo/ferry-logo-dark.png:1796636384659030499": {
+"bytes": 41906,
+"ext": "PNG",
+"w": 1200,
+"h": 285
+},
+"assets/logo/ferry-logo-light.png:1796636384666503041": {
+"bytes": 51048,
+"ext": "PNG",
+"w": 1200,
+"h": 285
+},
+"assets/logo/ferry-logo-green.png:1796636384673226041": {
+"bytes": 50814,
+"ext": "PNG",
+"w": 1200,
+"h": 285
+},
+"assets/favicon/ferry-favicon-dark-512.png:1796638973646220874": {
+"bytes": 14492,
+"ext": "PNG",
+"w": 512,
+"h": 512
+},
+"assets/favicon/ferry-favicon-light-512.png:1796638973648571291": {
+"bytes": 15279,
+"ext": "PNG",
+"w": 512,
+"h": 512
+},
+"assets/favicon/ferry-apple-touch-180.png:1796638973643929708": {
+"bytes": 4274,
+"ext": "PNG",
+"w": 180,
+"h": 180
+},
+"downloads/fonts/ferry-font-montagu-slab.zip:1796638973633844249": {
+"bytes": 602544,
+"ext": "ZIP"
+},
+"downloads/fonts/ferry-font-figtree.zip:1796638973558025333": {
+"bytes": 325340,
+"ext": "ZIP"
+},
+"downloads/fonts/ferry-font-dm-mono.zip:1796638973499184166": {
+"bytes": 164189,
+"ext": "ZIP"
+},
+"ferry.css:1796641069470049916": {
+"bytes": 61643,
+"ext": "CSS"
+},
+"ferry.js:1796639376913821083": {
+"bytes": 36922,
+"ext": "JS"
+},
+"assets/illustrations/ferry-illustration-cutaway-01.webp:1796636386898850499": {
+"bytes": 446448,
+"ext": "WEBP",
+"w": 2050,
+"h": 1449
+},
+"assets/illustrations/ferry-illustration-cutaway-01-preview.webp:1796636386602244749": {
+"bytes": 154896,
+"ext": "WEBP",
+"w": 1200,
+"h": 849
+},
+"assets/illustrations/ferry-illustration-cutaway-02.webp:1796636387335313624": {
+"bytes": 390078,
+"ext": "WEBP",
+"w": 1647,
+"h": 1453
+},
+"assets/illustrations/ferry-illustration-cutaway-02-preview.webp:1796636387082422333": {
+"bytes": 182064,
+"ext": "WEBP",
+"w": 1200,
+"h": 1059
+},
+"assets/illustrations/ferry-illustration-cutaway-03.webp:1796636387450442874": {
+"bytes": 72542,
+"ext": "WEBP",
+"w": 624,
+"h": 671
+},
+"assets/illustrations/ferry-illustration-cutaway-03-preview.webp:1796636387398844916": {
+"bytes": 57546,
+"ext": "WEBP",
+"w": 624,
+"h": 671
+},
+"assets/illustrations/ferry-illustration-cutaway-04.webp:1796636387605015583": {
+"bytes": 80780,
+"ext": "WEBP",
+"w": 927,
+"h": 674
+},
+"assets/illustrations/ferry-illustration-cutaway-04-preview.webp:1796636387534276833": {
+"bytes": 64462,
+"ext": "WEBP",
+"w": 927,
+"h": 674
+},
+"assets/illustrations/ferry-illustration-cutaway-05.webp:1796636388025592166": {
+"bytes": 350848,
+"ext": "WEBP",
+"w": 1744,
+"h": 1436
+},
+"assets/illustrations/ferry-illustration-cutaway-05-preview.webp:1796636387771695874": {
+"bytes": 159068,
+"ext": "WEBP",
+"w": 1200,
+"h": 989
+},
+"assets/illustrations/ferry-illustration-cutaway-06.webp:1796636388502211166": {
+"bytes": 427444,
+"ext": "WEBP",
+"w": 2299,
+"h": 1449
+},
+"assets/illustrations/ferry-illustration-cutaway-06-preview.webp:1796636388188292416": {
+"bytes": 130682,
+"ext": "WEBP",
+"w": 1200,
+"h": 757
+},
+"assets/illustrations/ferry-illustration-cutaway-07.webp:1796636388942061458": {
+"bytes": 440176,
+"ext": "WEBP",
+"w": 2135,
+"h": 1426
+},
+"assets/illustrations/ferry-illustration-cutaway-07-preview.webp:1796636388671840916": {
+"bytes": 152556,
+"ext": "WEBP",
+"w": 1200,
+"h": 802
+},
+"assets/illustrations/ferry-illustration-cutaway-08.webp:1796636389346295166": {
+"bytes": 322042,
+"ext": "WEBP",
+"w": 1517,
+"h": 1431
+},
+"assets/illustrations/ferry-illustration-cutaway-08-preview.webp:1796636389123612333": {
+"bytes": 159224,
+"ext": "WEBP",
+"w": 1200,
+"h": 1132
+},
+"assets/illustrations/ferry-illustration-cutaway-09.webp:1796636389846197791": {
+"bytes": 460422,
+"ext": "WEBP",
+"w": 2272,
+"h": 1451
+},
+"assets/illustrations/ferry-illustration-cutaway-09-preview.webp:1796636389515832541": {
+"bytes": 152016,
+"ext": "WEBP",
+"w": 1200,
+"h": 767
+},
+"assets/illustrations/ferry-illustration-cutaway-10.webp:1796636390076735499": {
+"bytes": 162594,
+"ext": "WEBP",
+"w": 642,
+"h": 1395
+},
+"assets/illustrations/ferry-illustration-cutaway-10-preview.webp:1796636389965705374": {
+"bytes": 126996,
+"ext": "WEBP",
+"w": 642,
+"h": 1395
+},
+"assets/illustrations/ferry-illustration-cutaway-11.webp:1796636390645124208": {
+"bytes": 644970,
+"ext": "WEBP",
+"w": 2752,
+"h": 1536
+},
+"assets/illustrations/ferry-illustration-cutaway-11-preview.webp:1796636390232993624": {
+"bytes": 139812,
+"ext": "WEBP",
+"w": 1200,
+"h": 670
+},
+"assets/illustrations/ferry-illustration-cutaway-11-a.webp:1796636390996642583": {
+"bytes": 135628,
+"ext": "WEBP",
+"w": 1647,
+"h": 1453
+},
+"assets/illustrations/ferry-illustration-cutaway-11-a-preview.webp:1796636390798578958": {
+"bytes": 62354,
+"ext": "WEBP",
+"w": 1200,
+"h": 1059
+},
+"assets/illustrations/ferry-illustration-cutaway-11-b.webp:1796636391382382999": {
+"bytes": 261202,
+"ext": "WEBP",
+"w": 1647,
+"h": 1453
+},
+"assets/illustrations/ferry-illustration-cutaway-11-b-preview.webp:1796636391160413541": {
+"bytes": 123404,
+"ext": "WEBP",
+"w": 1200,
+"h": 1059
+},
+"assets/illustrations/ferry-illustration-cutaway-11-c.webp:1796636391809150874": {
+"bytes": 388810,
+"ext": "WEBP",
+"w": 1647,
+"h": 1453
+},
+"assets/illustrations/ferry-illustration-cutaway-11-c-preview.webp:1796636391558888833": {
+"bytes": 182064,
+"ext": "WEBP",
+"w": 1200,
+"h": 1059
+},
+"assets/illustrations/ferry-illustration-exploded-01.webp:1796636392002379458": {
+"bytes": 106062,
+"ext": "WEBP",
+"w": 649,
+"h": 1427
+},
+"assets/illustrations/ferry-illustration-exploded-01-preview.webp:1796636391913407791": {
+"bytes": 85280,
+"ext": "WEBP",
+"w": 649,
+"h": 1427
+},
+"assets/illustrations/ferry-illustration-exploded-02.webp:1796636392373517499": {
+"bytes": 235696,
+"ext": "WEBP",
+"w": 1973,
+"h": 1330
+},
+"assets/illustrations/ferry-illustration-exploded-02-preview.webp:1796636392148175124": {
+"bytes": 97532,
+"ext": "WEBP",
+"w": 1200,
+"h": 809
+},
+"assets/illustrations/ferry-illustration-exploded-03.webp:1796636392840194541": {
+"bytes": 398002,
+"ext": "WEBP",
+"w": 2444,
+"h": 1367
+},
+"assets/illustrations/ferry-illustration-exploded-03-preview.webp:1796636392521074583": {
+"bytes": 117736,
+"ext": "WEBP",
+"w": 1200,
+"h": 672
+},
+"assets/illustrations/ferry-illustration-exploded-04.webp:1796636393275069916": {
+"bytes": 334324,
+"ext": "WEBP",
+"w": 2423,
+"h": 1353
+},
+"assets/illustrations/ferry-illustration-exploded-04-preview.webp:1796636392988048583": {
+"bytes": 107436,
+"ext": "WEBP",
+"w": 1200,
+"h": 671
+},
+"assets/photography/ferry-photography-in-motion-01.jpg:1796636394115864874": {
+"bytes": 1348228,
+"ext": "JPG",
+"w": 2326,
+"h": 2888
+},
+"assets/photography/ferry-photography-in-motion-01-preview.webp:1796636393534633958": {
+"bytes": 146976,
+"ext": "WEBP",
+"w": 1200,
+"h": 1490
+},
+"assets/photography/ferry-photography-in-motion-02.jpg:1796636394771138708": {
+"bytes": 1237874,
+"ext": "JPG",
+"w": 2326,
+"h": 2888
+},
+"assets/photography/ferry-photography-in-motion-02-preview.webp:1796636394395719624": {
+"bytes": 173460,
+"ext": "WEBP",
+"w": 1200,
+"h": 1490
+},
+"assets/photography/ferry-photography-in-motion-03.jpg:1796636395404889541": {
+"bytes": 1479834,
+"ext": "JPG",
+"w": 2326,
+"h": 2888
+},
+"assets/photography/ferry-photography-in-motion-03-preview.webp:1796636395048016708": {
+"bytes": 190272,
+"ext": "WEBP",
+"w": 1200,
+"h": 1490
+},
+"assets/photography/ferry-photography-in-motion-04.jpg:1796636396020328208": {
+"bytes": 1307598,
+"ext": "JPG",
+"w": 2326,
+"h": 2888
+},
+"assets/photography/ferry-photography-in-motion-04-preview.webp:1796636395677971416": {
+"bytes": 133488,
+"ext": "WEBP",
+"w": 1200,
+"h": 1490
+},
+"figures/ferry-rack.html:1796636744497424333": {
+"bytes": 47990,
+"ext": "HTML"
+},
+"figures/ferry-cabinet.html:1796636744497031874": {
+"bytes": 47140,
+"ext": "HTML"
+},
+"figures/ferry-shredder.html:1796636744495783166": {
+"bytes": 46650,
+"ext": "HTML"
+},
+"figures/ferry-survey.html:1796636744496159333": {
+"bytes": 49270,
+"ext": "HTML"
+},
+"figures/ferry-multitool.html:1796636744496645708": {
+"bytes": 48042,
+"ext": "HTML"
+},
+"media/motion/ferry-conveyor-belt-02.mp4:1796638742349937041": {
+"bytes": 414016,
+"ext": "MP4",
+"w": 1920,
+"h": 1048,
+"fps": 24,
+"dur": 11.4
+},
+"media/motion/ferry-hero-loop.mp4:1796638742384571958": {
+"bytes": 1287416,
+"ext": "MP4",
+"w": 1280,
+"h": 720,
+"fps": 24,
+"dur": 10.0
+},
+"media/motion/ferry-404-loop.mp4:1796638742387414541": {
+"bytes": 838962,
+"ext": "MP4",
+"w": 1200,
+"h": 500,
+"fps": 24,
+"dur": 7.5
+},
+"media/motion/ferry-conference-loop.mp4:1796638802300634708": {
+"bytes": 46447376,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 211.3
+},
+"media/films/ferry-supply-plan.mp4:1796638742392057083": {
+"bytes": 5144096,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 18.0
+},
+"media/films/ferry-supply-chain.mp4:1796638742416389041": {
+"bytes": 2606188,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"media/films/ferry-platform-1.mp4:1796638742401578291": {
+"bytes": 1757534,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"media/films/ferry-platform-2.mp4:1796638742406309124": {
+"bytes": 3254875,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 13.5
+},
+"media/films/ferry-platform-3.mp4:1796638742411486124": {
+"bytes": 3132635,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 11.5
+},
+"media/films/ferry-line3-cereal-v1-stop-diagnose.mp4:1796638742422962208": {
+"bytes": 1607593,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 15.0
+},
+"media/films/ferry-line3-cereal-v2-guided-recovery.mp4:1796638742428645916": {
+"bytes": 1530237,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"media/films/ferry-line3-cereal-v3-repeat-fix.mp4:1796638742433917958": {
+"bytes": 2430596,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 13.5
+},
+"media/films/ferry-line3-cereal-v4-interval-change.mp4:1796638742439619874": {
+"bytes": 2871224,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"media/films/ferry-line7-snack-v1-stop-diagnose.mp4:1796638742444874083": {
+"bytes": 1738141,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 15.0
+},
+"media/films/ferry-line7-snack-v2-guided-recovery.mp4:1796638742450911999": {
+"bytes": 1543804,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"media/films/ferry-line7-snack-v3-repeat-fix.mp4:1796638742456744583": {
+"bytes": 2411886,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 13.5
+},
+"media/films/ferry-line7-snack-v4-interval-change.mp4:1796638742462933582": {
+"bytes": 2801661,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"media/films/ferry-line14-tray-v1-stop-diagnose.mp4:1796638742470977416": {
+"bytes": 1732901,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 15.0
+},
+"media/films/ferry-line14-tray-v2-guided-recovery.mp4:1796638742476406666": {
+"bytes": 1557468,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"media/films/ferry-line14-tray-v3-repeat-fix.mp4:1796638742481957374": {
+"bytes": 2425747,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 13.5
+},
+"media/films/ferry-line14-tray-v4-interval-change.mp4:1796638742489246916": {
+"bytes": 2739397,
+"ext": "MP4",
+"w": 1920,
+"h": 1080,
+"fps": 30,
+"dur": 12.0
+},
+"assets/product/ferry-operations-state-1.png:1796638973650851749": {
+"bytes": 219648,
+"ext": "PNG",
+"w": 3200,
+"h": 1800
+},
+"assets/product/ferry-operations-state-1-preview.webp:1796638973788467958": {
+"bytes": 35524,
+"ext": "WEBP",
+"w": 1600,
+"h": 900
+},
+"assets/product/ferry-operations-state-2.png:1796638973791706333": {
+"bytes": 242712,
+"ext": "PNG",
+"w": 3200,
+"h": 1800
+},
+"assets/product/ferry-operations-state-2-preview.webp:1796638973900750124": {
+"bytes": 39534,
+"ext": "WEBP",
+"w": 1600,
+"h": 900
+},
+"assets/product/ferry-operations-state-3.png:1796638973904032833": {
+"bytes": 311189,
+"ext": "PNG",
+"w": 3200,
+"h": 1800
+},
+"assets/product/ferry-operations-state-3-preview.webp:1796638974016359166": {
+"bytes": 52550,
+"ext": "WEBP",
+"w": 1600,
+"h": 900
+},
+"assets/product/ferry-operations-state-4.png:1796638974019614583": {
+"bytes": 349713,
+"ext": "PNG",
+"w": 3200,
+"h": 1800
+},
+"assets/product/ferry-operations-state-4-preview.webp:1796638974137199249": {
+"bytes": 55878,
+"ext": "WEBP",
+"w": 1600,
+"h": 900
+},
+"assets/social/ferry-og.png:1796638973641594333": {
+"bytes": 616282,
+"ext": "PNG",
+"w": 1200,
+"h": 630
+},
+"downloads/templates/ferry-deck-template-1.pptx:1796638973385303249": {
+"bytes": 13202870,
+"ext": "PPTX"
+},
+"downloads/templates/ferry-deck-template-2.pptx:1796638973405311082": {
+"bytes": 38302529,
+"ext": "PPTX"
+},
+"downloads/templates/ferry-case-study-template.pptx:1796638973428158833": {
+"bytes": 19410526,
+"ext": "PPTX"
+},
+"downloads/templates/ferry-linkedin-post-template.pptx:1796638973439856874": {
+"bytes": 13675486,
+"ext": "PPTX"
+},
+"downloads/templates/ferry-linkedin-banner-template.pptx:1796638973447514874": {
+"bytes": 1854819,
+"ext": "PPTX"
+},
+"assets/icons/ferry-icon-alarm-preview.webp:1796636385487569041": {
+"bytes": 72330,
+"ext": "WEBP",
+"w": 1200,
+"h": 1045
+},
+"assets/icons/ferry-icon-cursor-preview.webp:1796636385705521333": {
+"bytes": 12390,
+"ext": "WEBP",
+"w": 464,
+"h": 445
+},
+"assets/icons/ferry-icon-document-preview.webp:1796636385861755458": {
+"bytes": 85426,
+"ext": "WEBP",
+"w": 1200,
+"h": 843
+},
+"assets/icons/ferry-icon-gauge-preview.webp:1796636386212495416": {
+"bytes": 65176,
+"ext": "WEBP",
+"w": 1200,
+"h": 1185
+},
+"assets/icons/ferry-icon-lock-preview.webp:1796636386409695624": {
+"bytes": 15520,
+"ext": "WEBP",
+"w": 400,
+"h": 622
+},
+"assets/templates/ferry-business-card-front.webp:1796639495384010916": {
+"bytes": 20516,
+"ext": "WEBP",
+"w": 1200,
+"h": 776
+},
+"assets/templates/ferry-case-study-template-1.webp:1796639492838573707": {
+"bytes": 51350,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-case-study-template-2.webp:1796639492892138708": {
+"bytes": 53770,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-case-study-template-3.webp:1796639492944100374": {
+"bytes": 46316,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-case-study-template-4.webp:1796639493001866999": {
+"bytes": 49278,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-case-study-template-5.webp:1796639493059442249": {
+"bytes": 50274,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-case-study-template-6.webp:1796639493111140791": {
+"bytes": 57182,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-1-1.webp:1796639493167857916": {
+"bytes": 50716,
+"ext": "WEBP",
+"w": 960,
+"h": 539
+},
+"assets/templates/ferry-deck-template-1-2.webp:1796639493220207916": {
+"bytes": 55064,
+"ext": "WEBP",
+"w": 960,
+"h": 539
+},
+"assets/templates/ferry-deck-template-1-3.webp:1796639493263467208": {
+"bytes": 42678,
+"ext": "WEBP",
+"w": 960,
+"h": 539
+},
+"assets/templates/ferry-deck-template-1-4.webp:1796639493303791458": {
+"bytes": 48442,
+"ext": "WEBP",
+"w": 960,
+"h": 539
+},
+"assets/templates/ferry-deck-template-1-5.webp:1796639493345138124": {
+"bytes": 29448,
+"ext": "WEBP",
+"w": 960,
+"h": 539
+},
+"assets/templates/ferry-deck-template-1-6.webp:1796639493387918041": {
+"bytes": 33184,
+"ext": "WEBP",
+"w": 960,
+"h": 539
+},
+"assets/templates/ferry-deck-template-2-1.webp:1796639493436132916": {
+"bytes": 46120,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-10.webp:1796639493469416208": {
+"bytes": 13588,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-11.webp:1796639493501478207": {
+"bytes": 11276,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-12.webp:1796639493567249791": {
+"bytes": 20772,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-13.webp:1796639493625404083": {
+"bytes": 32420,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-14.webp:1796639493660939249": {
+"bytes": 18784,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-15.webp:1796639493698234541": {
+"bytes": 18806,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-16.webp:1796639493733765416": {
+"bytes": 16590,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-17.webp:1796639493773445541": {
+"bytes": 24436,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-18.webp:1796639493810365666": {
+"bytes": 19302,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-19.webp:1796639493845419624": {
+"bytes": 17092,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-2.webp:1796639493877119499": {
+"bytes": 9262,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-20.webp:1796639493919904458": {
+"bytes": 33054,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-3.webp:1796639493963897958": {
+"bytes": 10728,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-4.webp:1796639494007141749": {
+"bytes": 7938,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-5.webp:1796639494057833708": {
+"bytes": 37714,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-6.webp:1796639494094632666": {
+"bytes": 31482,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-7.webp:1796639494142171291": {
+"bytes": 33128,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-8.webp:1796639494192197249": {
+"bytes": 41842,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-deck-template-2-9.webp:1796639494228879749": {
+"bytes": 25160,
+"ext": "WEBP",
+"w": 960,
+"h": 540
+},
+"assets/templates/ferry-linkedin-banner-template-1.webp:1796639494247801708": {
+"bytes": 17530,
+"ext": "WEBP",
+"w": 960,
+"h": 164
+},
+"assets/templates/ferry-linkedin-banner-template-2.webp:1796639494265276999": {
+"bytes": 12540,
+"ext": "WEBP",
+"w": 960,
+"h": 164
+},
+"assets/templates/ferry-linkedin-banner-template-3.webp:1796639494283427791": {
+"bytes": 17282,
+"ext": "WEBP",
+"w": 960,
+"h": 164
+},
+"assets/templates/ferry-linkedin-banner-template-4.webp:1796639494301599541": {
+"bytes": 18518,
+"ext": "WEBP",
+"w": 960,
+"h": 164
+},
+"assets/templates/ferry-linkedin-banner-template-5.webp:1796639494318439083": {
+"bytes": 13362,
+"ext": "WEBP",
+"w": 960,
+"h": 164
+},
+"assets/templates/ferry-linkedin-banner-template-6.webp:1796639494337044749": {
+"bytes": 18198,
+"ext": "WEBP",
+"w": 960,
+"h": 164
+},
+"assets/templates/ferry-linkedin-post-template-1.webp:1796639494433787957": {
+"bytes": 87088,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-10.webp:1796639494512030291": {
+"bytes": 59400,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-11.webp:1796639494589949999": {
+"bytes": 54364,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-12.webp:1796639494668920958": {
+"bytes": 59932,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-2.webp:1796639494764066874": {
+"bytes": 81252,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-3.webp:1796639494859021499": {
+"bytes": 87724,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-4.webp:1796639494945143624": {
+"bytes": 74386,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-5.webp:1796639495028772124": {
+"bytes": 68984,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-6.webp:1796639495113500374": {
+"bytes": 75252,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-7.webp:1796639495190202458": {
+"bytes": 62574,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-8.webp:1796639495265884791": {
+"bytes": 54322,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"assets/templates/ferry-linkedin-post-template-9.webp:1796639495342197583": {
+"bytes": 61070,
+"ext": "WEBP",
+"w": 960,
+"h": 1202
+},
+"media/posters/ferry-404-loop.jpg:1796638918620194458": {
+"bytes": 65967,
+"ext": "JPG",
+"w": 960,
+"h": 400
+},
+"media/posters/ferry-conference-loop.jpg:1796638918696561207": {
+"bytes": 17173,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-conveyor-belt-01.jpg:1796638918770373124": {
+"bytes": 60555,
+"ext": "JPG",
+"w": 960,
+"h": 524
+},
+"media/posters/ferry-conveyor-belt-02.jpg:1796638918841741291": {
+"bytes": 60516,
+"ext": "JPG",
+"w": 960,
+"h": 524
+},
+"media/posters/ferry-hero-loop.jpg:1796638918909553958": {
+"bytes": 65030,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line14-tray-v1-stop-diagnose.jpg:1796638918963123833": {
+"bytes": 23722,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line14-tray-v2-guided-recovery.jpg:1796638919024611999": {
+"bytes": 41280,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line14-tray-v3-repeat-fix.jpg:1796638919084952041": {
+"bytes": 38570,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line14-tray-v4-interval-change.jpg:1796638919155903083": {
+"bytes": 39510,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line3-cereal-v1-stop-diagnose.jpg:1796638919209925708": {
+"bytes": 23229,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line3-cereal-v2-guided-recovery.jpg:1796638919269155082": {
+"bytes": 40009,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line3-cereal-v3-repeat-fix.jpg:1796638919328976208": {
+"bytes": 37573,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line3-cereal-v4-interval-change.jpg:1796638919399511458": {
+"bytes": 41951,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line7-snack-v1-stop-diagnose.jpg:1796638919453098749": {
+"bytes": 23976,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line7-snack-v2-guided-recovery.jpg:1796638919512518249": {
+"bytes": 39519,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line7-snack-v3-repeat-fix.jpg:1796638919570732791": {
+"bytes": 36964,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-line7-snack-v4-interval-change.jpg:1796638919642738499": {
+"bytes": 39272,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-operations.jpg:1796638919711070499": {
+"bytes": 40667,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-platform-1.jpg:1796638919786420208": {
+"bytes": 37051,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-platform-2.jpg:1796638919848967999": {
+"bytes": 33179,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-platform-3.jpg:1796638919934591291": {
+"bytes": 52244,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-supply-chain.jpg:1796638920022356999": {
+"bytes": 54984,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-supply-plan.jpg:1796638920100239207": {
+"bytes": 34075,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"ferry.css:1796641182775254166": {
+"bytes": 61756,
+"ext": "CSS"
+},
+"ferry.css:1796641228355860708": {
+"bytes": 61756,
+"ext": "CSS"
+},
+"ferry.css:1796641247905001332": {
+"bytes": 61756,
+"ext": "CSS"
+},
+"ferry.css:1796641258221535541": {
+"bytes": 61756,
+"ext": "CSS"
+}
+}

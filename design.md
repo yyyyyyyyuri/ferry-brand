@@ -1,13 +1,13 @@
 ---
 name: ferry-brand
-description: How to design and write anything for Ferry, the applied AI laboratory for industrial operations. Use it for web pages and prototypes, decks, reports and one-pagers, diagrams, social images and outreach. It covers the rules, the asset files and the ferry.css stylesheet.
+description: How to design and write anything for Ferry, the applied AI laboratory for industrial operations. Use it for web pages and prototypes, product screens, decks, reports, social images and outreach. It covers the rules, the asset files, the ferry.css and ferry.js kit and every component.
 ---
 
 # Design and write like Ferry
 
 Act as a Ferry designer and writer. Everything you make should read as Ferry: plain, exact and calm, like a well-kept plant manual. Warm stone grounds, ink type, one sage part that carries the point. When this file does not cover a case, take the quietest option that fits.
 
-Inside the Framer site, use the site's own components and colour styles. Every rule below still applies.
+The guide itself is at https://brand.deployferry.io. Each rule below has a page there with live examples.
 
 ## Ferry in brief
 
@@ -23,20 +23,17 @@ When rules conflict, the higher one wins:
 
 1. **Facts.** Keep supplied numbers, names, quotes and dates exactly. Never invent a figure, a customer, a logo, a quote or a feature. If something is missing, leave a visible placeholder such as `[customer name]`.
 2. **The reader's job.** Work out who reads it and what they need to decide. A heading states the point, not the topic.
-3. **Legibility and access.** Contrast, phone widths, light and dark.
+3. **Legibility and access.** Contrast, phone widths, light and dark, keyboard and screen readers.
 4. **The rules in this file.**
 5. **Taste.** If two options both pass, pick the quieter one.
 
 ## Set up
 
-Everything lives at https://brand.deployferry.io: this file, the stylesheet, the logo and image files, and pages that show each rule.
-
 ### HTML
-
-Put https://brand.deployferry.io/ferry.css in the page, either as a link or pasted whole into a `<style>`:
 
 ```html
 <link rel="stylesheet" href="https://brand.deployferry.io/ferry.css">
+<script src="https://brand.deployferry.io/ferry.js" defer></script>
 ```
 
 Then set the root class:
@@ -47,15 +44,15 @@ Then set the root class:
 <body class="ferry system">   <!-- follows the reader's setting -->
 ```
 
-Inside a light page, wrap a dark section in `<section class="on-ink">`.
+Grounds for sections inside a page: `on-ink` (dark band), `on-light` (white), `on-stone`, `on-sage` (the brand field). Every component reads its colours from the ground it sits on, so the same markup works on all of them.
 
 - `ferry.css` loads Montagu Slab, Figtree and DM Mono from Google Fonts. Never substitute Inter, a system font or a lookalike.
 - Use only the classes and custom properties in `ferry.css`. Write your own CSS for layout only (grid, flex, widths, spacing); take every colour from a token.
-- Never redeclare a token, and never use a palette step (`--sage-600`) where a semantic name exists.
+- `ferry.js` is optional. It adds scroll motion, the lift shadow, overlays (dialog, sheet, popover, menu, tooltip, command), tabs, the date picker, combobox, OTP, slider, sortable tables, toasts and charts. Without it everything still reads; overlays just don't open.
 
-### Google Slides, Docs, PowerPoint, Word
+### Google Slides, PowerPoint, Word
 
-Start from the Ferry templates in the Brand assets folder: two deck templates, a case study template, two document templates (A and B), LinkedIn post and banner templates, business cards. Keep their layouts; don't rebuild them. All three fonts are free on Google Fonts, so use them everywhere.
+Start from the templates at https://brand.deployferry.io/resources/templates/: two decks, a case study, a LinkedIn post and a LinkedIn banner. Keep their layouts; don't rebuild them. All three fonts are free on Google Fonts.
 
 ### Image tools: Figma, Paper, Canva
 
@@ -63,48 +60,42 @@ Use the hex values from the colour table, the three fonts, and the files below. 
 
 ## Assets
 
-Use these files. Never redraw the logo, recolour an asset or generate stand-in imagery. Every file is listed with its URL in https://brand.deployferry.io/catalog.json, and https://brand.deployferry.io/llms.txt maps the whole site.
+Never redraw the logo, recolour an asset or generate stand-in imagery. Every file is in https://brand.deployferry.io/catalog.json with its URL, size and format; https://brand.deployferry.io/llms.txt maps the site.
+
+| What | Where |
+|---|---|
+| Logo and mark, SVG and PNG | `https://brand.deployferry.io/assets/logo/` (ferry-logo-dark, -light, -green; ferry-mark-*) |
+| Favicons | `https://brand.deployferry.io/assets/favicon/` |
+| Illustrations | `https://brand.deployferry.io/assets/illustrations/` cutaway-01..11, cutaway-11-a/b/c, exploded-01..04 (full .webp and -preview.webp) |
+| Icons | `https://brand.deployferry.io/assets/icons/` alarm, cursor, document, gauge, lock |
+| Photography | `https://brand.deployferry.io/assets/photography/` in-motion-01..04 |
+| Live figures (HTML) | `https://brand.deployferry.io/figures/` rack, cabinet, shredder, survey, multitool |
+| Brand films | `https://brand.deployferry.io/media/motion/` conveyor belts, hero loop, 404 loop, conference loop |
+| Product films | `https://brand.deployferry.io/media/films/` with posters in `https://brand.deployferry.io/media/posters/` |
+| Product stills | `https://brand.deployferry.io/assets/product/` |
+| Templates | `https://brand.deployferry.io/downloads/templates/` |
+| Fonts and colour files | `https://brand.deployferry.io/downloads/fonts/`, `https://brand.deployferry.io/downloads/colour/` |
 
 ### Logo
 
-All under `https://brand.deployferry.io/assets/logo/`.
-
-| File | Use |
-|---|---|
-| `ferry-logo-dark.svg` | The default: ink logo on stone, paper or white |
-| `ferry-logo-light.svg` | On ink, ink deep and photographs |
-| `ferry-logo-green.svg` | Sage, one colour, for quiet placements such as email signatures |
-| `ferry-mark-*.svg` | The mark alone, where "ferry" is written nearby or space is tight: favicons, avatars |
-
-Logo rules:
-
-- The mark is two brackets and a boat. When it animates, the brackets draw first, then the boat slides out from behind them.
-- The wordmark is lower case. Write the name as "Ferry" in text.
-- Clear space on every side equals the height of the "f". Never narrower than 72px on screen; below that, use the mark alone.
-- Never recolour, outline, rotate, stretch or add effects. Never put the logo on a busy part of a photograph.
-- Never set "ferry" in another typeface beside the mark to make a new lockup.
+- `ferry-logo-dark` is the default, on stone, paper or white. `ferry-logo-light` on ink and photographs. `ferry-logo-green` for one-colour quiet placements.
+- The mark alone where "Ferry" is written nearby or space is tight: favicons, avatars.
+- Clear space on every side equals the height of the "f". Never narrower than 72px on screen; below that, use the mark.
+- Never recolour, outline, rotate, stretch or add effects. Never set "ferry" in another typeface beside the mark.
+- Write the name as "Ferry" in text.
 
 ### Illustration
 
-Under `https://brand.deployferry.io/assets/illustrations/` and `/assets/icons/`. Each drawing has a `-preview.webp` (1200px wide at most) for screens and a full-size `.webp`.
+Isometric technical drawings in the style of a service manual. Light from the upper left. Faces warm white `#FCFCF4`, shade taupe `#B3AAA3` and ink `#2B2C30`, one part in sage `#91A389`. No text in the drawing, no gradients, no glow.
 
-Isometric technical drawings in the style of a service manual: cutaways that open a machine, and exploded views that pull it apart. Light from the upper left. Faces in warm white `#FCFCF4`, shade in taupe `#B3AAA3` and ink `#2B2C30`, one part in sage `#91A389`. No text in the drawing, no gradients, no cast glow.
-
-- **Cutaways** show where something happens inside equipment: use beside text about a process or a system.
-- **Exploded views** show parts and how they fit: use beside text about integration or building.
-- **Icons** (alarm, cursor, document, gauge, lock) are the same style at a heavier outline, for single ideas at small sizes.
-- **Live figures** are the same drawings in HTML that react to the pointer. Use them on web pages only, one per screen.
-- Show the object whole. Don't crop through it, tile it, mask it into a shape or put text over it.
-- Sage stays on one part per drawing. Never recolour a drawing to match a section.
+- **Cutaways** show where something happens inside equipment: beside text about a process or a system.
+- **Exploded views** show parts and how they fit: beside text about integration or building.
+- **Icons** are the same style at a heavier outline, for single ideas at small sizes.
+- Show the object whole. Don't crop through it, tile it, mask it or put text over it. Sage stays on one part.
 
 ### Photography
 
-Under `https://brand.deployferry.io/assets/photography/`: a full-size `.jpg` and a 1200px `-preview.webp` of each.
-
-Real plants in motion: people in hard hats and hi-vis crossing the frame, blurred by movement, sharp machinery around them. Warm industrial light. Portrait 4:5.
-
-- Use it as a full-bleed band or a large single image beside a heading. Never as a thumbnail grid or a background under body copy.
-- No stock offices, people at laptops, glowing data, robots with faces or blue tech grading.
+Real plants in motion: people in hard hats and hi-vis crossing the frame, blurred by movement, sharp machinery around them. Portrait 4:5. Full-bleed band or one large image beside a heading. No stock offices, laptops, glowing data or blue grading.
 
 ## Colour
 
@@ -113,96 +104,111 @@ Use the token. Hex values are for tools that can't read CSS.
 | Token | Light | Dark | Use |
 |---|---|---|---|
 | `--canvas` | `#F4F2EC` | `#2B2C30` | The page |
-| `--surface-card` | `#FFFFFF` | `#2B2C30` + border | Cards and panels: white on stone, no stroke. On ink, an ink card with a `--border` hairline |
-| `--surface-paper` | `#FCFCF4` | `#464547` | A quiet raised surface where white is too hard |
-| `--surface-sand` | `#E5DDD5` | `#464547` | Warm band behind card modules |
-| `--ink` | `#2B2C30` | | Inverted band, footer, dark section ground |
-| `--ink-deep` | `#101319` | | Deepest band, code blocks, photographic ground |
+| `--surface-card` | `#FFFFFF` | `#2B2C30` + border | Cards and panels |
+| `--surface-paper` | `#FCFCF4` | `#333438` | A quiet raised surface |
+| `--surface-stone` | `#ECE9E4` | `#464547` | Bands behind card modules |
+| `--ink` / `--ink-deep` | `#2B2C30` / `#101319` | | Dark bands, code |
 | `--text-ink` | `#2B2C30` | `#FCFCF4` | All primary text |
-| `--text-muted` | `#615E5E` | `#D0CAC4` | Standfirsts, captions, meta, nav links at rest |
-| `--disabled` | `#98918C` | `#7D7875` | Disabled text and placeholders, never real content |
-| `--rule` | `#ECE9E4` | `#464547` | Hairlines: section rules, table rows |
-| `--border` | `#D0CAC4` | `#7D7875` | Card borders, secondary buttons, image frames |
-| `--border-strong` | `#B3AAA3` | `#98918C` | Input borders, blockquote rules |
-| `--action` | `#2B2C30` | `#FCFCF4` | Primary button at rest |
-| `--action-hover` | `#5B6F53` | `#A9B9A2` | Primary button on hover and focus |
-| `--mark` | `#5B6F53` | `#A9B9A2` | Text links, active nav, focus rings, checkboxes |
-| `--mark-strong` | `#41503A` | `#DEE6DB` | Pressed state and link hover |
-| `--brand-field` | `#748B6A` | | Large flat colour only: full-bleed bands, chart series 1. Never text |
-| `--mark-on-ink` | `#A9B9A2` | | The only sage allowed as text on a dark ground |
-| `--mark-wash` | `#EFF3ED` | `#2D3928` | Badge background, note callout |
-| `--annotation` | `#A46F51` | `#C8A692` | Figure numbers, margin notes. 18px and above |
-| `--annotation-strong` | `#83583F` | `#C8A692` | Annotation text at body size |
-| `--note-wash` | `#F6EEEA` | | Caveat callout, figure caption strip |
+| `--text-muted` | `#615E5E` | `#D0CAC4` | Standfirsts, captions, meta |
+| `--rule` | `#ECE9E4` | `#464547` | Hairlines |
+| `--border` | `#D0CAC4` | `#7D7875` | Card borders on ink, image frames |
+| `--border-strong` | `#B3AAA3` | `#98918C` | Input borders |
+| `--mark` | `#5B6F53` | `#A9B9A2` | Links, focus rings, checked controls |
+| `--mark-wash` | `#EFF3ED` | `#2D3928` | Badge and note backgrounds |
+| `--brand-field` | `#748B6A` | | Large flat colour, chart series 1. Never text |
+| `--footer-field` | `#A9B9A2` | | The sage footer and the sage ground |
+| `--annotation` | `#A46F51` | `#C8A692` | Figure numbers, tertiary buttons, the lift shadow |
 | `--data` | `#617E94` | `#9DB0BE` | Charts and diagrams only |
-| `--state-error` | `#9B3A2A` | | Form errors and destructive actions only |
-| `--footer-field` | `#A9B9A2` | | The sage footer ground |
+| `--state-error` | `#9B3A2A` | `#D47A66` | Errors and destructive actions only |
+| `--chart-1..6` | sage, blue, terracotta, taupe, pale sage, pale blue | | Chart series in this order |
 
-The light column is `ferry-colour.tokens.json`. The dark column is read from the dark sections of the website; `--action-text`, `--footer-field` and `--lift-shadow` are additions in `ferry.css` for the button text, the footer and the hover shadow.
-
-Rules:
-
-- **Stone is the page, ink is the contrast, sage is the signal.** Most of any layout is stone. Ink sections mark a change of pace. Sage is the link, the focus, the one part in a drawing, the footer.
-- **Sage is never body text on light.** Use `--mark` for links only. On ink, `--mark-on-ink` is the only sage text.
-- **Terracotta annotates.** Figure numbers, notes and the hover shadow on light grounds. Never a button, a background or a heading.
-- **Dusty blue is data.** Charts and diagrams only.
-- **No gradients**, except fades at the edge of a pinned bar.
+- **Stone is the page, ink is the contrast, sage is the signal.** Most of any layout is stone.
+- **Sage is never body text on light.** On ink, `--mark-on-ink` is the only sage text.
+- **Terracotta annotates.** Never a background or a heading.
+- **No gradients**, except fades at the edge of a scroll area.
 - **Dark is first-class.** Ink `#2B2C30`, never pure black or navy.
 
 ## Type
 
-| Style | Font | Size / line | Tracking | Use |
-|---|---|---|---|---|
-| Display | Montagu Slab 400 | 48 / 48 | -0.04em | The one page title |
-| Heading | Montagu Slab 400 | 40 / 40 | -0.043em | Section headings |
-| Title | Montagu Slab 500 | 32 / 35 | -0.03em | Statements in a sequence |
-| Card title | Montagu Slab 500 | 24 / 29 | -0.04em | Cards, list items |
-| Lead | Figtree 400 | 22 / 31 | 0 | The sentence under a heading |
-| Body | Figtree 400 | 18 / 26 | 0 | Running text |
-| Small | Figtree 400 | 15 / 22 | 0 | Captions, footer links |
-| Label | DM Mono 400 | 11 / 16, upper case | 0.02em | Nav, badges, chart ticks |
-| Action | DM Mono 500 | 14, upper case | 0.043em | Buttons and text calls to action |
+| Class | Font | Size / line (phone) | Use |
+|---|---|---|---|
+| `ferry-display` | Montagu Slab 400 | 64 / 1 (36) | The one hero line |
+| `ferry-h1` | Montagu Slab 400 | 48 / 1 (36) | Page titles |
+| `ferry-h2` | Montagu Slab 400 | 42 / 1.1 (30) | Section headings |
+| `ferry-h3` | Montagu Slab 400 | 32 / 1.15 (24) | Statements, sub-sections |
+| `ferry-h4` | Montagu Slab 600 | 24 (18) | Card titles |
+| `ferry-h5` | Montagu Slab 600 | 18 | Small titles |
+| `ferry-lead` | Figtree 400 | 22 / 1.4 (16) | The sentence under a heading |
+| `ferry-standfirst` | Figtree 400 | 18 | Intro paragraphs |
+| `ferry-body` | Figtree 400 | 16 / 1.5 | Running text |
+| `ferry-article` | Figtree 400 | 16 / 1.7 | Long reads |
+| `ferry-small` | Figtree 400 | 14 | Captions, footer links |
+| `ferry-caption` | Figtree 500 | 13 | Figure captions |
+| `ferry-label` | DM Mono 500 | 14 / 13, upper case | Buttons, nav, badges |
+| `ferry-label-sm` | DM Mono 500 | 12 / 16, upper case | Ticks, meta |
 
 - **Montagu Slab for headings, Figtree for reading, DM Mono for the small machine parts.** Never mono for a heading, never slab for body.
-- **Sentence case** for headings and body. Upper case only in the mono label and action styles.
-- **Headings that make a statement end with a full stop** ("Bring every constraint into view."). Titles that name a thing don't ("Ferry for Operations").
+- **Sentence case.** Upper case only in the mono styles.
+- **Statements end with a full stop** ("Bring every constraint into view."). Names don't ("Ferry for Operations").
 - **No emphasis.** No italics, bold or colour to stress a word.
-- **Line length**: body 40rem at most, lead 36rem.
 
-## Shape and depth
+## Layout
 
-- **Radius 4px** on cards, bands and images. Buttons and badges are full pills. Nothing else is round.
-- **Hairlines, not boxes.** 1px in `--rule` between rows; `--border` only on cards on ink and on secondary buttons.
-- **Cards on stone are white with no stroke.** Cards on ink are ink with a 1px `--border` outline.
-- **Hover is a lift**: the card rises 4px and a grainy shadow plate appears behind it, terracotta on light grounds, sage on ink (`ferry-lift`). Never an outline on hover.
-- **Motion** rises and fades in once as things scroll into view, 0.25 to 1.25s stagger, eased out. Scroll stays native on content pages: no snapping, no hijacking.
+| Width | Section padding | Side gutter |
+|---|---|---|
+| 1200px and up | 120px | 72px |
+| 810 to 1199px | 96px | 48px |
+| Under 810px | 72px | 20px |
+
+- **Radius 4px** on everything: buttons, cards, fields, images. Only avatars, status dots and the switch are round.
+- **Hairlines, not boxes.** 1px `--rule` between rows.
+- **Cards on stone are white with no stroke.** Cards on ink are ink with a 1px `--border`.
+
+## Motion
+
+- Add `data-motion` to an element: `rise` (24px up and fade), `fade`, `mask` (a line rises out of a mask), `scale` (an image settles from 1.04), `draw` (an SVG rule draws itself), `stagger` (headings, word by word), `lines`. Add `data-delay="0.2"` to offset.
+- Ease `cubic-bezier(.22, 1, .36, 1)`, 0.9s, children 0.1s apart. Things play once as they enter the view. Never on scroll back up, never looping, never on body copy longer than a paragraph.
+- **Hover is a lift** (`ferry-lift`): the card rises 4px and a grainy shadow plate appears behind it, terracotta on light grounds, sage on ink. Never an outline on hover.
+- Scroll stays native: no snapping, no hijacking. `prefers-reduced-motion` turns all of it off.
+- Films loop silently, start when in view, and have a poster.
 
 ## Components
 
-- **Button** (`ferry-btn`): an ink pill with the label in mono capitals and a trailing arrow badge. Secondary (`ferry-btn--secondary`) is outlined. Plain (`ferry-btn--plain`) drops the arrow.
-- **Text action** (`ferry-cta`): mono capitals and an arrow, for "Explore", "Read our research".
-- **Badge** (`ferry-badge`): sage wash pill in mono capitals.
-- **Card** (`ferry-card`), add `ferry-lift` when the whole card is a link.
-- **Footer**: sage field (`ferry-footer-field`) with link columns headed by mono labels.
+Every component has a page with a live demo, its code, states and best practices, and a markdown file for agents. Use these classes before writing anything new.
+
+**Foundations.** [State rules](https://brand.deployferry.io/components/state-rules.md)
+
+**Actions.** [Button](https://brand.deployferry.io/components/button.md), [Button group](https://brand.deployferry.io/components/button-group.md), [Toggle](https://brand.deployferry.io/components/toggle.md), [Text link](https://brand.deployferry.io/components/text-link.md), [Chip](https://brand.deployferry.io/components/chip.md)
+
+**Forms.** [Input and field](https://brand.deployferry.io/components/field.md), [Textarea](https://brand.deployferry.io/components/textarea.md), [Select](https://brand.deployferry.io/components/select.md), [Checkbox](https://brand.deployferry.io/components/checkbox.md), [Radio](https://brand.deployferry.io/components/radio.md), [Switch](https://brand.deployferry.io/components/switch.md), [Choice cards](https://brand.deployferry.io/components/choice-cards.md), [Slider](https://brand.deployferry.io/components/slider.md), [Input OTP](https://brand.deployferry.io/components/input-otp.md), [Combobox](https://brand.deployferry.io/components/combobox.md), [Calendar](https://brand.deployferry.io/components/calendar.md), [Date picker](https://brand.deployferry.io/components/date-picker.md)
+
+**Feedback.** [Alert](https://brand.deployferry.io/components/alert.md), [Toast](https://brand.deployferry.io/components/toast.md), [Progress](https://brand.deployferry.io/components/progress.md), [Spinner](https://brand.deployferry.io/components/spinner.md), [Skeleton](https://brand.deployferry.io/components/skeleton.md), [Empty state](https://brand.deployferry.io/components/empty-state.md), [Flag](https://brand.deployferry.io/components/flag.md)
+
+**Overlays.** [Dialog](https://brand.deployferry.io/components/dialog.md), [Sheet](https://brand.deployferry.io/components/sheet.md), [Popover](https://brand.deployferry.io/components/popover.md), [Tooltip](https://brand.deployferry.io/components/tooltip.md), [Dropdown menu](https://brand.deployferry.io/components/dropdown-menu.md), [Context menu](https://brand.deployferry.io/components/context-menu.md), [Command palette](https://brand.deployferry.io/components/command.md)
+
+**Display.** [Badge](https://brand.deployferry.io/components/badge.md), [Avatar](https://brand.deployferry.io/components/avatar.md), [Keyboard key](https://brand.deployferry.io/components/kbd.md), [Marker](https://brand.deployferry.io/components/marker.md), [Breadcrumb](https://brand.deployferry.io/components/breadcrumb.md), [Tabs](https://brand.deployferry.io/components/tabs.md), [Pagination](https://brand.deployferry.io/components/pagination.md), [Table](https://brand.deployferry.io/components/table.md), [Data table](https://brand.deployferry.io/components/data-table.md), [Chart](https://brand.deployferry.io/components/chart.md), [Item](https://brand.deployferry.io/components/item.md), [Collapsible and FAQ](https://brand.deployferry.io/components/collapsible.md), [Metric tile](https://brand.deployferry.io/components/metric.md), [Scroll area](https://brand.deployferry.io/components/scroll-area.md), [Resizable panes](https://brand.deployferry.io/components/resizable.md)
+
+**Product.** [Agent trace](https://brand.deployferry.io/components/trace.md), [Message thread](https://brand.deployferry.io/components/message-thread.md), [Sidebar rail](https://brand.deployferry.io/components/sidebar.md)
+
+**Website.** [Page hero](https://brand.deployferry.io/components/page-hero.md), [Section header](https://brand.deployferry.io/components/section-header.md), [Cards](https://brand.deployferry.io/components/card.md), [Illustration card](https://brand.deployferry.io/components/illustration-card.md), [CTA band](https://brand.deployferry.io/components/cta-band.md), [Flow steps](https://brand.deployferry.io/components/steps.md), [Timeline](https://brand.deployferry.io/components/timeline.md), [Navigation bar](https://brand.deployferry.io/components/nav.md), [Footer](https://brand.deployferry.io/components/footer.md), [Logo component](https://brand.deployferry.io/components/logo.md), [Lift hover](https://brand.deployferry.io/components/lift.md), [Live figure](https://brand.deployferry.io/components/figure.md), [Browser frame](https://brand.deployferry.io/components/browser-frame.md)
+
+Buttons, the reference for every control: `ferry-btn` is ink with paper text, 4px radius, padding 15/24/14, DM Mono 14 upper case at 0.6px tracking. On hover it turns sage `#A9B9A2` with deep sage text `#2D3928`. `ferry-btn--secondary` is a stone wash, `ferry-btn--tertiary` is terracotta text with an arrow, `ferry-btn--icon` carries a sage badge with the arrow. One primary action per view.
 
 ## Writing
 
 Ferry writes like an engineer who has spent time on the floor. Short, concrete, sure.
 
-- **Name real things**: plants, sites, shifts, constraints, materials, capacity. Avoid "unlock", "revolutionise", "seamless", "cutting-edge".
+- **Name real things**: plants, sites, shifts, constraints, materials, capacity. Avoid "unlock", "revolutionise", "seamless", "cutting-edge", "leverage".
 - **One idea per sentence.** Cut adjectives before cutting facts.
 - **No em dashes.** Rewrite with a comma or a full stop.
 - **No leading zeros**: "1", never "01", including step numbers.
 - **No eyebrow labels over sections.** The only exceptions are Data / Workflows / Agents on the Platform Mainframe section, and the "Mission statement" label.
 - **Deployment has two stages**: Proof of Concept and Deployment.
+- **Dates** as 29 Oct 2026. Times as 14:05. Numbers with thin grouping: 27,500 bph.
 - **Each page gets its own images.** Don't reuse an image across pages.
 
-Examples from the site:
-
-- "Bring every constraint into view."
-- "Pursue the questions there was never time to ask."
-- "Ferry connects disparate systems, giving agents access to the data and engineering knowledge behind every operation."
+Examples from the site: "Bring every constraint into view." "Pursue the questions there was never time to ask."
 
 ## Not Ferry
 
-Stock photos of offices, AI sparkles, glowing brains or circuits, purple or neon tech gradients, emoji, robots with faces, 3D blobs, glass and blur panels, heavy drop shadows, title case headings, tracked capital eyebrows above headings.
+Stock photos of offices, AI sparkles, glowing brains or circuits, purple or neon gradients, emoji, robots with faces, 3D blobs, glass and blur panels, heavy drop shadows, title case headings, tracked capital eyebrows above headings, pill-shaped buttons.
