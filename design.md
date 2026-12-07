@@ -70,7 +70,7 @@ Never redraw the logo, recolour an asset or generate stand-in imagery. Every fil
 | Icons | `https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/` alarm, cursor, document, gauge, lock, binder, server-stack, hard-hat, layered-frame, bar-blocks, monitor-trend, magnifier, governor |
 | Photography | `https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/` in-motion-01..04 and 23 more from the website and careers site (full .jpg and -preview.webp). The list with tags is in `https://yyyyyyyyuri.github.io/ferry-brand/catalog.json` |
 | Live figures (HTML) | `https://yyyyyyyyuri.github.io/ferry-brand/figures/` rack, cabinet, shredder, survey, multitool |
-| Brand films | `https://yyyyyyyyuri.github.io/ferry-brand/media/motion/` conference loop, hero loop, 404 loop (the prompt for a new booth film is on resources/motion/#make) |
+| Brand films | `https://yyyyyyyyuri.github.io/ferry-brand/media/motion/` conference loop, hero loop, 404 loop (the prompt for a new brand film is on resources/motion/#make) |
 | Product films | `https://yyyyyyyyuri.github.io/ferry-brand/media/films/` with posters in `https://yyyyyyyyuri.github.io/ferry-brand/media/posters/` |
 | Product stills | `https://yyyyyyyyuri.github.io/ferry-brand/assets/product/` |
 | Templates | `https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/` |
