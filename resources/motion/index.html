@@ -50,26 +50,27 @@ STEP 3. THE FILM
 Build a playable animatic in one HTML page: a deterministic frame(t) function, a play bar, and each section in its own block so one section can change length without moving the others. When I approve it, export it frame by frame (never screen-record in real time): 60 fps, H.264 at CRF 17, plus a small review copy under 25 MB. Send me the stills, then the animatic, then the MP4, and say what you could not do.
 
 THE LOOK
-- The world is isometric 3D, built in three.js, drawn in the Ferry illustration style: warm white faces, taupe and ink shade, an ink outline, one sage part. Units, pipe runs and instruments at a believable scale.
-- Two worlds: paper (the physical plant, in colour) and ink (what the AI sees: dots, wireframes, tags, data on the dark slate). Moving from one to the other is the main trick: the plant dissolves into dots, dots settle back into the plant, the plant turns into a wireframe and its software lands on it in layers.
+- The world is isometric 3D, built in three.js, drawn like the Ferry illustrations, not like a 3D render. Flat cel shading with three tones and no lit gradients: faces toward the upper left warm white #FCFCF4, side faces taupe #B3AAA3, faces away from the light ink #2B2C30 or a dark taupe. A bold ink outline #2B2C30 on every silhouette and crease, about 2 px at 1080 (an edge or outline pass, not a 1 px wireframe). One part in sage #91A389, the part the film is about. Units, pipe runs and instruments at a believable scale, with enough detail (flanges, ladders, supports) to read as a real plant.
+- Two worlds: paper (the physical plant, in colour, on stone) and ink (what the AI sees: paper-coloured dots, wireframes, tags and data on ink #2B2C30). In the ink world sage marks only what matters: the active tag, the path being traced. Moving from one to the other is the main trick: the plant dissolves into dots, dots settle back into the plant, the plant turns into a wireframe and its software lands on it in layers.
 - Graphics sit full screen on the dark scene, never in white panels. Cards come in one at a time with a short sage sweep.
 - Product films play full frame, with a one-line caption at the bottom.
-- Headlines in Montagu Slab 400, revealed word by word with a short lift. Body in Figtree, tags and labels in DM Mono capitals. The Ferry logo sits small in one corner the whole time.
+- Headlines in Montagu Slab 400, sentence case, revealed word by word with a short lift. Every headline is fully on screen for at least 2 s before it leaves. Body in Figtree, tags and labels in DM Mono capitals. The Ferry logo sits small in one corner the whole time: dark on light scenes, light on dark scenes, crossfading when the ground changes.
 
 THE CAMERA
 - One continuous camera where you can. Orthographic only: perspective cameras and offline renderers gave seams and glitches every time we tried them.
 - About 30 degrees up. Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. Orbits go clockwise seen from above.
 - The moves that worked: start locked on one small part and pull out to the whole site; jump cuts between real parts, orbiting each one slowly with its tag pinned at the centre; a slow orbit while something builds; a hold on the wide shot for the end card.
 - Play with scale: a button, a valve, a plant, a district.
-- If it loops, the last frame must be the first frame.
+- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0, and the loop joins with no repeated frame.
 - Give the depth buffer 24 bits (stencil on), or close-ups get a saw-tooth edge.
-- The grade on every 3D shot: natural depth of field focused on the centre of the screen, a light handheld drift made of a few slow sines keyed to film time (zero at the loop point), a soft glow and fine film grain. No vignette, no focus pulls, no camera shake, no flashes.
+- The grade on every 3D shot: natural depth of field focused on the centre of the screen, a light handheld drift made of a few slow sines keyed to film time (zero at the loop point), a soft glow (a faint bloom on the lightest areas, never a halo) and fine film grain (about 3% luminance noise, changing every frame). Depth blur at most 7 px at 1080. No vignette, no focus pulls, no camera shake, no flashes.
 
 ENERGY
 - Calm: holds of 4 s or more, slow pulls, cuts every 5 to 8 s.
 - Medium: cuts every 3 to 5 s, orbits at about 5 degrees a second.
 - Punchy: cuts every 1.5 to 3 s, faster pulls, jump cuts on the beat. Still no flashes or shake.
 - Whatever the energy, leave reading time: about 3 s per headline line. Exits take about 0.9 s.
+- Short films (under 15 s) can&#x27;t hold all of this: keep one idea and one headline, scale every hold down in proportion, and never cut the headline&#x27;s 2 s on screen.
 
 RULES
 - Everything is fictional: plants, lines, tags and numbers. No customer names or logos, no real figures, no competitor or AI model names.
@@ -102,26 +103,27 @@ STEP 3. THE FILM
 Build a playable animatic in one HTML page: a deterministic frame(t) function, a play bar, and each section in its own block so one section can change length without moving the others. When I approve it, export it frame by frame (never screen-record in real time): 60 fps, H.264 at CRF 17, plus a small review copy under 25 MB. Send me the stills, then the animatic, then the MP4, and say what you could not do.
 
 THE LOOK
-- The world is isometric 3D, built in three.js, drawn in the Ferry illustration style: warm white faces, taupe and ink shade, an ink outline, one sage part. Units, pipe runs and instruments at a believable scale.
-- Two worlds: paper (the physical plant, in colour) and ink (what the AI sees: dots, wireframes, tags, data on the dark slate). Moving from one to the other is the main trick: the plant dissolves into dots, dots settle back into the plant, the plant turns into a wireframe and its software lands on it in layers.
+- The world is isometric 3D, built in three.js, drawn like the Ferry illustrations, not like a 3D render. Flat cel shading with three tones and no lit gradients: faces toward the upper left warm white #FCFCF4, side faces taupe #B3AAA3, faces away from the light ink #2B2C30 or a dark taupe. A bold ink outline #2B2C30 on every silhouette and crease, about 2 px at 1080 (an edge or outline pass, not a 1 px wireframe). One part in sage #91A389, the part the film is about. Units, pipe runs and instruments at a believable scale, with enough detail (flanges, ladders, supports) to read as a real plant.
+- Two worlds: paper (the physical plant, in colour, on stone) and ink (what the AI sees: paper-coloured dots, wireframes, tags and data on ink #2B2C30). In the ink world sage marks only what matters: the active tag, the path being traced. Moving from one to the other is the main trick: the plant dissolves into dots, dots settle back into the plant, the plant turns into a wireframe and its software lands on it in layers.
 - Graphics sit full screen on the dark scene, never in white panels. Cards come in one at a time with a short sage sweep.
 - Product films play full frame, with a one-line caption at the bottom.
-- Headlines in Montagu Slab 400, revealed word by word with a short lift. Body in Figtree, tags and labels in DM Mono capitals. The Ferry logo sits small in one corner the whole time.
+- Headlines in Montagu Slab 400, sentence case, revealed word by word with a short lift. Every headline is fully on screen for at least 2 s before it leaves. Body in Figtree, tags and labels in DM Mono capitals. The Ferry logo sits small in one corner the whole time: dark on light scenes, light on dark scenes, crossfading when the ground changes.
 
 THE CAMERA
 - One continuous camera where you can. Orthographic only: perspective cameras and offline renderers gave seams and glitches every time we tried them.
 - About 30 degrees up. Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. Orbits go clockwise seen from above.
 - The moves that worked: start locked on one small part and pull out to the whole site; jump cuts between real parts, orbiting each one slowly with its tag pinned at the centre; a slow orbit while something builds; a hold on the wide shot for the end card.
 - Play with scale: a button, a valve, a plant, a district.
-- If it loops, the last frame must be the first frame.
+- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0, and the loop joins with no repeated frame.
 - Give the depth buffer 24 bits (stencil on), or close-ups get a saw-tooth edge.
-- The grade on every 3D shot: natural depth of field focused on the centre of the screen, a light handheld drift made of a few slow sines keyed to film time (zero at the loop point), a soft glow and fine film grain. No vignette, no focus pulls, no camera shake, no flashes.
+- The grade on every 3D shot: natural depth of field focused on the centre of the screen, a light handheld drift made of a few slow sines keyed to film time (zero at the loop point), a soft glow (a faint bloom on the lightest areas, never a halo) and fine film grain (about 3% luminance noise, changing every frame). Depth blur at most 7 px at 1080. No vignette, no focus pulls, no camera shake, no flashes.
 
 ENERGY
 - Calm: holds of 4 s or more, slow pulls, cuts every 5 to 8 s.
 - Medium: cuts every 3 to 5 s, orbits at about 5 degrees a second.
 - Punchy: cuts every 1.5 to 3 s, faster pulls, jump cuts on the beat. Still no flashes or shake.
 - Whatever the energy, leave reading time: about 3 s per headline line. Exits take about 0.9 s.
+- Short films (under 15 s) can&#x27;t hold all of this: keep one idea and one headline, scale every hold down in proportion, and never cut the headline&#x27;s 2 s on screen.
 
 RULES
 - Everything is fictional: plants, lines, tags and numbers. No customer names or logos, no real figures, no competitor or AI model names.
