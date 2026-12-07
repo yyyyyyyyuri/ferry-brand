@@ -28,7 +28,7 @@
   {
    "path": "llms.txt",
    "group": "rules",
-   "bytes": 24000,
+   "bytes": 24171,
    "use": "Map of the site.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/llms.txt"
   },
@@ -3260,6 +3260,42 @@
    "fps": 24
   },
   {
+   "path": "media/camera/ferry-camera-orbit-cuts.mp4",
+   "group": "camera-moves",
+   "format": "mp4",
+   "bytes": 2087543,
+   "use": "The three basic camera moves for brand films, cut from the conference loop: pull out, orbit, orbit and push in.",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/camera/ferry-camera-orbit-cuts.mp4",
+   "width": 1280,
+   "height": 720,
+   "seconds": 10.4,
+   "fps": 30
+  },
+  {
+   "path": "media/camera/ferry-camera-orbit-push-in.mp4",
+   "group": "camera-moves",
+   "format": "mp4",
+   "bytes": 1282413,
+   "use": "The three basic camera moves for brand films, cut from the conference loop: pull out, orbit, orbit and push in.",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/camera/ferry-camera-orbit-push-in.mp4",
+   "width": 1280,
+   "height": 720,
+   "seconds": 13.5,
+   "fps": 30
+  },
+  {
+   "path": "media/camera/ferry-camera-pull-out.mp4",
+   "group": "camera-moves",
+   "format": "mp4",
+   "bytes": 897939,
+   "use": "The three basic camera moves for brand films, cut from the conference loop: pull out, orbit, orbit and push in.",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/camera/ferry-camera-pull-out.mp4",
+   "width": 1280,
+   "height": 720,
+   "seconds": 10.2,
+   "fps": 30
+  },
+  {
    "path": "media/films/ferry-line14-tray-v1-stop-diagnose.mp4",
    "group": "product-films",
    "format": "mp4",
@@ -3484,6 +3520,36 @@
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-404-loop.jpg",
    "width": 960,
    "height": 400
+  },
+  {
+   "path": "media/posters/ferry-camera-orbit-cuts.jpg",
+   "group": "posters",
+   "format": "jpg",
+   "bytes": 73213,
+   "use": "Poster frames for every film, 960px JPG.",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-camera-orbit-cuts.jpg",
+   "width": 960,
+   "height": 540
+  },
+  {
+   "path": "media/posters/ferry-camera-orbit-push-in.jpg",
+   "group": "posters",
+   "format": "jpg",
+   "bytes": 43952,
+   "use": "Poster frames for every film, 960px JPG.",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-camera-orbit-push-in.jpg",
+   "width": 960,
+   "height": 540
+  },
+  {
+   "path": "media/posters/ferry-camera-pull-out.jpg",
+   "group": "posters",
+   "format": "jpg",
+   "bytes": 16854,
+   "use": "Poster frames for every film, 960px JPG.",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-camera-pull-out.jpg",
+   "width": 960,
+   "height": 540
   },
   {
    "path": "media/posters/ferry-conference-loop.jpg",

@@ -24,6 +24,7 @@ Start with https://yyyyyyyyuri.github.io/ferry-brand/design.md. Build with https
 - https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/: Slide and page previews of the templates.
 - https://yyyyyyyyuri.github.io/ferry-brand/figures/: Live HTML figures that react to the pointer. Web only, one per screen.
 - https://yyyyyyyyuri.github.io/ferry-brand/media/motion/: Brand films: conference loop, hero loop, 404 loop. Silent, loop.
+- https://yyyyyyyyuri.github.io/ferry-brand/media/camera/: The three basic camera moves for brand films, cut from the conference loop: pull out, orbit, orbit and push in.
 - https://yyyyyyyyuri.github.io/ferry-brand/media/films/: Product demo films for the website and the line scenarios.
 - https://yyyyyyyyuri.github.io/ferry-brand/media/posters/: Poster frames for every film, 960px JPG.
 - https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/: PowerPoint templates: decks, case study, LinkedIn post and banner.

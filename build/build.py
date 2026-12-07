@@ -26,6 +26,7 @@ USES = [
     ("assets/templates/", "template-previews", "Slide and page previews of the templates."),
     ("figures/", "figures", "Live HTML figures that react to the pointer. Web only, one per screen."),
     ("media/motion/", "brand-films", "Brand films: conference loop, hero loop, 404 loop. Silent, loop."),
+    ("media/camera/", "camera-moves", "The three basic camera moves for brand films, cut from the conference loop: pull out, orbit, orbit and push in."),
     ("media/films/", "product-films", "Product demo films for the website and the line scenarios."),
     ("media/posters/", "posters", "Poster frames for every film, 960px JPG."),
     ("downloads/templates/", "templates", "PowerPoint templates: decks, case study, LinkedIn post and banner."),

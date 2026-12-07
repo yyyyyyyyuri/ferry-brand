@@ -20,7 +20,7 @@ Ask me these questions, all in one message, and wait for my answers. Suggest a d
 2. Where will it play? A booth TV, a keynote screen, the website, social, a deck.
 3. How long should it be, and should it loop?
 4. How energetic should it be? Calm, medium or punchy.
-5. The camera: orbit around it, push in to one part, pull out from one part to the whole, or a mix. Suggest one.
+5. The camera. Offer the three basic moves and link me to the previews at https://yyyyyyyyuri.github.io/ferry-brand/resources/motion/#camera: Pull out (start on one small part, pull back to the whole), Orbit (turn slowly around a part, about 5 degrees a second, or cut between parts that each turn), Orbit and push in (circle round and dive into one part). Suggest one, or a mix.
 6. Format: 16:9 at 1920×1080, 4:5 or 9:16 for social.
 Then write back a short plan: the object or objects, which part is sage, and the camera path as keys (time, azimuth, elevation, zoom, what is at the centre of the frame). Wait for my OK.
 

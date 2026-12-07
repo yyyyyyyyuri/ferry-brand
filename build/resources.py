@@ -84,6 +84,11 @@ module.exports = { theme: { extend: ferry } }""", lang="js")),
     cp = copytext(PROMPT, "Copy prompt").replace("data-copy-text", 'data-copy-label="Prompt copied" data-copy-text', 1)
     pr = f'<div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0">{cp}</div><pre>{E(PROMPT)}</pre></div>'
     body = (sec("Conference loop", conf, sub="Silent, 1920×1080, loops with no seam: the last frame is the first.")
+            + sec("Camera moves", grid([
+                film_tile("camera/ferry-camera-pull-out", "Pull out", "Start locked on one small part, then pull back to the whole plant on a steady zoom while turning slowly. The opener."),
+                film_tile("camera/ferry-camera-orbit-cuts", "Orbit", "Cut between parts; each one turns slowly, about 5 degrees a second, with its tag held at the centre."),
+                film_tile("camera/ferry-camera-orbit-push-in", "Orbit and push in", "Circle round and dive into one part until it fills the frame. The ending that closes the loop.")], 3),
+                sub="The three basic moves, cut from the conference loop. Pick one or mix them when the skill asks how the camera moves.", id="camera")
             + sec("Make a film like it", '<p class="g-lede">This prompt is how the conference loop was made: Ferry 3D objects, built with the <a class=ferry-link href=~/resources/skills/>ferry-figure skill</a>, and one camera moving around them. Copy it and paste it into Claude Code or another AI coding agent, or install the ferry-brand-film skill, which holds the same recipe. It asks what to show, how long and how energetic the film should be and how the camera moves, then shows the objects and stills for your approval before the film.</p>' + pr
                   + rules(["<b>Stills first.</b> The agent shows a contact sheet before any animation. Approve the look, then the motion.",
                                                       "<b>Words are drafts</b> until the brand team approves them.",

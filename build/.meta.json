@@ -1728,5 +1728,51 @@
 "ferry.css:1796649612257103999": {
 "bytes": 61756,
 "ext": "CSS"
+},
+"ferry.css:1796649749673658791": {
+"bytes": 61756,
+"ext": "CSS"
+},
+"media/camera/ferry-camera-pull-out.mp4:1796649732041325833": {
+"bytes": 897939,
+"ext": "MP4",
+"w": 1280,
+"h": 720,
+"fps": 30,
+"dur": 10.2
+},
+"media/camera/ferry-camera-orbit-cuts.mp4:1796649734519415457": {
+"bytes": 2087543,
+"ext": "MP4",
+"w": 1280,
+"h": 720,
+"fps": 30,
+"dur": 10.4
+},
+"media/camera/ferry-camera-orbit-push-in.mp4:1796649736913198041": {
+"bytes": 1282413,
+"ext": "MP4",
+"w": 1280,
+"h": 720,
+"fps": 30,
+"dur": 13.5
+},
+"media/posters/ferry-camera-orbit-cuts.jpg:1796649734596271166": {
+"bytes": 73213,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-camera-orbit-push-in.jpg:1796649736992737874": {
+"bytes": 43952,
+"ext": "JPG",
+"w": 960,
+"h": 540
+},
+"media/posters/ferry-camera-pull-out.jpg:1796649732105363541": {
+"bytes": 16854,
+"ext": "JPG",
+"w": 960,
+"h": 540
 }
 }
