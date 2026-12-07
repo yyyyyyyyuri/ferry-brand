@@ -36,7 +36,7 @@ def build_overview():
         ("overview/logo/", '<img src="~/assets/logo/ferry-logo-dark.svg" alt="" style="max-width:52%">', "Logo", "The mark and wordmark, clear space, sizes and misuse.", "g-canvas"),
         ("overview/colour/", vis_colour, "Colour", "Stone, ink and one sage signal, as tokens for light and dark.", ""),
         ("overview/type/", '<span style="font:400 72px/1 var(--font-slab);letter-spacing:-.02em;color:#2B2C30">Aa</span>', "Type", "Montagu Slab, Figtree and DM Mono at the website's sizes.", "g-canvas"),
-        ("overview/motion/", '<video src="~/media/motion/ferry-conveyor-belt-01.mp4" poster="~/media/posters/ferry-conveyor-belt-01.jpg" muted loop playsinline preload="none" data-autoplay></video>', "Motion", "Rise, mask, stagger, the lift, and the films.", "g-fill"),
+        ("overview/motion/", '<video src="~/media/motion/ferry-hero-loop.mp4" poster="~/media/posters/ferry-hero-loop.jpg" muted loop playsinline preload="none" data-autoplay></video>', "Motion", "Rise, mask, stagger, the lift, and the films.", "g-fill"),
         ("overview/illustration/", '<img src="~/assets/illustrations/ferry-illustration-cutaway-05-preview.webp" alt="">', "Illustration", "Isometric cutaways and exploded views, like a service manual.", "g-stone"),
         ("overview/photography/", '<img src="~/assets/photography/ferry-photography-in-motion-02-preview.webp" alt="">', "Photography", "Real plants, people in motion.", "g-fill"),
         ("components/", '<span style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:20px"><span class="ferry-btn" style="pointer-events:none">Talk to us</span><span class="ferry-badge">Investigating</span><span class="ferry-chip" aria-pressed="true" style="pointer-events:none">Line 82</span></span>', "Components", f"{len(COMPONENTS)} parts with live demos, code and rules.", "g-canvas"),
@@ -59,7 +59,7 @@ def build_overview():
         ("overview/voice/", "Tone of voice", "How Ferry writes."),
         ("resources/logos/", "Logo files", "SVG and PNG, every colourway, favicons."),
         ("resources/fonts/", "Fonts", "The three families to download."),
-        ("resources/motion/", "Brand films", "The conveyor belts, hero and booth loops."),
+        ("resources/motion/", "Brand films", "The conference loop, its prompt, and the website loops."),
         ("resources/product/films/", "Product films", "Eighteen demo films with posters."),
         ("resources/social/", "Social", "Share image and post sizes."),
         ("resources/email-signature/", "Email signature", "Fill in your details and copy."),
@@ -245,9 +245,9 @@ def build_overview():
 <section data-motion="stagger">...</section>"""), sub="The presets are ported from FerryMotion.tsx on the website, with the same timings."),
         psecs,
         sec("Lift", demo('<a class="ferry-card ferry-lift" href="#" onclick="return false" style="display:grid;gap:12px;width:280px"><h3 class="ferry-h4">Hover me</h3><p class="ferry-small ferry-muted">4px up over a grainy shadow.</p><span class="ferry-btn ferry-btn--tertiary">Explore</span></a>'), sub="The hover for whole-card links. Details on the <a class=ferry-link href=~/components/lift/>Lift</a> page."),
-        sec("Films", grid([tile("", "Conveyor belt", facts("media/motion/ferry-conveyor-belt-01.mp4"), "Brand loop for screens and social.", "", "", "16/9", True, video="media/motion/ferry-conveyor-belt-01.mp4", poster="media/posters/ferry-conveyor-belt-01.jpg"),
+        sec("Films", grid([tile("", "Conference loop", facts("media/motion/ferry-conference-loop.mp4"), "The booth film. <a class=ferry-link href=~/resources/motion/#make>Make one for another event</a>.", "", "", "16/9", True, video="media/motion/ferry-conference-loop.mp4", poster="media/posters/ferry-conference-loop.jpg"),
                                tile("", "Product film", facts("media/films/ferry-operations.mp4"), "The product at work on a fictional line.", "", "", "16/9", True, video="media/films/ferry-operations.mp4", poster="media/posters/ferry-operations.jpg")], 2)
-            + rules(["<b>Product films</b> are screen-recording style: slow zooms into the part that matters, a drawn cursor, and a seamless loop. Every line, plant and number is fictional.", "<b>Brand loops</b> move the drawings on a conveyor at a steady pace. No camera shake, no flashes.", "<b>No sound</b> on the website. Films autoplay muted and pause when off screen.", "All files are on <a class=ferry-link href=~/resources/motion/>Brand films</a> and <a class=ferry-link href=~/resources/product/films/>Product films</a>."])),
+            + rules(["<b>Product films</b> are screen-recording style: slow zooms into the part that matters, a drawn cursor, and a seamless loop. Every line, plant and number is fictional.", "<b>Brand films</b> use one continuous isometric camera on slow, eased moves and loop with no seam. No camera shake, no flashes.", "<b>No sound</b> on the website. Films autoplay muted and pause when off screen.", "All files are on <a class=ferry-link href=~/resources/motion/>Brand films</a> and <a class=ferry-link href=~/resources/product/films/>Product films</a>."])),
     ])
     page("overview/motion/", "Motion", "Overview", "Rise once on one long ease, lift on hover, films that show real work. Every preset here runs on ferry.js with the website's timings.", body, kw="animation ease stagger rise mask lift reduced motion films video")
 

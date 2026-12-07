@@ -23,7 +23,7 @@ Start with https://yyyyyyyyuri.github.io/ferry-brand/design.md. Build with https
 - https://yyyyyyyyuri.github.io/ferry-brand/assets/social/: Share image, 1200×630.
 - https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/: Slide and page previews of the templates.
 - https://yyyyyyyyuri.github.io/ferry-brand/figures/: Live HTML figures that react to the pointer. Web only, one per screen.
-- https://yyyyyyyyuri.github.io/ferry-brand/media/motion/: Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.
+- https://yyyyyyyyuri.github.io/ferry-brand/media/motion/: Brand films: conference loop, hero loop, 404 loop. Silent, loop.
 - https://yyyyyyyyuri.github.io/ferry-brand/media/films/: Product demo films for the website and the line scenarios.
 - https://yyyyyyyyuri.github.io/ferry-brand/media/posters/: Poster frames for every film, 960px JPG.
 - https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/: PowerPoint templates: decks, case study, LinkedIn post and banner.
@@ -62,7 +62,7 @@ Start with https://yyyyyyyyuri.github.io/ferry-brand/design.md. Build with https
 - [Icons](https://yyyyyyyyuri.github.io/ferry-brand/resources/icons/): Every drawn icon. Interface glyphs are characters, on the Iconography page.
 - [Photography](https://yyyyyyyyuri.github.io/ferry-brand/resources/photography/): Every photograph on the website and the careers site: in motion, documentary and archive.
 - [Live figures](https://yyyyyyyyuri.github.io/ferry-brand/resources/figures/): The drawings as live HTML that react to the pointer.
-- [Brand films](https://yyyyyyyyuri.github.io/ferry-brand/resources/motion/): Loops of the drawings at work, for screens, social, stands and the website.
+- [Brand films](https://yyyyyyyyuri.github.io/ferry-brand/resources/motion/): The conference loop and the website loops, with the prompt that makes a new booth film for any event.
 - [Product films](https://yyyyyyyyuri.github.io/ferry-brand/resources/product/films/): The product at work: six website films and twelve line scenarios, each with a poster frame.
 - [Product stills](https://yyyyyyyyuri.github.io/ferry-brand/resources/product/stills/): Four screens of the product at 3200×1800, for slides and documents.
 - [Social](https://yyyyyyyyuri.github.io/ferry-brand/resources/social/): The share image and the sizes for every post, cover and banner.

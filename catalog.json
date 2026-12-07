@@ -7,7 +7,7 @@
   {
    "path": "design.md",
    "group": "rules",
-   "bytes": 18614,
+   "bytes": 18661,
    "use": "The whole brand for agents. Read first.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/design.md"
   },
@@ -28,7 +28,7 @@
   {
    "path": "llms.txt",
    "group": "rules",
-   "bytes": 23838,
+   "bytes": 23848,
    "use": "Map of the site.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/llms.txt"
   },
@@ -3228,7 +3228,7 @@
    "group": "brand-films",
    "format": "mp4",
    "bytes": 838962,
-   "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
+   "use": "Brand films: conference loop, hero loop, 404 loop. Silent, loop.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-404-loop.mp4",
    "width": 1200,
    "height": 500,
@@ -3240,7 +3240,7 @@
    "group": "brand-films",
    "format": "mp4",
    "bytes": 46447376,
-   "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
+   "use": "Brand films: conference loop, hero loop, 404 loop. Silent, loop.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conference-loop.mp4",
    "width": 1920,
    "height": 1080,
@@ -3248,35 +3248,11 @@
    "fps": 30
   },
   {
-   "path": "media/motion/ferry-conveyor-belt-01.mp4",
-   "group": "brand-films",
-   "format": "mp4",
-   "bytes": 286646,
-   "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
-   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conveyor-belt-01.mp4",
-   "width": 1920,
-   "height": 1048,
-   "seconds": 10.0,
-   "fps": 24
-  },
-  {
-   "path": "media/motion/ferry-conveyor-belt-02.mp4",
-   "group": "brand-films",
-   "format": "mp4",
-   "bytes": 414016,
-   "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
-   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conveyor-belt-02.mp4",
-   "width": 1920,
-   "height": 1048,
-   "seconds": 11.4,
-   "fps": 24
-  },
-  {
    "path": "media/motion/ferry-hero-loop.mp4",
    "group": "brand-films",
    "format": "mp4",
    "bytes": 1287416,
-   "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
+   "use": "Brand films: conference loop, hero loop, 404 loop. Silent, loop.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-hero-loop.mp4",
    "width": 1280,
    "height": 720,
@@ -3518,26 +3494,6 @@
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-conference-loop.jpg",
    "width": 960,
    "height": 540
-  },
-  {
-   "path": "media/posters/ferry-conveyor-belt-01.jpg",
-   "group": "posters",
-   "format": "jpg",
-   "bytes": 60555,
-   "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-conveyor-belt-01.jpg",
-   "width": 960,
-   "height": 524
-  },
-  {
-   "path": "media/posters/ferry-conveyor-belt-02.jpg",
-   "group": "posters",
-   "format": "jpg",
-   "bytes": 60516,
-   "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-conveyor-belt-02.jpg",
-   "width": 960,
-   "height": 524
   },
   {
    "path": "media/posters/ferry-hero-loop.jpg",

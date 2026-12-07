@@ -70,7 +70,7 @@ Never redraw the logo, recolour an asset or generate stand-in imagery. Every fil
 | Icons | `{{SITE}}/assets/icons/` alarm, cursor, document, gauge, lock, binder, server-stack, hard-hat, layered-frame, bar-blocks, monitor-trend, magnifier, governor |
 | Photography | `{{SITE}}/assets/photography/` in-motion-01..04 and 23 more from the website and careers site (full .jpg and -preview.webp). The list with tags is in `{{SITE}}/catalog.json` |
 | Live figures (HTML) | `{{SITE}}/figures/` rack, cabinet, shredder, survey, multitool |
-| Brand films | `{{SITE}}/media/motion/` conveyor belts, hero loop, 404 loop, conference loop |
+| Brand films | `{{SITE}}/media/motion/` conference loop, hero loop, 404 loop (the prompt for a new booth film is on resources/motion/#make) |
 | Product films | `{{SITE}}/media/films/` with posters in `{{SITE}}/media/posters/` |
 | Product stills | `{{SITE}}/assets/product/` |
 | Templates | `{{SITE}}/downloads/templates/` |

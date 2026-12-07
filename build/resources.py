@@ -1,4 +1,5 @@
 """Resources: every file with its purpose, exact size, format and download."""
+import json
 from kit import *
 
 
@@ -76,13 +77,24 @@ module.exports = { theme: { extend: ferry } }""", lang="js")),
     page("resources/figures/", "Live figures", "Resources", "The drawings as live HTML that react to the pointer.", body, kw="interactive hairline figure html pointer")
 
     # ------------------------------------------------------------ motion films
-    brand = [film_tile("motion/ferry-conveyor-belt-01", "Conveyor belt 1", "Drawings ride a conveyor. Screens, social, the end of a deck."),
-             film_tile("motion/ferry-conveyor-belt-02", "Conveyor belt 2", "The second conveyor loop, with other machines."),
-             film_tile("motion/ferry-hero-loop", "Hero loop", "The homepage hero background, 10 seconds, loops cleanly."),
-             film_tile("motion/ferry-404-loop", "404 loop", "The not-found page. A wide strip for a banner or an error state."),
-             film_tile("motion/ferry-conference-loop", "Conference loop", "The booth screen film, 3.5 minutes, for a TV on a stand. Big file.", controls=True)]
-    body = sec("Brand films", grid(brand, 2), sub="Silent loops. They play on this page when you scroll to them.") + sec("Rules", rules(["Loop them muted. Never add music on the website.", "Never cut them into a montage or speed them up.", "For a booth or a screen, use the conference loop at 1920×1080."]))
-    page("resources/motion/", "Brand films", "Resources", "Loops of the drawings at work, for screens, social, stands and the website.", body, kw="video mp4 animation loop conveyor conference booth", short="Brand films")
+    from loop_prompt import PROMPT, SLOTS
+    conf = film_tile("motion/ferry-conference-loop", "Conference loop", "The booth film from Düsseldorf: one camera from a valve button out to the whole plant and back, about 3.5 minutes. For a TV on a stand. Big file.", controls=True)
+    loops = [film_tile("motion/ferry-hero-loop", "Hero loop", "The homepage hero background, 10 seconds, loops cleanly."),
+             film_tile("motion/ferry-404-loop", "404 loop", "The not-found page. A wide strip for a banner or an error state.")]
+    gem = json.dumps({"loop": dict(prompt=PROMPT, slots=[dict(id=a, label=b, eg=c) for a, b, c in SLOTS], accent=False)}).replace("</", "<\\/")
+    builder = (f'<div class="g-builder" data-builder><div class="g-slots" data-slots></div>'
+               f'<div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0"><button class="ferry-btn ferry-btn--secondary ferry-btn--sm" type="button" data-copy-text="" data-copy-label="Prompt copied" data-out-copy>Copy prompt</button></div><pre data-out></pre></div></div>'
+               f'<script type="application/json" id="g-gems">{gem}</script>')
+    body = (sec("Conference loop", conf, sub="Silent, 1920×1080, loops with no seam: the last frame is the first.")
+            + sec("Make one for another event", f'<p class="g-lede">The prompt below is the whole recipe behind the conference loop: the shots, the cameras, the grade, the headlines and what we learned making it. Fill in the event and the place, copy it, and paste it into Claude Code or another AI coding agent. It builds the film in the browser and exports an MP4.</p>' + builder
+                  + rules(["<b>Stills first.</b> The prompt asks for a contact sheet before any animation. Approve the look, then the motion.",
+                           "<b>Keep the headlines.</b> They are approved copy. New lines go to the brand team before they go on a screen.",
+                           "<b>Same camera, new place.</b> One orthographic camera, 30 degrees up, one easing curve, clockwise orbits, and a last frame that matches the first.",
+                           "<b>Show it before the stand.</b> Play the MP4 on the real screen from across a room: headlines should read at 5 metres."]),
+                  sub="Fill in the blanks, copy the prompt, paste it into an AI coding agent.", id="make")
+            + sec("Website loops", grid(loops, 2), sub="Silent loops. They play on this page when you scroll to them.")
+            + sec("Rules", rules(["Loop them muted. Never add music on the website.", "Never cut them into a montage or speed them up.", "For a booth or a screen, use the conference loop at 1920×1080."])))
+    page("resources/motion/", "Brand films", "Resources", "The conference loop and the website loops, with the prompt that makes a new booth film for any event.", body, kw="video mp4 animation loop conference booth event prompt camera", short="Brand films")
 
     # ------------------------------------------------------------ product films
     main = [film_tile("films/ferry-supply-plan", "Supply plan", "Ferry for Supply Chains: a plan built against every constraint."),
