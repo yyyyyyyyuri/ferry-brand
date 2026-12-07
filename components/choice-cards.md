@@ -2,7 +2,7 @@
 
 Large answers to one question, as the line agent asks the operator. From the product's questionnaire.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/choice-cards/. On the website it is the Framer component Questionnaire.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/choice-cards/. On the website it is the Framer component Questionnaire.
 
 ## Questionnaire
 

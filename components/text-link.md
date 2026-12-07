@@ -2,7 +2,7 @@
 
 Links inside running text, in the mark colour with a 1px underline.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/text-link/.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/text-link/.
 
 ## In a sentence
 

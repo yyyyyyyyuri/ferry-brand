@@ -2,7 +2,7 @@
 
 Interrupts to ask for a decision or a short form. Also the confirm step before something is lost.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/dialog/. On the website it is the Framer component FerryDialog.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/dialog/. On the website it is the Framer component FerryDialog.
 
 ## Dialog
 

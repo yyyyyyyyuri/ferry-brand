@@ -2,7 +2,7 @@
 
 A text input with its label, help and error. The field is the unit: label, control and message, 8px apart.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/field/. On the website it is the Framer component FerryUI Field.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/field/. On the website it is the Framer component FerryUI Field.
 
 ## Field
 

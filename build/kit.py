@@ -4,7 +4,10 @@ import html, json, re, subprocess, textwrap
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://brand.deployferry.io"
+DOMAIN = "https://brand.deployferry.io"
+GITHUB = "https://yyyyyyyyuri.github.io/ferry-brand"  # GitHub Pages without the custom domain
+DOMAIN_LIVE = False  # once brand.deployferry.io resolves: flip to True and put the CNAME file back (brand.deployferry.io)
+SITE = DOMAIN if DOMAIN_LIVE else GITHUB
 E = html.escape
 PAGES = []          # dicts: path, title, group, desc, body, kw, short
 COMPONENTS = []     # component definitions, also written as markdown

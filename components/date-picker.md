@@ -2,7 +2,7 @@
 
 A field that opens a calendar. It shows "29 Oct 2026" and sends the ISO date.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/date-picker/. On the website it is the Framer component FerryDatePicker.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/date-picker/. On the website it is the Framer component FerryDatePicker.
 
 ## Date picker
 

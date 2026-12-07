@@ -2,7 +2,7 @@
 
 Starts an action. Square-cornered, with the label in DM Mono capitals. Ported from the website's Button component.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/button/. On the website it is the Framer component Button (Type: Primary, Secondary, Tertiary, Icon · Ground: Light, Dark, Sage).
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/button/. On the website it is the Framer component Button (Type: Primary, Secondary, Tertiary, Icon · Ground: Light, Dark, Sage).
 
 ## Types
 

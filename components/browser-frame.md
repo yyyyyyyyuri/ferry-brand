@@ -2,7 +2,7 @@
 
 The frame that holds a product film on the website.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/browser-frame/. On the website it is the Framer component BrowserFrame.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/browser-frame/. On the website it is the Framer component BrowserFrame.
 
 ## Frame
 
@@ -12,7 +12,7 @@ The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry
     <span style="width:8px;height:8px;border-radius:50%;background:var(--border)"></span><span style="width:8px;height:8px;border-radius:50%;background:var(--border)"></span><span style="width:8px;height:8px;border-radius:50%;background:var(--border)"></span>
     <span class="ferry-label-sm ferry-muted" style="margin-left:12px">app.deployferry.io</span>
   </div>
-  <video src="https://brand.deployferry.io/media/films/ferry-operations.mp4" poster="https://brand.deployferry.io/media/posters/ferry-operations.jpg" muted loop playsinline autoplay style="display:block;width:100%"></video>
+  <video src="https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-operations.mp4" poster="https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-operations.jpg" muted loop playsinline autoplay style="display:block;width:100%"></video>
 </figure>
 ```
 

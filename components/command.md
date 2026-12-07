@@ -2,7 +2,7 @@
 
 Search and jump with the keyboard. Ctrl K or ⌘K. This guide's search is this component.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/command/. On the website it is the Framer component FerryCommand.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/command/. On the website it is the Framer component FerryCommand.
 
 ## Command
 

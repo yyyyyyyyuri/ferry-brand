@@ -2,7 +2,7 @@
 
 A short note about something that just happened. Bottom right, gone after 5 seconds, paused while hovered.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/toast/. On the website it is the Framer component FerryToast.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/toast/. On the website it is the Framer component FerryToast.
 
 ## Toasts
 

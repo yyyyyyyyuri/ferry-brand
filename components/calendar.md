@@ -2,7 +2,7 @@
 
 A month to pick a day from. Weeks start on Monday; today has a sage dot.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/calendar/. On the website it is the Framer component FerryCalendar.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/calendar/. On the website it is the Framer component FerryCalendar.
 
 ## Calendar
 

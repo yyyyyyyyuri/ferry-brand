@@ -2,7 +2,7 @@
 
 How rest, hover, focus, selected, invalid and disabled look on every control, so a new control can be drawn the same way.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/state-rules/.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/state-rules/.
 
 ## Every state on one control
 

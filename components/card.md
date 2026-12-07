@@ -2,7 +2,7 @@
 
 White panels on stone: research, role, principle and person cards. Whole-card links lift on hover.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/card/. On the website it is the Framer component CaseStudyCard, ResearchCard, RoleCard, PrincipleCard, PersonCard.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/card/. On the website it is the Framer component CaseStudyCard, ResearchCard, RoleCard, PrincipleCard, PersonCard.
 
 ## Research card
 
@@ -19,7 +19,7 @@ The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry
 
 ```html
 <div class="ferry-card" style="display:grid;gap:14px;width:300px">
-  <img src="https://brand.deployferry.io/assets/icons/ferry-icon-gauge-preview.webp" alt="" style="height:120px;width:auto;justify-self:start">
+  <img src="https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-gauge-preview.webp" alt="" style="height:120px;width:auto;justify-self:start">
   <h3 class="ferry-h4">Measure before we model</h3>
   <p class="ferry-small ferry-muted">Every claim starts from a reading on the plant.</p>
 </div>

@@ -2,42 +2,42 @@
  "name": "Ferry brand guide",
  "version": 2,
  "updated": "2026-12-07",
- "site": "https://brand.deployferry.io",
+ "site": "https://yyyyyyyyuri.github.io/ferry-brand",
  "files": [
   {
    "path": "design.md",
    "group": "rules",
-   "bytes": 17496,
+   "bytes": 18614,
    "use": "The whole brand for agents. Read first.",
-   "url": "https://brand.deployferry.io/design.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/design.md"
   },
   {
    "path": "ferry.css",
    "group": "kit",
    "bytes": 61756,
    "use": "Tokens for light and dark, type, every component.",
-   "url": "https://brand.deployferry.io/ferry.css"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/ferry.css"
   },
   {
    "path": "ferry.js",
    "group": "kit",
    "bytes": 36961,
    "use": "Motion, lift, overlays, form controls, charts, toasts.",
-   "url": "https://brand.deployferry.io/ferry.js"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/ferry.js"
   },
   {
    "path": "llms.txt",
    "group": "rules",
-   "bytes": 21381,
+   "bytes": 23838,
    "use": "Map of the site.",
-   "url": "https://brand.deployferry.io/llms.txt"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/llms.txt"
   },
   {
    "path": "catalog.json",
    "group": "rules",
    "bytes": null,
    "use": "Every file with its URL.",
-   "url": "https://brand.deployferry.io/catalog.json"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/catalog.json"
   },
   {
    "path": "assets/logo/ferry-logo-dark.png",
@@ -45,7 +45,7 @@
    "format": "png",
    "bytes": 41906,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-logo-dark.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-logo-dark.png",
    "width": 1200,
    "height": 285
   },
@@ -55,7 +55,7 @@
    "format": "svg",
    "bytes": 3411,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-logo-dark.svg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-logo-dark.svg",
    "width": 346,
    "height": 82
   },
@@ -65,7 +65,7 @@
    "format": "png",
    "bytes": 50814,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-logo-green.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-logo-green.png",
    "width": 1200,
    "height": 285
   },
@@ -75,7 +75,7 @@
    "format": "svg",
    "bytes": 3411,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-logo-green.svg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-logo-green.svg",
    "width": 346,
    "height": 82
   },
@@ -85,7 +85,7 @@
    "format": "png",
    "bytes": 51048,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-logo-light.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-logo-light.png",
    "width": 1200,
    "height": 285
   },
@@ -95,7 +95,7 @@
    "format": "svg",
    "bytes": 3411,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-logo-light.svg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-logo-light.svg",
    "width": 346,
    "height": 82
   },
@@ -105,7 +105,7 @@
    "format": "svg",
    "bytes": 1053,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-mark-dark.svg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-mark-dark.svg",
    "width": 150,
    "height": 74
   },
@@ -115,7 +115,7 @@
    "format": "svg",
    "bytes": 1053,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-mark-green.svg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-mark-green.svg",
    "width": 150,
    "height": 74
   },
@@ -125,7 +125,7 @@
    "format": "svg",
    "bytes": 1053,
    "use": "Logo and mark. dark = ink, for light grounds (default); light = for ink and photographs; green = one-colour sage.",
-   "url": "https://brand.deployferry.io/assets/logo/ferry-mark-light.svg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/ferry-mark-light.svg",
    "width": 150,
    "height": 74
   },
@@ -135,7 +135,7 @@
    "format": "png",
    "bytes": 4274,
    "use": "Favicons and the Apple touch icon.",
-   "url": "https://brand.deployferry.io/assets/favicon/ferry-apple-touch-180.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/favicon/ferry-apple-touch-180.png",
    "width": 180,
    "height": 180
   },
@@ -145,7 +145,7 @@
    "format": "png",
    "bytes": 14492,
    "use": "Favicons and the Apple touch icon.",
-   "url": "https://brand.deployferry.io/assets/favicon/ferry-favicon-dark-512.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/favicon/ferry-favicon-dark-512.png",
    "width": 512,
    "height": 512
   },
@@ -155,7 +155,7 @@
    "format": "png",
    "bytes": 15279,
    "use": "Favicons and the Apple touch icon.",
-   "url": "https://brand.deployferry.io/assets/favicon/ferry-favicon-light-512.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/favicon/ferry-favicon-light-512.png",
    "width": 512,
    "height": 512
   },
@@ -165,7 +165,7 @@
    "format": "webp",
    "bytes": 72330,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-alarm-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-alarm-preview.webp",
    "width": 1200,
    "height": 1045,
    "title": "Alarm",
@@ -177,7 +177,7 @@
    "used_on": [
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-alarm.webp",
@@ -185,7 +185,7 @@
    "format": "webp",
    "bytes": 123560,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-alarm.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-alarm.webp",
    "width": 1476,
    "height": 1285,
    "title": "Alarm",
@@ -197,7 +197,7 @@
    "used_on": [
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-bar-blocks-preview.webp",
@@ -205,7 +205,7 @@
    "format": "webp",
    "bytes": 10226,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-bar-blocks-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-bar-blocks-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Bar blocks",
@@ -216,7 +216,7 @@
    "used_on": [
     "https://deployferry.io/platform"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-bar-blocks.webp",
@@ -224,7 +224,7 @@
    "format": "webp",
    "bytes": 13436,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-bar-blocks.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-bar-blocks.webp",
    "width": 512,
    "height": 512,
    "title": "Bar blocks",
@@ -235,7 +235,7 @@
    "used_on": [
     "https://deployferry.io/platform"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-binder-preview.webp",
@@ -243,7 +243,7 @@
    "format": "webp",
    "bytes": 9592,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-binder-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-binder-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Binder",
@@ -254,7 +254,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-binder.webp",
@@ -262,7 +262,7 @@
    "format": "webp",
    "bytes": 17602,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-binder.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-binder.webp",
    "width": 512,
    "height": 512,
    "title": "Binder",
@@ -273,7 +273,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-cursor-preview.webp",
@@ -281,7 +281,7 @@
    "format": "webp",
    "bytes": 12390,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-cursor-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-cursor-preview.webp",
    "width": 464,
    "height": 445,
    "title": "Cursor",
@@ -290,7 +290,7 @@
     "software"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-cursor.webp",
@@ -298,7 +298,7 @@
    "format": "webp",
    "bytes": 15154,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-cursor.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-cursor.webp",
    "width": 464,
    "height": 445,
    "title": "Cursor",
@@ -307,7 +307,7 @@
     "software"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-document-preview.webp",
@@ -315,7 +315,7 @@
    "format": "webp",
    "bytes": 85426,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-document-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-document-preview.webp",
    "width": 1200,
    "height": 843,
    "title": "Document",
@@ -326,7 +326,7 @@
    "used_on": [
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-document.webp",
@@ -334,7 +334,7 @@
    "format": "webp",
    "bytes": 175632,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-document.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-document.webp",
    "width": 1780,
    "height": 1250,
    "title": "Document",
@@ -345,7 +345,7 @@
    "used_on": [
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-gauge-preview.webp",
@@ -353,7 +353,7 @@
    "format": "webp",
    "bytes": 65176,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-gauge-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-gauge-preview.webp",
    "width": 1200,
    "height": 1185,
    "title": "Gauge",
@@ -366,7 +366,7 @@
     "https://deployferry.io/use-cases",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-gauge.webp",
@@ -374,7 +374,7 @@
    "format": "webp",
    "bytes": 98754,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-gauge.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-gauge.webp",
    "width": 1330,
    "height": 1313,
    "title": "Gauge",
@@ -387,7 +387,7 @@
     "https://deployferry.io/use-cases",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-governor-preview.webp",
@@ -395,7 +395,7 @@
    "format": "webp",
    "bytes": 32226,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-governor-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-governor-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Governor",
@@ -408,7 +408,7 @@
     "https://deployferry.io/research",
     "https://deployferry.io/research/the-judgment-loop"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-governor.webp",
@@ -416,7 +416,7 @@
    "format": "webp",
    "bytes": 95060,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-governor.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-governor.webp",
    "width": 1024,
    "height": 1024,
    "title": "Governor",
@@ -429,7 +429,7 @@
     "https://deployferry.io/research",
     "https://deployferry.io/research/the-judgment-loop"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-hard-hat-preview.webp",
@@ -437,7 +437,7 @@
    "format": "webp",
    "bytes": 16142,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-hard-hat-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-hard-hat-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Hard hat",
@@ -449,7 +449,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-hard-hat.webp",
@@ -457,7 +457,7 @@
    "format": "webp",
    "bytes": 14394,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-hard-hat.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-hard-hat.webp",
    "width": 512,
    "height": 512,
    "title": "Hard hat",
@@ -469,7 +469,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-layered-frame-preview.webp",
@@ -477,7 +477,7 @@
    "format": "webp",
    "bytes": 14846,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-layered-frame-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-layered-frame-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Layered frame",
@@ -490,7 +490,7 @@
     "https://deployferry.io/platform",
     "https://deployferry.io/supply-chain"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-layered-frame.webp",
@@ -498,7 +498,7 @@
    "format": "webp",
    "bytes": 15868,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-layered-frame.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-layered-frame.webp",
    "width": 512,
    "height": 512,
    "title": "Layered frame",
@@ -511,7 +511,7 @@
     "https://deployferry.io/platform",
     "https://deployferry.io/supply-chain"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-lock-preview.webp",
@@ -519,7 +519,7 @@
    "format": "webp",
    "bytes": 15520,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-lock-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-lock-preview.webp",
    "width": 400,
    "height": 622,
    "title": "Lock",
@@ -531,7 +531,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-lock.webp",
@@ -539,7 +539,7 @@
    "format": "webp",
    "bytes": 19424,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-lock.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-lock.webp",
    "width": 400,
    "height": 622,
    "title": "Lock",
@@ -551,7 +551,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-magnifier-preview.webp",
@@ -559,7 +559,7 @@
    "format": "webp",
    "bytes": 12690,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-magnifier-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-magnifier-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Magnifier",
@@ -570,7 +570,7 @@
    "used_on": [
     "https://deployferry.io/platform"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-magnifier.webp",
@@ -578,7 +578,7 @@
    "format": "webp",
    "bytes": 16312,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-magnifier.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-magnifier.webp",
    "width": 512,
    "height": 512,
    "title": "Magnifier",
@@ -589,7 +589,7 @@
    "used_on": [
     "https://deployferry.io/platform"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-monitor-trend-preview.webp",
@@ -597,7 +597,7 @@
    "format": "webp",
    "bytes": 10954,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-monitor-trend-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-monitor-trend-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Monitor trend",
@@ -609,7 +609,7 @@
    "used_on": [
     "https://deployferry.io/platform"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-monitor-trend.webp",
@@ -617,7 +617,7 @@
    "format": "webp",
    "bytes": 13254,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-monitor-trend.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-monitor-trend.webp",
    "width": 512,
    "height": 512,
    "title": "Monitor trend",
@@ -629,7 +629,7 @@
    "used_on": [
     "https://deployferry.io/platform"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-server-stack-preview.webp",
@@ -637,7 +637,7 @@
    "format": "webp",
    "bytes": 13348,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-server-stack-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-server-stack-preview.webp",
    "width": 512,
    "height": 512,
    "title": "Server stack",
@@ -649,7 +649,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/icons/ferry-icon-server-stack.webp",
@@ -657,7 +657,7 @@
    "format": "webp",
    "bytes": 19856,
    "use": "Drawn icons, isometric, heavy outline. -preview.webp is 1200px or less.",
-   "url": "https://brand.deployferry.io/assets/icons/ferry-icon-server-stack.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/ferry-icon-server-stack.webp",
    "width": 512,
    "height": 512,
    "title": "Server stack",
@@ -669,7 +669,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#icon"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#icon"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-01-preview.webp",
@@ -677,7 +677,7 @@
    "format": "webp",
    "bytes": 154896,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-01-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-01-preview.webp",
    "width": 1200,
    "height": 849,
    "title": "Control room building",
@@ -686,7 +686,7 @@
     "control room"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-01.webp",
@@ -694,7 +694,7 @@
    "format": "webp",
    "bytes": 446448,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-01.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-01.webp",
    "width": 2050,
    "height": 1449,
    "title": "Control room building",
@@ -703,7 +703,7 @@
     "control room"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-02-preview.webp",
@@ -711,7 +711,7 @@
    "format": "webp",
    "bytes": 182064,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-02-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-02-preview.webp",
    "width": 1200,
    "height": 1059,
    "title": "Labeller",
@@ -722,7 +722,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-02.webp",
@@ -730,7 +730,7 @@
    "format": "webp",
    "bytes": 390078,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-02.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-02.webp",
    "width": 1647,
    "height": 1453,
    "title": "Labeller",
@@ -741,7 +741,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-03-preview.webp",
@@ -749,7 +749,7 @@
    "format": "webp",
    "bytes": 57546,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-03-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-03-preview.webp",
    "width": 624,
    "height": 671,
    "title": "Emergency stop",
@@ -761,7 +761,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-03.webp",
@@ -769,7 +769,7 @@
    "format": "webp",
    "bytes": 72542,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-03.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-03.webp",
    "width": 624,
    "height": 671,
    "title": "Emergency stop",
@@ -781,7 +781,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-04-preview.webp",
@@ -789,7 +789,7 @@
    "format": "webp",
    "bytes": 64462,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-04-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-04-preview.webp",
    "width": 927,
    "height": 674,
    "title": "Motor and drive",
@@ -798,7 +798,7 @@
     "drives"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-04.webp",
@@ -806,7 +806,7 @@
    "format": "webp",
    "bytes": 80780,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-04.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-04.webp",
    "width": 927,
    "height": 674,
    "title": "Motor and drive",
@@ -815,7 +815,7 @@
     "drives"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-05-preview.webp",
@@ -823,7 +823,7 @@
    "format": "webp",
    "bytes": 159068,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-05-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-05-preview.webp",
    "width": 1200,
    "height": 989,
    "title": "Turbine",
@@ -835,7 +835,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-05.webp",
@@ -843,7 +843,7 @@
    "format": "webp",
    "bytes": 350848,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-05.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-05.webp",
    "width": 1744,
    "height": 1436,
    "title": "Turbine",
@@ -855,7 +855,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-06-preview.webp",
@@ -863,7 +863,7 @@
    "format": "webp",
    "bytes": 130682,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-06-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-06-preview.webp",
    "width": 1200,
    "height": 757,
    "title": "Rotary filler",
@@ -872,7 +872,7 @@
     "bottling"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-06.webp",
@@ -880,7 +880,7 @@
    "format": "webp",
    "bytes": 427444,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-06.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-06.webp",
    "width": 2299,
    "height": 1449,
    "title": "Rotary filler",
@@ -889,7 +889,7 @@
     "bottling"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-07-preview.webp",
@@ -897,7 +897,7 @@
    "format": "webp",
    "bytes": 152556,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-07-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-07-preview.webp",
    "width": 1200,
    "height": 802,
    "title": "Bottling line",
@@ -907,7 +907,7 @@
     "packaging"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-07.webp",
@@ -915,7 +915,7 @@
    "format": "webp",
    "bytes": 440176,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-07.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-07.webp",
    "width": 2135,
    "height": 1426,
    "title": "Bottling line",
@@ -925,7 +925,7 @@
     "packaging"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-08-preview.webp",
@@ -933,7 +933,7 @@
    "format": "webp",
    "bytes": 159224,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-08-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-08-preview.webp",
    "width": 1200,
    "height": 1132,
    "title": "Label printer",
@@ -952,7 +952,7 @@
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
     "https://deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-08.webp",
@@ -960,7 +960,7 @@
    "format": "webp",
    "bytes": 322042,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-08.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-08.webp",
    "width": 1517,
    "height": 1431,
    "title": "Label printer",
@@ -979,7 +979,7 @@
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
     "https://deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-09-preview.webp",
@@ -987,7 +987,7 @@
    "format": "webp",
    "bytes": 152016,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-09-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-09-preview.webp",
    "width": 1200,
    "height": 767,
    "title": "Silos and elevator",
@@ -996,7 +996,7 @@
     "process"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-09.webp",
@@ -1004,7 +1004,7 @@
    "format": "webp",
    "bytes": 460422,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-09.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-09.webp",
    "width": 2272,
    "height": 1451,
    "title": "Silos and elevator",
@@ -1013,7 +1013,7 @@
     "process"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-10-preview.webp",
@@ -1021,7 +1021,7 @@
    "format": "webp",
    "bytes": 126996,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-10-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-10-preview.webp",
    "width": 642,
    "height": 1395,
    "title": "Process column",
@@ -1030,7 +1030,7 @@
     "process"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-10.webp",
@@ -1038,7 +1038,7 @@
    "format": "webp",
    "bytes": 162594,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-10.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-10.webp",
    "width": 642,
    "height": 1395,
    "title": "Process column",
@@ -1047,7 +1047,7 @@
     "process"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11-a-preview.webp",
@@ -1055,7 +1055,7 @@
    "format": "webp",
    "bytes": 62354,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11-a-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11-a-preview.webp",
    "width": 1200,
    "height": 1059,
    "title": "Labeller build, step 1",
@@ -1065,7 +1065,7 @@
     "sequence"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11-a.webp",
@@ -1073,7 +1073,7 @@
    "format": "webp",
    "bytes": 135628,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11-a.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11-a.webp",
    "width": 1647,
    "height": 1453,
    "title": "Labeller build, step 1",
@@ -1083,7 +1083,7 @@
     "sequence"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11-b-preview.webp",
@@ -1091,7 +1091,7 @@
    "format": "webp",
    "bytes": 123404,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11-b-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11-b-preview.webp",
    "width": 1200,
    "height": 1059,
    "title": "Labeller build, step 2",
@@ -1101,7 +1101,7 @@
     "sequence"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11-b.webp",
@@ -1109,7 +1109,7 @@
    "format": "webp",
    "bytes": 261202,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11-b.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11-b.webp",
    "width": 1647,
    "height": 1453,
    "title": "Labeller build, step 2",
@@ -1119,7 +1119,7 @@
     "sequence"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11-c-preview.webp",
@@ -1127,7 +1127,7 @@
    "format": "webp",
    "bytes": 182064,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11-c-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11-c-preview.webp",
    "width": 1200,
    "height": 1059,
    "title": "Labeller build, step 3",
@@ -1137,7 +1137,7 @@
     "sequence"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11-c.webp",
@@ -1145,7 +1145,7 @@
    "format": "webp",
    "bytes": 388810,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11-c.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11-c.webp",
    "width": 1647,
    "height": 1453,
    "title": "Labeller build, step 3",
@@ -1155,7 +1155,7 @@
     "sequence"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11-preview.webp",
@@ -1163,7 +1163,7 @@
    "format": "webp",
    "bytes": 139812,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11-preview.webp",
    "width": 1200,
    "height": 670,
    "title": "Distribution centre",
@@ -1172,7 +1172,7 @@
     "logistics"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-cutaway-11.webp",
@@ -1180,7 +1180,7 @@
    "format": "webp",
    "bytes": 644970,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-11.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-11.webp",
    "width": 2752,
    "height": 1536,
    "title": "Distribution centre",
@@ -1189,7 +1189,7 @@
     "logistics"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#cutaway"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#cutaway"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-01-preview.webp",
@@ -1197,7 +1197,7 @@
    "format": "webp",
    "bytes": 85280,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-01-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-01-preview.webp",
    "width": 649,
    "height": 1427,
    "title": "Dosing hopper",
@@ -1206,7 +1206,7 @@
     "process"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-01.webp",
@@ -1214,7 +1214,7 @@
    "format": "webp",
    "bytes": 106062,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-01.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-01.webp",
    "width": 649,
    "height": 1427,
    "title": "Dosing hopper",
@@ -1223,7 +1223,7 @@
     "process"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-02-preview.webp",
@@ -1231,7 +1231,7 @@
    "format": "webp",
    "bytes": 97532,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-02-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-02-preview.webp",
    "width": 1200,
    "height": 809,
    "title": "Label printer",
@@ -1242,7 +1242,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-02.webp",
@@ -1250,7 +1250,7 @@
    "format": "webp",
    "bytes": 235696,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-02.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-02.webp",
    "width": 1973,
    "height": 1330,
    "title": "Label printer",
@@ -1261,7 +1261,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-03-preview.webp",
@@ -1269,7 +1269,7 @@
    "format": "webp",
    "bytes": 117736,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-03-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-03-preview.webp",
    "width": 1200,
    "height": 672,
    "title": "Operator desk",
@@ -1278,7 +1278,7 @@
     "control room"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-03.webp",
@@ -1286,7 +1286,7 @@
    "format": "webp",
    "bytes": 398002,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-03.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-03.webp",
    "width": 2444,
    "height": 1367,
    "title": "Operator desk",
@@ -1295,7 +1295,7 @@
     "control room"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-04-preview.webp",
@@ -1303,7 +1303,7 @@
    "format": "webp",
    "bytes": 107436,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-04-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-04-preview.webp",
    "width": 1200,
    "height": 671,
    "title": "Filling module",
@@ -1312,7 +1312,7 @@
     "bottling"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-exploded-04.webp",
@@ -1320,7 +1320,7 @@
    "format": "webp",
    "bytes": 334324,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-exploded-04.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-exploded-04.webp",
    "width": 2423,
    "height": 1353,
    "title": "Filling module",
@@ -1329,7 +1329,7 @@
     "bottling"
    ],
    "used_on": [],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#exploded"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#exploded"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-control-cabinet-preview.webp",
@@ -1337,7 +1337,7 @@
    "format": "webp",
    "bytes": 24836,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-control-cabinet-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-control-cabinet-preview.webp",
    "width": 800,
    "height": 533,
    "title": "Control cabinet",
@@ -1348,7 +1348,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-control-cabinet.webp",
@@ -1356,7 +1356,7 @@
    "format": "webp",
    "bytes": 32910,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-control-cabinet.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-control-cabinet.webp",
    "width": 800,
    "height": 533,
    "title": "Control cabinet",
@@ -1367,7 +1367,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-field-backpack-preview.webp",
@@ -1375,7 +1375,7 @@
    "format": "webp",
    "bytes": 29496,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-field-backpack-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-field-backpack-preview.webp",
    "width": 800,
    "height": 533,
    "title": "Field backpack",
@@ -1387,7 +1387,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-field-backpack.webp",
@@ -1395,7 +1395,7 @@
    "format": "webp",
    "bytes": 39276,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-field-backpack.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-field-backpack.webp",
    "width": 800,
    "height": 533,
    "title": "Field backpack",
@@ -1407,7 +1407,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-gear-motor-preview.webp",
@@ -1415,7 +1415,7 @@
    "format": "webp",
    "bytes": 31068,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-gear-motor-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-gear-motor-preview.webp",
    "width": 800,
    "height": 533,
    "title": "Gear motor",
@@ -1426,7 +1426,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-gear-motor.webp",
@@ -1434,7 +1434,7 @@
    "format": "webp",
    "bytes": 41832,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-gear-motor.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-gear-motor.webp",
    "width": 800,
    "height": 533,
    "title": "Gear motor",
@@ -1445,7 +1445,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-sensor-preview.webp",
@@ -1453,7 +1453,7 @@
    "format": "webp",
    "bytes": 28598,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-sensor-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-sensor-preview.webp",
    "width": 1200,
    "height": 655,
    "title": "Sensor",
@@ -1466,7 +1466,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/illustrations/ferry-illustration-object-sensor.webp",
@@ -1474,7 +1474,7 @@
    "format": "webp",
    "bytes": 21578,
    "use": "Cutaways (a process inside equipment) and exploded views (parts and how they fit). -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/illustrations/ferry-illustration-object-sensor.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-object-sensor.webp",
    "width": 1408,
    "height": 768,
    "title": "Sensor",
@@ -1487,7 +1487,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#object"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#object"
   },
   {
    "path": "assets/photography/ferry-photography-archive-engine-house-preview.webp",
@@ -1495,7 +1495,7 @@
    "format": "webp",
    "bytes": 168024,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-archive-engine-house-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-archive-engine-house-preview.webp",
    "width": 1200,
    "height": 805,
    "title": "Engine house",
@@ -1515,7 +1515,7 @@
    "format": "jpg",
    "bytes": 312501,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-archive-engine-house.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-archive-engine-house.jpg",
    "width": 1264,
    "height": 848,
    "title": "Engine house",
@@ -1535,7 +1535,7 @@
    "format": "webp",
    "bytes": 54364,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-coffee-conversation-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-coffee-conversation-preview.webp",
    "width": 800,
    "height": 533,
    "title": "Coffee conversation",
@@ -1546,7 +1546,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-coffee-conversation.jpg",
@@ -1554,7 +1554,7 @@
    "format": "jpg",
    "bytes": 85568,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-coffee-conversation.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-coffee-conversation.jpg",
    "width": 800,
    "height": 533,
    "title": "Coffee conversation",
@@ -1565,7 +1565,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-control-room-day-preview.webp",
@@ -1573,7 +1573,7 @@
    "format": "webp",
    "bytes": 106740,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-control-room-day-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-control-room-day-preview.webp",
    "width": 1200,
    "height": 896,
    "title": "Control room, day",
@@ -1584,7 +1584,7 @@
    "used_on": [
     "https://deployferry.io/research/the-judgment-loop"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-control-room-day.jpg",
@@ -1592,7 +1592,7 @@
    "format": "jpg",
    "bytes": 230005,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-control-room-day.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-control-room-day.jpg",
    "width": 1200,
    "height": 896,
    "title": "Control room, day",
@@ -1603,7 +1603,7 @@
    "used_on": [
     "https://deployferry.io/research/the-judgment-loop"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-control-room-night-preview.webp",
@@ -1611,7 +1611,7 @@
    "format": "webp",
    "bytes": 55872,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-control-room-night-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-control-room-night-preview.webp",
    "width": 1200,
    "height": 805,
    "title": "Control room, night",
@@ -1623,7 +1623,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-control-room-night.jpg",
@@ -1631,7 +1631,7 @@
    "format": "jpg",
    "bytes": 187258,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-control-room-night.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-control-room-night.jpg",
    "width": 1264,
    "height": 848,
    "title": "Control room, night",
@@ -1643,7 +1643,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-dashboard-review-preview.webp",
@@ -1651,7 +1651,7 @@
    "format": "webp",
    "bytes": 51032,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-dashboard-review-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-dashboard-review-preview.webp",
    "width": 1200,
    "height": 800,
    "title": "Dashboard review",
@@ -1663,7 +1663,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-dashboard-review.jpg",
@@ -1671,7 +1671,7 @@
    "format": "jpg",
    "bytes": 109080,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-dashboard-review.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-dashboard-review.jpg",
    "width": 1200,
    "height": 800,
    "title": "Dashboard review",
@@ -1683,7 +1683,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-floor-briefing-preview.webp",
@@ -1691,7 +1691,7 @@
    "format": "webp",
    "bytes": 158696,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-floor-briefing-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-floor-briefing-preview.webp",
    "width": 1200,
    "height": 800,
    "title": "Floor briefing",
@@ -1703,7 +1703,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-floor-briefing.jpg",
@@ -1711,7 +1711,7 @@
    "format": "jpg",
    "bytes": 243712,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-floor-briefing.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-floor-briefing.jpg",
    "width": 1200,
    "height": 800,
    "title": "Floor briefing",
@@ -1723,7 +1723,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-floor-standup-preview.webp",
@@ -1731,7 +1731,7 @@
    "format": "webp",
    "bytes": 91300,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-floor-standup-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-floor-standup-preview.webp",
    "width": 1200,
    "height": 800,
    "title": "Floor stand-up",
@@ -1743,7 +1743,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-floor-standup.jpg",
@@ -1751,7 +1751,7 @@
    "format": "jpg",
    "bytes": 165027,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-floor-standup.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-floor-standup.jpg",
    "width": 1200,
    "height": 800,
    "title": "Floor stand-up",
@@ -1763,7 +1763,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-01-preview.webp",
@@ -1771,7 +1771,7 @@
    "format": "webp",
    "bytes": 146976,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-01-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-01-preview.webp",
    "width": 1200,
    "height": 1490,
    "title": "Bottling line walk",
@@ -1790,7 +1790,7 @@
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
     "https://deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-01.jpg",
@@ -1798,7 +1798,7 @@
    "format": "jpg",
    "bytes": 1348228,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-01.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-01.jpg",
    "width": 2326,
    "height": 2888,
    "title": "Bottling line walk",
@@ -1817,7 +1817,7 @@
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
     "https://deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-02-preview.webp",
@@ -1825,7 +1825,7 @@
    "format": "webp",
    "bytes": 173460,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-02-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-02-preview.webp",
    "width": 1200,
    "height": 1490,
    "title": "Lathe pass",
@@ -1837,7 +1837,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-02.jpg",
@@ -1845,7 +1845,7 @@
    "format": "jpg",
    "bytes": 1237874,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-02.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-02.jpg",
    "width": 2326,
    "height": 2888,
    "title": "Lathe pass",
@@ -1857,7 +1857,7 @@
     "https://deployferry.io/research/the-judgment-loop",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-03-preview.webp",
@@ -1865,7 +1865,7 @@
    "format": "webp",
    "bytes": 190272,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-03-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-03-preview.webp",
    "width": 1200,
    "height": 1490,
    "title": "Robot cell",
@@ -1884,7 +1884,7 @@
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
     "https://deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-03.jpg",
@@ -1892,7 +1892,7 @@
    "format": "jpg",
    "bytes": 1479834,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-03.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-03.jpg",
    "width": 2326,
    "height": 2888,
    "title": "Robot cell",
@@ -1911,7 +1911,7 @@
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
     "https://deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-04-preview.webp",
@@ -1919,7 +1919,7 @@
    "format": "webp",
    "bytes": 133488,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-04-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-04-preview.webp",
    "width": 1200,
    "height": 1490,
    "title": "Process hall gangway",
@@ -1930,7 +1930,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-in-motion-04.jpg",
@@ -1938,7 +1938,7 @@
    "format": "jpg",
    "bytes": 1307598,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-in-motion-04.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-in-motion-04.jpg",
    "width": 2326,
    "height": 2888,
    "title": "Process hall gangway",
@@ -1949,7 +1949,7 @@
    "used_on": [
     "https://deployferry.io/research"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-kiln-walkway-preview.webp",
@@ -1957,7 +1957,7 @@
    "format": "webp",
    "bytes": 184282,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-kiln-walkway-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-kiln-walkway-preview.webp",
    "width": 1200,
    "height": 1200,
    "title": "Kiln walkway",
@@ -1969,7 +1969,7 @@
    "used_on": [
     "https://deployferry.io/use-cases"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-kiln-walkway.jpg",
@@ -1977,7 +1977,7 @@
    "format": "jpg",
    "bytes": 990336,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-kiln-walkway.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-kiln-walkway.jpg",
    "width": 2048,
    "height": 2048,
    "title": "Kiln walkway",
@@ -1989,7 +1989,7 @@
    "used_on": [
     "https://deployferry.io/use-cases"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-line-walkthrough-preview.webp",
@@ -1997,7 +1997,7 @@
    "format": "webp",
    "bytes": 102696,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-line-walkthrough-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-line-walkthrough-preview.webp",
    "width": 1200,
    "height": 805,
    "title": "Line walkthrough",
@@ -2009,7 +2009,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-line-walkthrough.jpg",
@@ -2017,7 +2017,7 @@
    "format": "jpg",
    "bytes": 255169,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-line-walkthrough.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-line-walkthrough.jpg",
    "width": 1264,
    "height": 848,
    "title": "Line walkthrough",
@@ -2029,7 +2029,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-machine-hall-preview.webp",
@@ -2037,7 +2037,7 @@
    "format": "webp",
    "bytes": 63876,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-machine-hall-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-machine-hall-preview.webp",
    "width": 1200,
    "height": 509,
    "title": "Machine hall",
@@ -2048,7 +2048,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-machine-hall.jpg",
@@ -2056,7 +2056,7 @@
    "format": "jpg",
    "bytes": 242754,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-machine-hall.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-machine-hall.jpg",
    "width": 1584,
    "height": 672,
    "title": "Machine hall",
@@ -2067,7 +2067,7 @@
    "used_on": [
     "https://deployferry.io/operations"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-machine-shop-crew-preview.webp",
@@ -2075,7 +2075,7 @@
    "format": "webp",
    "bytes": 79888,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-machine-shop-crew-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-machine-shop-crew-preview.webp",
    "width": 1024,
    "height": 1024,
    "title": "Machine shop crew",
@@ -2087,7 +2087,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-machine-shop-crew.jpg",
@@ -2095,7 +2095,7 @@
    "format": "jpg",
    "bytes": 202172,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-machine-shop-crew.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-machine-shop-crew.jpg",
    "width": 1024,
    "height": 1024,
    "title": "Machine shop crew",
@@ -2107,7 +2107,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-machine-shop-gangway-preview.webp",
@@ -2115,7 +2115,7 @@
    "format": "webp",
    "bytes": 172926,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-machine-shop-gangway-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-machine-shop-gangway-preview.webp",
    "width": 1200,
    "height": 1200,
    "title": "Machine shop gangway",
@@ -2127,7 +2127,7 @@
     "https://deployferry.io/use-cases",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-machine-shop-gangway.jpg",
@@ -2135,7 +2135,7 @@
    "format": "jpg",
    "bytes": 1008494,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-machine-shop-gangway.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-machine-shop-gangway.jpg",
    "width": 2048,
    "height": 2048,
    "title": "Machine shop gangway",
@@ -2147,7 +2147,7 @@
     "https://deployferry.io/use-cases",
     "https://deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-mezzanine-overview-preview.webp",
@@ -2155,7 +2155,7 @@
    "format": "webp",
    "bytes": 80054,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-mezzanine-overview-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-mezzanine-overview-preview.webp",
    "width": 800,
    "height": 533,
    "title": "Mezzanine",
@@ -2167,7 +2167,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-mezzanine-overview.jpg",
@@ -2175,7 +2175,7 @@
    "format": "jpg",
    "bytes": 120788,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-mezzanine-overview.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-mezzanine-overview.jpg",
    "width": 800,
    "height": 533,
    "title": "Mezzanine",
@@ -2187,7 +2187,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-mill-gangway-preview.webp",
@@ -2195,7 +2195,7 @@
    "format": "webp",
    "bytes": 135382,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-mill-gangway-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-mill-gangway-preview.webp",
    "width": 1200,
    "height": 1200,
    "title": "Mill gangway",
@@ -2206,7 +2206,7 @@
    "used_on": [
     "https://deployferry.io/use-cases"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-mill-gangway.jpg",
@@ -2214,7 +2214,7 @@
    "format": "jpg",
    "bytes": 991550,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-mill-gangway.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-mill-gangway.jpg",
    "width": 2048,
    "height": 2048,
    "title": "Mill gangway",
@@ -2225,7 +2225,7 @@
    "used_on": [
     "https://deployferry.io/use-cases"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-plant-hall-wide-preview.webp",
@@ -2233,7 +2233,7 @@
    "format": "webp",
    "bytes": 100122,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-plant-hall-wide-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-plant-hall-wide-preview.webp",
    "width": 1200,
    "height": 509,
    "title": "Plant hall",
@@ -2244,7 +2244,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-plant-hall-wide.jpg",
@@ -2252,7 +2252,7 @@
    "format": "jpg",
    "bytes": 309827,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-plant-hall-wide.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-plant-hall-wide.jpg",
    "width": 1584,
    "height": 672,
    "title": "Plant hall",
@@ -2263,7 +2263,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-refinery-at-dusk-preview.webp",
@@ -2271,7 +2271,7 @@
    "format": "webp",
    "bytes": 66704,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-refinery-at-dusk-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-refinery-at-dusk-preview.webp",
    "width": 1200,
    "height": 670,
    "title": "Refinery at dusk",
@@ -2283,7 +2283,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-refinery-at-dusk.jpg",
@@ -2291,7 +2291,7 @@
    "format": "jpg",
    "bytes": 211622,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-refinery-at-dusk.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-refinery-at-dusk.jpg",
    "width": 1376,
    "height": 768,
    "title": "Refinery at dusk",
@@ -2303,7 +2303,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-site-visit-preview.webp",
@@ -2311,7 +2311,7 @@
    "format": "webp",
    "bytes": 39658,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-site-visit-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-site-visit-preview.webp",
    "width": 800,
    "height": 533,
    "title": "Site visit",
@@ -2323,7 +2323,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-site-visit.jpg",
@@ -2331,7 +2331,7 @@
    "format": "jpg",
    "bytes": 75232,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-site-visit.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-site-visit.jpg",
    "width": 800,
    "height": 533,
    "title": "Site visit",
@@ -2343,7 +2343,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-site-walk-team-preview.webp",
@@ -2351,7 +2351,7 @@
    "format": "webp",
    "bytes": 171964,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-site-walk-team-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-site-walk-team-preview.webp",
    "width": 1200,
    "height": 1250,
    "title": "Site walk",
@@ -2363,7 +2363,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-site-walk-team.jpg",
@@ -2371,7 +2371,7 @@
    "format": "jpg",
    "bytes": 411477,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-site-walk-team.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-site-walk-team.jpg",
    "width": 1536,
    "height": 1600,
    "title": "Site walk",
@@ -2383,7 +2383,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-team-on-the-floor-preview.webp",
@@ -2391,7 +2391,7 @@
    "format": "webp",
    "bytes": 153416,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-team-on-the-floor-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-team-on-the-floor-preview.webp",
    "width": 1200,
    "height": 900,
    "title": "Team on the floor",
@@ -2403,7 +2403,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-team-on-the-floor.jpg",
@@ -2411,7 +2411,7 @@
    "format": "jpg",
    "bytes": 681460,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-team-on-the-floor.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-team-on-the-floor.jpg",
    "width": 2400,
    "height": 1800,
    "title": "Team on the floor",
@@ -2423,7 +2423,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-valve-check-tablet-preview.webp",
@@ -2431,7 +2431,7 @@
    "format": "webp",
    "bytes": 85340,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-valve-check-tablet-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-valve-check-tablet-preview.webp",
    "width": 1024,
    "height": 1024,
    "title": "Valve check",
@@ -2444,7 +2444,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-valve-check-tablet.jpg",
@@ -2452,7 +2452,7 @@
    "format": "jpg",
    "bytes": 206879,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-valve-check-tablet.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-valve-check-tablet.jpg",
    "width": 1024,
    "height": 1024,
    "title": "Valve check",
@@ -2465,7 +2465,7 @@
    "used_on": [
     "https://deployferry.io/mission"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-warehouse-forklift-preview.webp",
@@ -2473,7 +2473,7 @@
    "format": "webp",
    "bytes": 72994,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-warehouse-forklift-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-warehouse-forklift-preview.webp",
    "width": 1200,
    "height": 509,
    "title": "Warehouse forklift",
@@ -2484,7 +2484,7 @@
    "used_on": [
     "https://deployferry.io/supply-chain"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-warehouse-forklift.jpg",
@@ -2492,7 +2492,7 @@
    "format": "jpg",
    "bytes": 265215,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-warehouse-forklift.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-warehouse-forklift.jpg",
    "width": 1584,
    "height": 672,
    "title": "Warehouse forklift",
@@ -2503,7 +2503,7 @@
    "used_on": [
     "https://deployferry.io/supply-chain"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-whiteboard-sketch-preview.webp",
@@ -2511,7 +2511,7 @@
    "format": "webp",
    "bytes": 38138,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-whiteboard-sketch-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-whiteboard-sketch-preview.webp",
    "width": 1200,
    "height": 800,
    "title": "Whiteboard",
@@ -2522,7 +2522,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-whiteboard-sketch.jpg",
@@ -2530,7 +2530,7 @@
    "format": "jpg",
    "bytes": 89963,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-whiteboard-sketch.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-whiteboard-sketch.jpg",
    "width": 1200,
    "height": 800,
    "title": "Whiteboard",
@@ -2541,7 +2541,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-workshop-planning-preview.webp",
@@ -2549,7 +2549,7 @@
    "format": "webp",
    "bytes": 66422,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-workshop-planning-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-workshop-planning-preview.webp",
    "width": 800,
    "height": 533,
    "title": "Workshop planning",
@@ -2561,7 +2561,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/photography/ferry-photography-workshop-planning.jpg",
@@ -2569,7 +2569,7 @@
    "format": "jpg",
    "bytes": 103851,
    "use": "Real plants in motion, portrait 4:5. .jpg full size, -preview.webp for screens.",
-   "url": "https://brand.deployferry.io/assets/photography/ferry-photography-workshop-planning.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/ferry-photography-workshop-planning.jpg",
    "width": 800,
    "height": 533,
    "title": "Workshop planning",
@@ -2581,7 +2581,7 @@
    "used_on": [
     "https://careers.deployferry.io/"
    ],
-   "prompt": "https://brand.deployferry.io/resources/prompts/#photo"
+   "prompt": "https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/#photo"
   },
   {
    "path": "assets/product/ferry-operations-state-1-preview.webp",
@@ -2589,7 +2589,7 @@
    "format": "webp",
    "bytes": 35524,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-1-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-1-preview.webp",
    "width": 1600,
    "height": 900
   },
@@ -2599,7 +2599,7 @@
    "format": "png",
    "bytes": 219648,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-1.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-1.png",
    "width": 3200,
    "height": 1800
   },
@@ -2609,7 +2609,7 @@
    "format": "webp",
    "bytes": 39534,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-2-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-2-preview.webp",
    "width": 1600,
    "height": 900
   },
@@ -2619,7 +2619,7 @@
    "format": "png",
    "bytes": 242712,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-2.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-2.png",
    "width": 3200,
    "height": 1800
   },
@@ -2629,7 +2629,7 @@
    "format": "webp",
    "bytes": 52550,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-3-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-3-preview.webp",
    "width": 1600,
    "height": 900
   },
@@ -2639,7 +2639,7 @@
    "format": "png",
    "bytes": 311189,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-3.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-3.png",
    "width": 3200,
    "height": 1800
   },
@@ -2649,7 +2649,7 @@
    "format": "webp",
    "bytes": 55878,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-4-preview.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-4-preview.webp",
    "width": 1600,
    "height": 900
   },
@@ -2659,7 +2659,7 @@
    "format": "png",
    "bytes": 349713,
    "use": "Product stills of Ferry for Operations (fictional Line 82 data).",
-   "url": "https://brand.deployferry.io/assets/product/ferry-operations-state-4.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/product/ferry-operations-state-4.png",
    "width": 3200,
    "height": 1800
   },
@@ -2669,7 +2669,7 @@
    "format": "png",
    "bytes": 616282,
    "use": "Share image, 1200×630.",
-   "url": "https://brand.deployferry.io/assets/social/ferry-og.png",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/social/ferry-og.png",
    "width": 1200,
    "height": 630
   },
@@ -2679,7 +2679,7 @@
    "format": "webp",
    "bytes": 20516,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-business-card-front.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-business-card-front.webp",
    "width": 1200,
    "height": 776
   },
@@ -2689,7 +2689,7 @@
    "format": "webp",
    "bytes": 51350,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-case-study-template-1.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-case-study-template-1.webp",
    "width": 960,
    "height": 540
   },
@@ -2699,7 +2699,7 @@
    "format": "webp",
    "bytes": 53770,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-case-study-template-2.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-case-study-template-2.webp",
    "width": 960,
    "height": 540
   },
@@ -2709,7 +2709,7 @@
    "format": "webp",
    "bytes": 46316,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-case-study-template-3.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-case-study-template-3.webp",
    "width": 960,
    "height": 540
   },
@@ -2719,7 +2719,7 @@
    "format": "webp",
    "bytes": 49278,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-case-study-template-4.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-case-study-template-4.webp",
    "width": 960,
    "height": 540
   },
@@ -2729,7 +2729,7 @@
    "format": "webp",
    "bytes": 50274,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-case-study-template-5.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-case-study-template-5.webp",
    "width": 960,
    "height": 540
   },
@@ -2739,7 +2739,7 @@
    "format": "webp",
    "bytes": 57182,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-case-study-template-6.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-case-study-template-6.webp",
    "width": 960,
    "height": 540
   },
@@ -2749,7 +2749,7 @@
    "format": "webp",
    "bytes": 50716,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-1-1.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-1-1.webp",
    "width": 960,
    "height": 539
   },
@@ -2759,7 +2759,7 @@
    "format": "webp",
    "bytes": 55064,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-1-2.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-1-2.webp",
    "width": 960,
    "height": 539
   },
@@ -2769,7 +2769,7 @@
    "format": "webp",
    "bytes": 42678,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-1-3.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-1-3.webp",
    "width": 960,
    "height": 539
   },
@@ -2779,7 +2779,7 @@
    "format": "webp",
    "bytes": 48442,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-1-4.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-1-4.webp",
    "width": 960,
    "height": 539
   },
@@ -2789,7 +2789,7 @@
    "format": "webp",
    "bytes": 29448,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-1-5.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-1-5.webp",
    "width": 960,
    "height": 539
   },
@@ -2799,7 +2799,7 @@
    "format": "webp",
    "bytes": 33184,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-1-6.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-1-6.webp",
    "width": 960,
    "height": 539
   },
@@ -2809,7 +2809,7 @@
    "format": "webp",
    "bytes": 46120,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-1.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-1.webp",
    "width": 960,
    "height": 540
   },
@@ -2819,7 +2819,7 @@
    "format": "webp",
    "bytes": 13588,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-10.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-10.webp",
    "width": 960,
    "height": 540
   },
@@ -2829,7 +2829,7 @@
    "format": "webp",
    "bytes": 11276,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-11.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-11.webp",
    "width": 960,
    "height": 540
   },
@@ -2839,7 +2839,7 @@
    "format": "webp",
    "bytes": 20772,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-12.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-12.webp",
    "width": 960,
    "height": 540
   },
@@ -2849,7 +2849,7 @@
    "format": "webp",
    "bytes": 32420,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-13.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-13.webp",
    "width": 960,
    "height": 540
   },
@@ -2859,7 +2859,7 @@
    "format": "webp",
    "bytes": 18784,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-14.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-14.webp",
    "width": 960,
    "height": 540
   },
@@ -2869,7 +2869,7 @@
    "format": "webp",
    "bytes": 18806,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-15.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-15.webp",
    "width": 960,
    "height": 540
   },
@@ -2879,7 +2879,7 @@
    "format": "webp",
    "bytes": 16590,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-16.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-16.webp",
    "width": 960,
    "height": 540
   },
@@ -2889,7 +2889,7 @@
    "format": "webp",
    "bytes": 24436,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-17.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-17.webp",
    "width": 960,
    "height": 540
   },
@@ -2899,7 +2899,7 @@
    "format": "webp",
    "bytes": 19302,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-18.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-18.webp",
    "width": 960,
    "height": 540
   },
@@ -2909,7 +2909,7 @@
    "format": "webp",
    "bytes": 17092,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-19.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-19.webp",
    "width": 960,
    "height": 540
   },
@@ -2919,7 +2919,7 @@
    "format": "webp",
    "bytes": 9262,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-2.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-2.webp",
    "width": 960,
    "height": 540
   },
@@ -2929,7 +2929,7 @@
    "format": "webp",
    "bytes": 33054,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-20.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-20.webp",
    "width": 960,
    "height": 540
   },
@@ -2939,7 +2939,7 @@
    "format": "webp",
    "bytes": 10728,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-3.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-3.webp",
    "width": 960,
    "height": 540
   },
@@ -2949,7 +2949,7 @@
    "format": "webp",
    "bytes": 7938,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-4.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-4.webp",
    "width": 960,
    "height": 540
   },
@@ -2959,7 +2959,7 @@
    "format": "webp",
    "bytes": 37714,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-5.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-5.webp",
    "width": 960,
    "height": 540
   },
@@ -2969,7 +2969,7 @@
    "format": "webp",
    "bytes": 31482,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-6.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-6.webp",
    "width": 960,
    "height": 540
   },
@@ -2979,7 +2979,7 @@
    "format": "webp",
    "bytes": 33128,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-7.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-7.webp",
    "width": 960,
    "height": 540
   },
@@ -2989,7 +2989,7 @@
    "format": "webp",
    "bytes": 41842,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-8.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-8.webp",
    "width": 960,
    "height": 540
   },
@@ -2999,7 +2999,7 @@
    "format": "webp",
    "bytes": 25160,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-deck-template-2-9.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-deck-template-2-9.webp",
    "width": 960,
    "height": 540
   },
@@ -3009,7 +3009,7 @@
    "format": "webp",
    "bytes": 17530,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-banner-template-1.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-banner-template-1.webp",
    "width": 960,
    "height": 164
   },
@@ -3019,7 +3019,7 @@
    "format": "webp",
    "bytes": 12540,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-banner-template-2.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-banner-template-2.webp",
    "width": 960,
    "height": 164
   },
@@ -3029,7 +3029,7 @@
    "format": "webp",
    "bytes": 17282,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-banner-template-3.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-banner-template-3.webp",
    "width": 960,
    "height": 164
   },
@@ -3039,7 +3039,7 @@
    "format": "webp",
    "bytes": 18518,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-banner-template-4.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-banner-template-4.webp",
    "width": 960,
    "height": 164
   },
@@ -3049,7 +3049,7 @@
    "format": "webp",
    "bytes": 13362,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-banner-template-5.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-banner-template-5.webp",
    "width": 960,
    "height": 164
   },
@@ -3059,7 +3059,7 @@
    "format": "webp",
    "bytes": 18198,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-banner-template-6.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-banner-template-6.webp",
    "width": 960,
    "height": 164
   },
@@ -3069,7 +3069,7 @@
    "format": "webp",
    "bytes": 87088,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-1.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-1.webp",
    "width": 960,
    "height": 1202
   },
@@ -3079,7 +3079,7 @@
    "format": "webp",
    "bytes": 59400,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-10.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-10.webp",
    "width": 960,
    "height": 1202
   },
@@ -3089,7 +3089,7 @@
    "format": "webp",
    "bytes": 54364,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-11.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-11.webp",
    "width": 960,
    "height": 1202
   },
@@ -3099,7 +3099,7 @@
    "format": "webp",
    "bytes": 59932,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-12.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-12.webp",
    "width": 960,
    "height": 1202
   },
@@ -3109,7 +3109,7 @@
    "format": "webp",
    "bytes": 81252,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-2.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-2.webp",
    "width": 960,
    "height": 1202
   },
@@ -3119,7 +3119,7 @@
    "format": "webp",
    "bytes": 87724,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-3.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-3.webp",
    "width": 960,
    "height": 1202
   },
@@ -3129,7 +3129,7 @@
    "format": "webp",
    "bytes": 74386,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-4.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-4.webp",
    "width": 960,
    "height": 1202
   },
@@ -3139,7 +3139,7 @@
    "format": "webp",
    "bytes": 68984,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-5.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-5.webp",
    "width": 960,
    "height": 1202
   },
@@ -3149,7 +3149,7 @@
    "format": "webp",
    "bytes": 75252,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-6.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-6.webp",
    "width": 960,
    "height": 1202
   },
@@ -3159,7 +3159,7 @@
    "format": "webp",
    "bytes": 62574,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-7.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-7.webp",
    "width": 960,
    "height": 1202
   },
@@ -3169,7 +3169,7 @@
    "format": "webp",
    "bytes": 54322,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-8.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-8.webp",
    "width": 960,
    "height": 1202
   },
@@ -3179,7 +3179,7 @@
    "format": "webp",
    "bytes": 61070,
    "use": "Slide and page previews of the templates.",
-   "url": "https://brand.deployferry.io/assets/templates/ferry-linkedin-post-template-9.webp",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/assets/templates/ferry-linkedin-post-template-9.webp",
    "width": 960,
    "height": 1202
   },
@@ -3189,7 +3189,7 @@
    "format": "html",
    "bytes": 47140,
    "use": "Live HTML figures that react to the pointer. Web only, one per screen.",
-   "url": "https://brand.deployferry.io/figures/ferry-cabinet.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/figures/ferry-cabinet.html"
   },
   {
    "path": "figures/ferry-multitool.html",
@@ -3197,7 +3197,7 @@
    "format": "html",
    "bytes": 48042,
    "use": "Live HTML figures that react to the pointer. Web only, one per screen.",
-   "url": "https://brand.deployferry.io/figures/ferry-multitool.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/figures/ferry-multitool.html"
   },
   {
    "path": "figures/ferry-rack.html",
@@ -3205,7 +3205,7 @@
    "format": "html",
    "bytes": 47990,
    "use": "Live HTML figures that react to the pointer. Web only, one per screen.",
-   "url": "https://brand.deployferry.io/figures/ferry-rack.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/figures/ferry-rack.html"
   },
   {
    "path": "figures/ferry-shredder.html",
@@ -3213,7 +3213,7 @@
    "format": "html",
    "bytes": 46650,
    "use": "Live HTML figures that react to the pointer. Web only, one per screen.",
-   "url": "https://brand.deployferry.io/figures/ferry-shredder.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/figures/ferry-shredder.html"
   },
   {
    "path": "figures/ferry-survey.html",
@@ -3221,7 +3221,7 @@
    "format": "html",
    "bytes": 49270,
    "use": "Live HTML figures that react to the pointer. Web only, one per screen.",
-   "url": "https://brand.deployferry.io/figures/ferry-survey.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/figures/ferry-survey.html"
   },
   {
    "path": "media/motion/ferry-404-loop.mp4",
@@ -3229,7 +3229,7 @@
    "format": "mp4",
    "bytes": 838962,
    "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
-   "url": "https://brand.deployferry.io/media/motion/ferry-404-loop.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-404-loop.mp4",
    "width": 1200,
    "height": 500,
    "seconds": 7.5,
@@ -3241,7 +3241,7 @@
    "format": "mp4",
    "bytes": 46447376,
    "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
-   "url": "https://brand.deployferry.io/media/motion/ferry-conference-loop.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conference-loop.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 211.3,
@@ -3253,7 +3253,7 @@
    "format": "mp4",
    "bytes": 286646,
    "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
-   "url": "https://brand.deployferry.io/media/motion/ferry-conveyor-belt-01.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conveyor-belt-01.mp4",
    "width": 1920,
    "height": 1048,
    "seconds": 10.0,
@@ -3265,7 +3265,7 @@
    "format": "mp4",
    "bytes": 414016,
    "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
-   "url": "https://brand.deployferry.io/media/motion/ferry-conveyor-belt-02.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conveyor-belt-02.mp4",
    "width": 1920,
    "height": 1048,
    "seconds": 11.4,
@@ -3277,7 +3277,7 @@
    "format": "mp4",
    "bytes": 1287416,
    "use": "Brand films: conveyor belts, hero loop, 404 loop, conference loop. Silent, loop.",
-   "url": "https://brand.deployferry.io/media/motion/ferry-hero-loop.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-hero-loop.mp4",
    "width": 1280,
    "height": 720,
    "seconds": 10.0,
@@ -3289,7 +3289,7 @@
    "format": "mp4",
    "bytes": 1732901,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line14-tray-v1-stop-diagnose.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line14-tray-v1-stop-diagnose.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 15.0,
@@ -3301,7 +3301,7 @@
    "format": "mp4",
    "bytes": 1557468,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line14-tray-v2-guided-recovery.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line14-tray-v2-guided-recovery.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3313,7 +3313,7 @@
    "format": "mp4",
    "bytes": 2425747,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line14-tray-v3-repeat-fix.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line14-tray-v3-repeat-fix.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 13.5,
@@ -3325,7 +3325,7 @@
    "format": "mp4",
    "bytes": 2739397,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line14-tray-v4-interval-change.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line14-tray-v4-interval-change.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3337,7 +3337,7 @@
    "format": "mp4",
    "bytes": 1607593,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line3-cereal-v1-stop-diagnose.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line3-cereal-v1-stop-diagnose.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 15.0,
@@ -3349,7 +3349,7 @@
    "format": "mp4",
    "bytes": 1530237,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line3-cereal-v2-guided-recovery.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line3-cereal-v2-guided-recovery.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3361,7 +3361,7 @@
    "format": "mp4",
    "bytes": 2430596,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line3-cereal-v3-repeat-fix.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line3-cereal-v3-repeat-fix.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 13.5,
@@ -3373,7 +3373,7 @@
    "format": "mp4",
    "bytes": 2871224,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line3-cereal-v4-interval-change.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line3-cereal-v4-interval-change.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3385,7 +3385,7 @@
    "format": "mp4",
    "bytes": 1738141,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line7-snack-v1-stop-diagnose.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line7-snack-v1-stop-diagnose.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 15.0,
@@ -3397,7 +3397,7 @@
    "format": "mp4",
    "bytes": 1543804,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line7-snack-v2-guided-recovery.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line7-snack-v2-guided-recovery.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3409,7 +3409,7 @@
    "format": "mp4",
    "bytes": 2411886,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line7-snack-v3-repeat-fix.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line7-snack-v3-repeat-fix.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 13.5,
@@ -3421,7 +3421,7 @@
    "format": "mp4",
    "bytes": 2801661,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-line7-snack-v4-interval-change.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-line7-snack-v4-interval-change.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3433,7 +3433,7 @@
    "format": "mp4",
    "bytes": 2597458,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-operations.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-operations.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 14.0,
@@ -3445,7 +3445,7 @@
    "format": "mp4",
    "bytes": 1757534,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-platform-1.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-platform-1.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3457,7 +3457,7 @@
    "format": "mp4",
    "bytes": 3254875,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-platform-2.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-platform-2.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 13.5,
@@ -3469,7 +3469,7 @@
    "format": "mp4",
    "bytes": 3132635,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-platform-3.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-platform-3.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 11.5,
@@ -3481,7 +3481,7 @@
    "format": "mp4",
    "bytes": 2606188,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-supply-chain.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-supply-chain.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 12.0,
@@ -3493,7 +3493,7 @@
    "format": "mp4",
    "bytes": 5144096,
    "use": "Product demo films for the website and the line scenarios.",
-   "url": "https://brand.deployferry.io/media/films/ferry-supply-plan.mp4",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/films/ferry-supply-plan.mp4",
    "width": 1920,
    "height": 1080,
    "seconds": 18.0,
@@ -3505,7 +3505,7 @@
    "format": "jpg",
    "bytes": 65967,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-404-loop.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-404-loop.jpg",
    "width": 960,
    "height": 400
   },
@@ -3515,7 +3515,7 @@
    "format": "jpg",
    "bytes": 17173,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-conference-loop.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-conference-loop.jpg",
    "width": 960,
    "height": 540
   },
@@ -3525,7 +3525,7 @@
    "format": "jpg",
    "bytes": 60555,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-conveyor-belt-01.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-conveyor-belt-01.jpg",
    "width": 960,
    "height": 524
   },
@@ -3535,7 +3535,7 @@
    "format": "jpg",
    "bytes": 60516,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-conveyor-belt-02.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-conveyor-belt-02.jpg",
    "width": 960,
    "height": 524
   },
@@ -3545,7 +3545,7 @@
    "format": "jpg",
    "bytes": 65030,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-hero-loop.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-hero-loop.jpg",
    "width": 960,
    "height": 540
   },
@@ -3555,7 +3555,7 @@
    "format": "jpg",
    "bytes": 23722,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line14-tray-v1-stop-diagnose.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line14-tray-v1-stop-diagnose.jpg",
    "width": 960,
    "height": 540
   },
@@ -3565,7 +3565,7 @@
    "format": "jpg",
    "bytes": 41280,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line14-tray-v2-guided-recovery.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line14-tray-v2-guided-recovery.jpg",
    "width": 960,
    "height": 540
   },
@@ -3575,7 +3575,7 @@
    "format": "jpg",
    "bytes": 38570,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line14-tray-v3-repeat-fix.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line14-tray-v3-repeat-fix.jpg",
    "width": 960,
    "height": 540
   },
@@ -3585,7 +3585,7 @@
    "format": "jpg",
    "bytes": 39510,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line14-tray-v4-interval-change.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line14-tray-v4-interval-change.jpg",
    "width": 960,
    "height": 540
   },
@@ -3595,7 +3595,7 @@
    "format": "jpg",
    "bytes": 23229,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line3-cereal-v1-stop-diagnose.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line3-cereal-v1-stop-diagnose.jpg",
    "width": 960,
    "height": 540
   },
@@ -3605,7 +3605,7 @@
    "format": "jpg",
    "bytes": 40009,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line3-cereal-v2-guided-recovery.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line3-cereal-v2-guided-recovery.jpg",
    "width": 960,
    "height": 540
   },
@@ -3615,7 +3615,7 @@
    "format": "jpg",
    "bytes": 37573,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line3-cereal-v3-repeat-fix.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line3-cereal-v3-repeat-fix.jpg",
    "width": 960,
    "height": 540
   },
@@ -3625,7 +3625,7 @@
    "format": "jpg",
    "bytes": 41951,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line3-cereal-v4-interval-change.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line3-cereal-v4-interval-change.jpg",
    "width": 960,
    "height": 540
   },
@@ -3635,7 +3635,7 @@
    "format": "jpg",
    "bytes": 23976,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line7-snack-v1-stop-diagnose.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line7-snack-v1-stop-diagnose.jpg",
    "width": 960,
    "height": 540
   },
@@ -3645,7 +3645,7 @@
    "format": "jpg",
    "bytes": 39519,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line7-snack-v2-guided-recovery.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line7-snack-v2-guided-recovery.jpg",
    "width": 960,
    "height": 540
   },
@@ -3655,7 +3655,7 @@
    "format": "jpg",
    "bytes": 36964,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line7-snack-v3-repeat-fix.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line7-snack-v3-repeat-fix.jpg",
    "width": 960,
    "height": 540
   },
@@ -3665,7 +3665,7 @@
    "format": "jpg",
    "bytes": 39272,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-line7-snack-v4-interval-change.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-line7-snack-v4-interval-change.jpg",
    "width": 960,
    "height": 540
   },
@@ -3675,7 +3675,7 @@
    "format": "jpg",
    "bytes": 40667,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-operations.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-operations.jpg",
    "width": 960,
    "height": 540
   },
@@ -3685,7 +3685,7 @@
    "format": "jpg",
    "bytes": 37051,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-platform-1.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-platform-1.jpg",
    "width": 960,
    "height": 540
   },
@@ -3695,7 +3695,7 @@
    "format": "jpg",
    "bytes": 33179,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-platform-2.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-platform-2.jpg",
    "width": 960,
    "height": 540
   },
@@ -3705,7 +3705,7 @@
    "format": "jpg",
    "bytes": 52244,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-platform-3.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-platform-3.jpg",
    "width": 960,
    "height": 540
   },
@@ -3715,7 +3715,7 @@
    "format": "jpg",
    "bytes": 54984,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-supply-chain.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-supply-chain.jpg",
    "width": 960,
    "height": 540
   },
@@ -3725,7 +3725,7 @@
    "format": "jpg",
    "bytes": 34075,
    "use": "Poster frames for every film, 960px JPG.",
-   "url": "https://brand.deployferry.io/media/posters/ferry-supply-plan.jpg",
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/media/posters/ferry-supply-plan.jpg",
    "width": 960,
    "height": 540
   },
@@ -3735,7 +3735,7 @@
    "format": "pptx",
    "bytes": 19410526,
    "use": "PowerPoint templates: decks, case study, LinkedIn post and banner.",
-   "url": "https://brand.deployferry.io/downloads/templates/ferry-case-study-template.pptx"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/ferry-case-study-template.pptx"
   },
   {
    "path": "downloads/templates/ferry-deck-template-1.pptx",
@@ -3743,7 +3743,7 @@
    "format": "pptx",
    "bytes": 13202870,
    "use": "PowerPoint templates: decks, case study, LinkedIn post and banner.",
-   "url": "https://brand.deployferry.io/downloads/templates/ferry-deck-template-1.pptx"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/ferry-deck-template-1.pptx"
   },
   {
    "path": "downloads/templates/ferry-deck-template-2.pptx",
@@ -3751,7 +3751,7 @@
    "format": "pptx",
    "bytes": 38302529,
    "use": "PowerPoint templates: decks, case study, LinkedIn post and banner.",
-   "url": "https://brand.deployferry.io/downloads/templates/ferry-deck-template-2.pptx"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/ferry-deck-template-2.pptx"
   },
   {
    "path": "downloads/templates/ferry-linkedin-banner-template.pptx",
@@ -3759,7 +3759,7 @@
    "format": "pptx",
    "bytes": 1854819,
    "use": "PowerPoint templates: decks, case study, LinkedIn post and banner.",
-   "url": "https://brand.deployferry.io/downloads/templates/ferry-linkedin-banner-template.pptx"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/ferry-linkedin-banner-template.pptx"
   },
   {
    "path": "downloads/templates/ferry-linkedin-post-template.pptx",
@@ -3767,7 +3767,7 @@
    "format": "pptx",
    "bytes": 13675486,
    "use": "PowerPoint templates: decks, case study, LinkedIn post and banner.",
-   "url": "https://brand.deployferry.io/downloads/templates/ferry-linkedin-post-template.pptx"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/ferry-linkedin-post-template.pptx"
   },
   {
    "path": "downloads/fonts/ferry-font-dm-mono.zip",
@@ -3775,7 +3775,7 @@
    "format": "zip",
    "bytes": 164189,
    "use": "The three typefaces, zipped. All are also on Google Fonts.",
-   "url": "https://brand.deployferry.io/downloads/fonts/ferry-font-dm-mono.zip"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/fonts/ferry-font-dm-mono.zip"
   },
   {
    "path": "downloads/fonts/ferry-font-figtree.zip",
@@ -3783,7 +3783,7 @@
    "format": "zip",
    "bytes": 325340,
    "use": "The three typefaces, zipped. All are also on Google Fonts.",
-   "url": "https://brand.deployferry.io/downloads/fonts/ferry-font-figtree.zip"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/fonts/ferry-font-figtree.zip"
   },
   {
    "path": "downloads/fonts/ferry-font-montagu-slab.zip",
@@ -3791,7 +3791,7 @@
    "format": "zip",
    "bytes": 602544,
    "use": "The three typefaces, zipped. All are also on Google Fonts.",
-   "url": "https://brand.deployferry.io/downloads/fonts/ferry-font-montagu-slab.zip"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/fonts/ferry-font-montagu-slab.zip"
   },
   {
    "path": "downloads/colour/ferry-colour.css",
@@ -3799,7 +3799,7 @@
    "format": "css",
    "bytes": 3999,
    "use": "Colour tokens as CSS, Tailwind and JSON.",
-   "url": "https://brand.deployferry.io/downloads/colour/ferry-colour.css"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/colour/ferry-colour.css"
   },
   {
    "path": "downloads/colour/ferry-colour.tailwind.js",
@@ -3807,7 +3807,7 @@
    "format": "js",
    "bytes": 3326,
    "use": "Colour tokens as CSS, Tailwind and JSON.",
-   "url": "https://brand.deployferry.io/downloads/colour/ferry-colour.tailwind.js"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/colour/ferry-colour.tailwind.js"
   },
   {
    "path": "downloads/colour/ferry-colour.tokens.json",
@@ -3815,7 +3815,7 @@
    "format": "json",
    "bytes": 9262,
    "use": "Colour tokens as CSS, Tailwind and JSON.",
-   "url": "https://brand.deployferry.io/downloads/colour/ferry-colour.tokens.json"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/downloads/colour/ferry-colour.tokens.json"
   },
   {
    "path": "tools/email-signature.html",
@@ -3823,1119 +3823,1119 @@
    "format": "html",
    "bytes": 56312,
    "use": "Email signature generator.",
-   "url": "https://brand.deployferry.io/tools/email-signature.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/tools/email-signature.html"
   },
   {
    "path": "examples/dashboard/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17311,
+   "bytes": 17324,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/dashboard/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/dashboard/index.html"
   },
   {
    "path": "examples/dashboard.html",
    "group": "examples",
    "format": "html",
-   "bytes": 7123,
+   "bytes": 7149,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/dashboard.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/dashboard.html"
   },
   {
    "path": "examples/deck/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 18413,
+   "bytes": 18426,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/deck/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/deck/index.html"
   },
   {
    "path": "examples/deck.html",
    "group": "examples",
    "format": "html",
-   "bytes": 7219,
+   "bytes": 7245,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/deck.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/deck.html"
   },
   {
    "path": "examples/kit/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 51252,
+   "bytes": 51265,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/kit/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/kit/index.html"
   },
   {
    "path": "examples/kit.html",
    "group": "examples",
    "format": "html",
-   "bytes": 41023,
+   "bytes": 41049,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/kit.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/kit.html"
   },
   {
    "path": "examples/report/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 16490,
+   "bytes": 16503,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/report/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/report/index.html"
   },
   {
    "path": "examples/report.html",
    "group": "examples",
    "format": "html",
-   "bytes": 6237,
+   "bytes": 6263,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/report.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/report.html"
   },
   {
    "path": "examples/social/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17919,
+   "bytes": 17932,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/social/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/social/index.html"
   },
   {
    "path": "examples/social.html",
    "group": "examples",
    "format": "html",
-   "bytes": 6099,
+   "bytes": 6125,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/social.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/social.html"
   },
   {
    "path": "examples/website/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17186,
+   "bytes": 17199,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/website/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/website/index.html"
   },
   {
    "path": "examples/website.html",
    "group": "examples",
    "format": "html",
-   "bytes": 6960,
+   "bytes": 6986,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
-   "url": "https://brand.deployferry.io/examples/website.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/website.html"
   },
   {
    "path": "components/alert/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15308,
+   "bytes": 15321,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/alert/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/alert/index.html"
   },
   {
    "path": "components/alert.md",
    "group": "components",
    "format": "md",
-   "bytes": 1487,
+   "bytes": 1513,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/alert.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/alert.md"
   },
   {
    "path": "components/avatar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12419,
+   "bytes": 12432,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/avatar/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/avatar/index.html"
   },
   {
    "path": "components/avatar.md",
    "group": "components",
    "format": "md",
-   "bytes": 629,
+   "bytes": 655,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/avatar.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/avatar.md"
   },
   {
    "path": "components/badge/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15882,
+   "bytes": 15895,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/badge/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/badge/index.html"
   },
   {
    "path": "components/badge.md",
    "group": "components",
    "format": "md",
-   "bytes": 1439,
+   "bytes": 1465,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/badge.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/badge.md"
   },
   {
    "path": "components/breadcrumb/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12143,
+   "bytes": 12156,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/breadcrumb/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/breadcrumb/index.html"
   },
   {
    "path": "components/breadcrumb.md",
    "group": "components",
    "format": "md",
-   "bytes": 534,
+   "bytes": 560,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/breadcrumb.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/breadcrumb.md"
   },
   {
    "path": "components/browser-frame/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13510,
+   "bytes": 13549,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/browser-frame/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/browser-frame/index.html"
   },
   {
    "path": "components/browser-frame.md",
    "group": "components",
    "format": "md",
-   "bytes": 1368,
+   "bytes": 1420,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/browser-frame.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/browser-frame.md"
   },
   {
    "path": "components/button/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 20704,
+   "bytes": 20717,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/button/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/button/index.html"
   },
   {
    "path": "components/button-group/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15210,
+   "bytes": 15223,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/button-group/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/button-group/index.html"
   },
   {
    "path": "components/button-group.md",
    "group": "components",
    "format": "md",
-   "bytes": 1240,
+   "bytes": 1266,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/button-group.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/button-group.md"
   },
   {
    "path": "components/button.md",
    "group": "components",
    "format": "md",
-   "bytes": 3150,
+   "bytes": 3176,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/button.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/button.md"
   },
   {
    "path": "components/calendar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11998,
+   "bytes": 12011,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/calendar/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/calendar/index.html"
   },
   {
    "path": "components/calendar.md",
    "group": "components",
    "format": "md",
-   "bytes": 729,
+   "bytes": 755,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/calendar.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/calendar.md"
   },
   {
    "path": "components/card/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16980,
+   "bytes": 17006,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/card/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/card/index.html"
   },
   {
    "path": "components/card.md",
    "group": "components",
    "format": "md",
-   "bytes": 1825,
+   "bytes": 1864,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/card.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/card.md"
   },
   {
    "path": "components/chart/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16629,
+   "bytes": 16642,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/chart/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/chart/index.html"
   },
   {
    "path": "components/chart.md",
    "group": "components",
    "format": "md",
-   "bytes": 1817,
+   "bytes": 1843,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/chart.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/chart.md"
   },
   {
    "path": "components/checkbox/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15485,
+   "bytes": 15498,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/checkbox/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/checkbox/index.html"
   },
   {
    "path": "components/checkbox.md",
    "group": "components",
    "format": "md",
-   "bytes": 1290,
+   "bytes": 1316,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/checkbox.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/checkbox.md"
   },
   {
    "path": "components/chip/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18983,
+   "bytes": 18996,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/chip/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/chip/index.html"
   },
   {
    "path": "components/chip.md",
    "group": "components",
    "format": "md",
-   "bytes": 1945,
+   "bytes": 1971,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/chip.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/chip.md"
   },
   {
    "path": "components/choice-cards/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14554,
+   "bytes": 14567,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/choice-cards/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/choice-cards/index.html"
   },
   {
    "path": "components/choice-cards.md",
    "group": "components",
    "format": "md",
-   "bytes": 1296,
+   "bytes": 1322,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/choice-cards.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/choice-cards.md"
   },
   {
    "path": "components/collapsible/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13917,
+   "bytes": 13930,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/collapsible/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/collapsible/index.html"
   },
   {
    "path": "components/collapsible.md",
    "group": "components",
    "format": "md",
-   "bytes": 1230,
+   "bytes": 1256,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/collapsible.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/collapsible.md"
   },
   {
    "path": "components/combobox/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16796,
+   "bytes": 16809,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/combobox/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/combobox/index.html"
   },
   {
    "path": "components/combobox.md",
    "group": "components",
    "format": "md",
-   "bytes": 1764,
+   "bytes": 1790,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/combobox.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/combobox.md"
   },
   {
    "path": "components/command/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15449,
+   "bytes": 15462,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/command/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/command/index.html"
   },
   {
    "path": "components/command.md",
    "group": "components",
    "format": "md",
-   "bytes": 1409,
+   "bytes": 1435,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/command.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/command.md"
   },
   {
    "path": "components/context-menu/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14465,
+   "bytes": 14478,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/context-menu/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/context-menu/index.html"
   },
   {
    "path": "components/context-menu.md",
    "group": "components",
    "format": "md",
-   "bytes": 1225,
+   "bytes": 1251,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/context-menu.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/context-menu.md"
   },
   {
    "path": "components/cta-band/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12703,
+   "bytes": 12729,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/cta-band/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/cta-band/index.html"
   },
   {
    "path": "components/cta-band.md",
    "group": "components",
    "format": "md",
-   "bytes": 918,
+   "bytes": 957,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/cta-band.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/cta-band.md"
   },
   {
    "path": "components/data-table/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18065,
+   "bytes": 18078,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/data-table/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/data-table/index.html"
   },
   {
    "path": "components/data-table.md",
    "group": "components",
    "format": "md",
-   "bytes": 1732,
+   "bytes": 1758,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/data-table.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/data-table.md"
   },
   {
    "path": "components/date-picker/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13046,
+   "bytes": 13059,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/date-picker/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/date-picker/index.html"
   },
   {
    "path": "components/date-picker.md",
    "group": "components",
    "format": "md",
-   "bytes": 866,
+   "bytes": 892,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/date-picker.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/date-picker.md"
   },
   {
    "path": "components/dialog/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 19956,
+   "bytes": 19969,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/dialog/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/dialog/index.html"
   },
   {
    "path": "components/dialog.md",
    "group": "components",
    "format": "md",
-   "bytes": 2537,
+   "bytes": 2563,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/dialog.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/dialog.md"
   },
   {
    "path": "components/dropdown-menu/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16141,
+   "bytes": 16154,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/dropdown-menu/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/dropdown-menu/index.html"
   },
   {
    "path": "components/dropdown-menu.md",
    "group": "components",
    "format": "md",
-   "bytes": 1687,
+   "bytes": 1713,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/dropdown-menu.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/dropdown-menu.md"
   },
   {
    "path": "components/empty-state/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14541,
+   "bytes": 14554,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/empty-state/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/empty-state/index.html"
   },
   {
    "path": "components/empty-state.md",
    "group": "components",
    "format": "md",
-   "bytes": 1138,
+   "bytes": 1164,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/empty-state.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/empty-state.md"
   },
   {
    "path": "components/field/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18937,
+   "bytes": 18950,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/field/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/field/index.html"
   },
   {
    "path": "components/field.md",
    "group": "components",
    "format": "md",
-   "bytes": 2329,
+   "bytes": 2355,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/field.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/field.md"
   },
   {
    "path": "components/figure/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11797,
+   "bytes": 11836,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/figure/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/figure/index.html"
   },
   {
    "path": "components/figure.md",
    "group": "components",
    "format": "md",
-   "bytes": 786,
+   "bytes": 838,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/figure.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/figure.md"
   },
   {
    "path": "components/flag/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11605,
+   "bytes": 11618,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/flag/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/flag/index.html"
   },
   {
    "path": "components/flag.md",
    "group": "components",
    "format": "md",
-   "bytes": 615,
+   "bytes": 641,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/flag.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/flag.md"
   },
   {
    "path": "components/footer/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15764,
+   "bytes": 15790,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/footer/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/footer/index.html"
   },
   {
    "path": "components/footer.md",
    "group": "components",
    "format": "md",
-   "bytes": 1558,
+   "bytes": 1597,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/footer.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/footer.md"
   },
   {
    "path": "components/illustration-card/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13421,
+   "bytes": 13447,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/illustration-card/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/illustration-card/index.html"
   },
   {
    "path": "components/illustration-card.md",
    "group": "components",
    "format": "md",
-   "bytes": 1045,
+   "bytes": 1084,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/illustration-card.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/illustration-card.md"
   },
   {
    "path": "components/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 19695,
+   "bytes": 19708,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/index.html"
   },
   {
    "path": "components/input-otp/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13529,
+   "bytes": 13542,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/input-otp/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/input-otp/index.html"
   },
   {
    "path": "components/input-otp.md",
    "group": "components",
    "format": "md",
-   "bytes": 1007,
+   "bytes": 1033,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/input-otp.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/input-otp.md"
   },
   {
    "path": "components/item/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15076,
+   "bytes": 15089,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/item/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/item/index.html"
   },
   {
    "path": "components/item.md",
    "group": "components",
    "format": "md",
-   "bytes": 1206,
+   "bytes": 1232,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/item.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/item.md"
   },
   {
    "path": "components/kbd/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12308,
+   "bytes": 12321,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/kbd/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/kbd/index.html"
   },
   {
    "path": "components/kbd.md",
    "group": "components",
    "format": "md",
-   "bytes": 586,
+   "bytes": 612,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/kbd.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/kbd.md"
   },
   {
    "path": "components/lift/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14285,
+   "bytes": 14311,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/lift/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/lift/index.html"
   },
   {
    "path": "components/lift.md",
    "group": "components",
    "format": "md",
-   "bytes": 1568,
+   "bytes": 1607,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/lift.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/lift.md"
   },
   {
    "path": "components/logo/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13034,
+   "bytes": 13073,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/logo/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/logo/index.html"
   },
   {
    "path": "components/logo.md",
    "group": "components",
    "format": "md",
-   "bytes": 822,
+   "bytes": 874,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/logo.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/logo.md"
   },
   {
    "path": "components/marker/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13231,
+   "bytes": 13244,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/marker/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/marker/index.html"
   },
   {
    "path": "components/marker.md",
    "group": "components",
    "format": "md",
-   "bytes": 704,
+   "bytes": 730,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/marker.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/marker.md"
   },
   {
    "path": "components/message-thread/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13288,
+   "bytes": 13301,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/message-thread/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/message-thread/index.html"
   },
   {
    "path": "components/message-thread.md",
    "group": "components",
    "format": "md",
-   "bytes": 1009,
+   "bytes": 1035,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/message-thread.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/message-thread.md"
   },
   {
    "path": "components/metric/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16223,
+   "bytes": 16236,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/metric/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/metric/index.html"
   },
   {
    "path": "components/metric.md",
    "group": "components",
    "format": "md",
-   "bytes": 1527,
+   "bytes": 1553,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/metric.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/metric.md"
   },
   {
    "path": "components/nav/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14220,
+   "bytes": 14246,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/nav/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/nav/index.html"
   },
   {
    "path": "components/nav.md",
    "group": "components",
    "format": "md",
-   "bytes": 1259,
+   "bytes": 1298,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/nav.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/nav.md"
   },
   {
    "path": "components/page-hero/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12435,
+   "bytes": 12448,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/page-hero/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/page-hero/index.html"
   },
   {
    "path": "components/page-hero.md",
    "group": "components",
    "format": "md",
-   "bytes": 879,
+   "bytes": 905,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/page-hero.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/page-hero.md"
   },
   {
    "path": "components/pagination/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13195,
+   "bytes": 13208,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/pagination/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/pagination/index.html"
   },
   {
    "path": "components/pagination.md",
    "group": "components",
    "format": "md",
-   "bytes": 724,
+   "bytes": 750,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/pagination.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/pagination.md"
   },
   {
    "path": "components/popover/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12833,
+   "bytes": 12846,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/popover/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/popover/index.html"
   },
   {
    "path": "components/popover.md",
    "group": "components",
    "format": "md",
-   "bytes": 836,
+   "bytes": 862,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/popover.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/popover.md"
   },
   {
    "path": "components/progress/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14339,
+   "bytes": 14352,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/progress/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/progress/index.html"
   },
   {
    "path": "components/progress.md",
    "group": "components",
    "format": "md",
-   "bytes": 1025,
+   "bytes": 1051,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/progress.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/progress.md"
   },
   {
    "path": "components/radio/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13226,
+   "bytes": 13239,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/radio/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/radio/index.html"
   },
   {
    "path": "components/radio.md",
    "group": "components",
    "format": "md",
-   "bytes": 796,
+   "bytes": 822,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/radio.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/radio.md"
   },
   {
    "path": "components/resizable/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13131,
+   "bytes": 13144,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/resizable/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/resizable/index.html"
   },
   {
    "path": "components/resizable.md",
    "group": "components",
    "format": "md",
-   "bytes": 903,
+   "bytes": 929,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/resizable.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/resizable.md"
   },
   {
    "path": "components/scroll-area/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13309,
+   "bytes": 13322,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/scroll-area/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/scroll-area/index.html"
   },
   {
    "path": "components/scroll-area.md",
    "group": "components",
    "format": "md",
-   "bytes": 996,
+   "bytes": 1022,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/scroll-area.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/scroll-area.md"
   },
   {
    "path": "components/section-header/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14266,
+   "bytes": 14279,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/section-header/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/section-header/index.html"
   },
   {
    "path": "components/section-header.md",
    "group": "components",
    "format": "md",
-   "bytes": 1126,
+   "bytes": 1152,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/section-header.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/section-header.md"
   },
   {
    "path": "components/select/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12931,
+   "bytes": 12944,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/select/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/select/index.html"
   },
   {
    "path": "components/select.md",
    "group": "components",
    "format": "md",
-   "bytes": 858,
+   "bytes": 884,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/select.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/select.md"
   },
   {
    "path": "components/sheet/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15775,
+   "bytes": 15788,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/sheet/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/sheet/index.html"
   },
   {
    "path": "components/sheet.md",
    "group": "components",
    "format": "md",
-   "bytes": 1473,
+   "bytes": 1499,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/sheet.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/sheet.md"
   },
   {
    "path": "components/sidebar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13831,
+   "bytes": 13844,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/sidebar/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/sidebar/index.html"
   },
   {
    "path": "components/sidebar.md",
    "group": "components",
    "format": "md",
-   "bytes": 992,
+   "bytes": 1018,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/sidebar.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/sidebar.md"
   },
   {
    "path": "components/skeleton/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12526,
+   "bytes": 12539,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/skeleton/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/skeleton/index.html"
   },
   {
    "path": "components/skeleton.md",
    "group": "components",
    "format": "md",
-   "bytes": 687,
+   "bytes": 713,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/skeleton.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/skeleton.md"
   },
   {
    "path": "components/slider/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13306,
+   "bytes": 13319,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/slider/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/slider/index.html"
   },
   {
    "path": "components/slider.md",
    "group": "components",
    "format": "md",
-   "bytes": 892,
+   "bytes": 918,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/slider.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/slider.md"
   },
   {
    "path": "components/spinner/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12522,
+   "bytes": 12535,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/spinner/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/spinner/index.html"
   },
   {
    "path": "components/spinner.md",
    "group": "components",
    "format": "md",
-   "bytes": 690,
+   "bytes": 716,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/spinner.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/spinner.md"
   },
   {
    "path": "components/state-rules/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 19993,
+   "bytes": 20006,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/state-rules/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/state-rules/index.html"
   },
   {
    "path": "components/state-rules.md",
    "group": "components",
    "format": "md",
-   "bytes": 2960,
+   "bytes": 2986,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/state-rules.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/state-rules.md"
   },
   {
    "path": "components/steps/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13808,
+   "bytes": 13821,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/steps/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/steps/index.html"
   },
   {
    "path": "components/steps.md",
    "group": "components",
    "format": "md",
-   "bytes": 1029,
+   "bytes": 1055,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/steps.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/steps.md"
   },
   {
    "path": "components/switch/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13320,
+   "bytes": 13333,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/switch/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/switch/index.html"
   },
   {
    "path": "components/switch.md",
    "group": "components",
    "format": "md",
-   "bytes": 918,
+   "bytes": 944,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/switch.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/switch.md"
   },
   {
    "path": "components/table/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14894,
+   "bytes": 14907,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/table/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/table/index.html"
   },
   {
    "path": "components/table.md",
    "group": "components",
    "format": "md",
-   "bytes": 1174,
+   "bytes": 1200,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/table.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/table.md"
   },
   {
    "path": "components/tabs/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16489,
+   "bytes": 16502,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/tabs/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/tabs/index.html"
   },
   {
    "path": "components/tabs.md",
    "group": "components",
    "format": "md",
-   "bytes": 1580,
+   "bytes": 1606,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/tabs.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/tabs.md"
   },
   {
    "path": "components/text-link/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14001,
+   "bytes": 14014,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/text-link/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/text-link/index.html"
   },
   {
    "path": "components/text-link.md",
    "group": "components",
    "format": "md",
-   "bytes": 1104,
+   "bytes": 1130,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/text-link.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/text-link.md"
   },
   {
    "path": "components/textarea/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13100,
+   "bytes": 13113,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/textarea/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/textarea/index.html"
   },
   {
    "path": "components/textarea.md",
    "group": "components",
    "format": "md",
-   "bytes": 850,
+   "bytes": 876,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/textarea.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/textarea.md"
   },
   {
    "path": "components/timeline/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13553,
+   "bytes": 13566,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/timeline/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/timeline/index.html"
   },
   {
    "path": "components/timeline.md",
    "group": "components",
    "format": "md",
-   "bytes": 926,
+   "bytes": 952,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/timeline.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/timeline.md"
   },
   {
    "path": "components/toast/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13939,
+   "bytes": 13952,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/toast/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/toast/index.html"
   },
   {
    "path": "components/toast.md",
    "group": "components",
    "format": "md",
-   "bytes": 1308,
+   "bytes": 1334,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/toast.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/toast.md"
   },
   {
    "path": "components/toggle/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13170,
+   "bytes": 13183,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/toggle/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/toggle/index.html"
   },
   {
    "path": "components/toggle.md",
    "group": "components",
    "format": "md",
-   "bytes": 946,
+   "bytes": 972,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/toggle.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/toggle.md"
   },
   {
    "path": "components/tooltip/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12766,
+   "bytes": 12779,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/tooltip/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/tooltip/index.html"
   },
   {
    "path": "components/tooltip.md",
    "group": "components",
    "format": "md",
-   "bytes": 884,
+   "bytes": 910,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/tooltip.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/tooltip.md"
   },
   {
    "path": "components/trace/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14943,
+   "bytes": 14956,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/trace/index.html"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/trace/index.html"
   },
   {
    "path": "components/trace.md",
    "group": "components",
    "format": "md",
-   "bytes": 1418,
+   "bytes": 1444,
    "use": "One markdown file per component, for agents.",
-   "url": "https://brand.deployferry.io/components/trace.md"
+   "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/trace.md"
   }
  ]
 }

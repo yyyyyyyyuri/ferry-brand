@@ -2,7 +2,7 @@
 
 A status or a category in a small mono pill. From the website's Badge component.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/badge/. On the website it is the Framer component Badge (Tone: Sage, Sage solid, On dark, Terracotta, Terracotta outline, Sand).
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/badge/. On the website it is the Framer component Badge (Tone: Sage, Sage solid, On dark, Terracotta, Terracotta outline, Sand).
 
 ## Tones
 

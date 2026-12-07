@@ -2,7 +2,7 @@
 
 The top of an inner page: ink ground, a badge, the heading and a standfirst, centred.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/page-hero/. On the website it is the Framer component PageHero.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/page-hero/. On the website it is the Framer component PageHero.
 
 ## Hero
 

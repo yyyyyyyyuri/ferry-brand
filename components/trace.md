@@ -2,7 +2,7 @@
 
 The line agent's log: what it saw, what it read and what it did, in time order.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/trace/. On the website it is the Framer component Trace.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/trace/. On the website it is the Framer component Trace.
 
 ## Trace
 

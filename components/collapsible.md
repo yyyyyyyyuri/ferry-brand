@@ -2,7 +2,7 @@
 
 Questions and detail that open in place. From the website's Faq.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/collapsible/. On the website it is the Framer component Faq.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/collapsible/. On the website it is the Framer component Faq.
 
 ## FAQ
 

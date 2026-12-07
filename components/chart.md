@@ -2,7 +2,7 @@
 
 Bars and lines in the brand series order, with a legend or direct labels, a hover tooltip and a table view.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/chart/. On the website it is the Framer component FerryChart and FerryChartKit.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/chart/. On the website it is the Framer component FerryChart and FerryChartKit.
 
 ## Grouped bars
 

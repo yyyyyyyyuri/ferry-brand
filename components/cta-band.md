@@ -2,7 +2,7 @@
 
 The sage band that ends a page with one action.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/cta-band/. On the website it is the Framer component CTABand.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/cta-band/. On the website it is the Framer component CTABand.
 
 ## CTA band
 
@@ -13,7 +13,7 @@ The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry
     <p class="ferry-standfirst" style="color:#41503A">Turn complexity into clarity and solve your most critical operational challenges.</p>
     <a class="ferry-btn" href="#">Talk to us</a>
   </div>
-  <img src="https://brand.deployferry.io/assets/illustrations/ferry-illustration-cutaway-08-preview.webp" alt="">
+  <img src="https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/ferry-illustration-cutaway-08-preview.webp" alt="">
 </div>
 ```
 

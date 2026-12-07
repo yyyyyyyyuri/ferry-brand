@@ -2,7 +2,7 @@
 
 The same menu on a right-click, for power users on dense views.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/context-menu/. On the website it is the Framer component FerryContextMenu.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/context-menu/. On the website it is the Framer component FerryContextMenu.
 
 ## Right-click the area
 

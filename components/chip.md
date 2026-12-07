@@ -2,7 +2,7 @@
 
 Filter chips: small mono choices with a dot, used above lists, maps and charts. From the website's FilterChips.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/chip/. On the website it is the Framer component FilterChips.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/chip/. On the website it is the Framer component FilterChips.
 
 ## Filter chips, one choice
 

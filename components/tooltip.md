@@ -2,7 +2,7 @@
 
 A short label for a control that has no visible text, or a definition.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/tooltip/. On the website it is the Framer component FerryTooltip.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/tooltip/. On the website it is the Framer component FerryTooltip.
 
 ## Tooltip
 

@@ -2,7 +2,7 @@
 
 A panel from the right edge for detail or a longer form, while the page stays in view.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/sheet/. On the website it is the Framer component FerrySheet.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/sheet/. On the website it is the Framer component FerrySheet.
 
 ## Sheet
 

@@ -2,7 +2,7 @@
 
 Dated events down a line.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/timeline/. On the website it is the Framer component Timeline.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/timeline/. On the website it is the Framer component Timeline.
 
 ## Timeline
 

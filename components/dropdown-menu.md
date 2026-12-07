@@ -2,7 +2,7 @@
 
 A list of actions behind a button.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/dropdown-menu/. On the website it is the Framer component FerryDropdownMenu (items: --- for a separator, ! for destructive, Label | /path for a link).
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/dropdown-menu/. On the website it is the Framer component FerryDropdownMenu (items: --- for a separator, ! for destructive, Label | /path for a link).
 
 ## Menu
 

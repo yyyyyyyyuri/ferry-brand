@@ -71,7 +71,7 @@ module.exports = { theme: { extend: ferry } }""", lang="js")),
     # ------------------------------------------------------------ figures
     FIGS = [("rack", "Rack"), ("cabinet", "Cabinet"), ("shredder", "Shredder"), ("survey", "Survey"), ("multitool", "Multitool")]
     figs = [f'<div class="g-tile"><iframe src="~/figures/ferry-{f}.html?embed&amp;theme=light" data-theme-src="~/figures/ferry-{f}.html?embed&amp;theme=" title="{n}, live figure" loading="lazy" style="width:100%;aspect-ratio:1;border:0;border-radius:4px;background:var(--surface-stone);display:block"></iframe><h3>{n}</h3><div class="g-meta">{facts(f"figures/ferry-{f}.html")}, self-contained</div><div class="g-acts">{dl(f"figures/ferry-{f}.html", "HTML")}{openlink(f"figures/ferry-{f}.html")}</div></div>' for f, n in FIGS]
-    body = sec("Figures", grid(figs, 2), sub="Move the pointer over a figure. Each file is one self-contained HTML page; add <code>?embed&amp;theme=dark</code> for an embed on ink.") + sec("Placing one", code("""<iframe src="https://brand.deployferry.io/figures/ferry-rack.html?embed&theme=light"
+    body = sec("Figures", grid(figs, 2), sub="Move the pointer over a figure. Each file is one self-contained HTML page; add <code>?embed&amp;theme=dark</code> for an embed on ink.") + sec("Placing one", code(f"""<iframe src="{SITE}/figures/ferry-rack.html?embed&theme=light"
         title="Rack" style="width:100%;aspect-ratio:1;border:0"></iframe>""") + rules(["On the website use the FerryFigure component.", "New figures come from the <code>/ferry-figure</code> skill in Claude Code."]))
     page("resources/figures/", "Live figures", "Resources", "The drawings as live HTML that react to the pointer.", body, kw="interactive hairline figure html pointer")
 

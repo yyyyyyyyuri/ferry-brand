@@ -2,7 +2,7 @@
 
 Messages between a person and an agent.
 
-The HTML to build it with ferry.css and ferry.js. Read https://brand.deployferry.io/design.md first for how to set up a page. The live page is https://brand.deployferry.io/components/message-thread/. On the website it is the Framer component MessageScroller.
+The HTML to build it with ferry.css and ferry.js. Read https://yyyyyyyyuri.github.io/ferry-brand/design.md first for how to set up a page. The live page is https://yyyyyyyyuri.github.io/ferry-brand/components/message-thread/. On the website it is the Framer component MessageScroller.
 
 ## Thread
 

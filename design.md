@@ -7,7 +7,7 @@ description: How to design and write anything for Ferry, the applied AI laborato
 
 Act as a Ferry designer and writer. Everything you make should read as Ferry: plain, exact and calm, like a well-kept plant manual. Warm stone grounds, ink type, one sage part that carries the point. When this file does not cover a case, take the quietest option that fits.
 
-The guide itself is at https://brand.deployferry.io. Each rule below has a page there with live examples.
+The guide itself is at https://yyyyyyyyuri.github.io/ferry-brand. Each rule below has a page there with live examples.
 
 ## Ferry in brief
 
@@ -32,8 +32,8 @@ When rules conflict, the higher one wins:
 ### HTML
 
 ```html
-<link rel="stylesheet" href="https://brand.deployferry.io/ferry.css">
-<script src="https://brand.deployferry.io/ferry.js" defer></script>
+<link rel="stylesheet" href="https://yyyyyyyyuri.github.io/ferry-brand/ferry.css">
+<script src="https://yyyyyyyyuri.github.io/ferry-brand/ferry.js" defer></script>
 ```
 
 Then set the root class:
@@ -52,7 +52,7 @@ Grounds for sections inside a page: `on-ink` (dark band), `on-light` (white), `o
 
 ### Google Slides, PowerPoint, Word
 
-Start from the templates at https://brand.deployferry.io/resources/templates/: two decks, a case study, a LinkedIn post and a LinkedIn banner. Keep their layouts; don't rebuild them. All three fonts are free on Google Fonts.
+Start from the templates at https://yyyyyyyyuri.github.io/ferry-brand/resources/templates/: two decks, a case study, a LinkedIn post and a LinkedIn banner. Keep their layouts; don't rebuild them. All three fonts are free on Google Fonts.
 
 ### Image tools: Figma, Paper, Canva
 
@@ -60,21 +60,21 @@ Use the hex values from the colour table, the three fonts, and the files below. 
 
 ## Assets
 
-Never redraw the logo, recolour an asset or generate stand-in imagery. Every file is in https://brand.deployferry.io/catalog.json with its URL, size and format; https://brand.deployferry.io/llms.txt maps the site.
+Never redraw the logo, recolour an asset or generate stand-in imagery. Every file is in https://yyyyyyyyuri.github.io/ferry-brand/catalog.json with its URL, size and format; https://yyyyyyyyuri.github.io/ferry-brand/llms.txt maps the site.
 
 | What | Where |
 |---|---|
-| Logo and mark, SVG and PNG | `https://brand.deployferry.io/assets/logo/` (ferry-logo-dark, -light, -green; ferry-mark-*) |
-| Favicons | `https://brand.deployferry.io/assets/favicon/` |
-| Illustrations | `https://brand.deployferry.io/assets/illustrations/` cutaway-01..11, cutaway-11-a/b/c, exploded-01..04, object-sensor, object-gear-motor, object-control-cabinet, object-field-backpack (full .webp and -preview.webp) |
-| Icons | `https://brand.deployferry.io/assets/icons/` alarm, cursor, document, gauge, lock, binder, server-stack, hard-hat, layered-frame, bar-blocks, monitor-trend, magnifier, governor |
-| Photography | `https://brand.deployferry.io/assets/photography/` in-motion-01..04 and 23 more from the website and careers site (full .jpg and -preview.webp). The list with tags is in `https://brand.deployferry.io/catalog.json` |
-| Live figures (HTML) | `https://brand.deployferry.io/figures/` rack, cabinet, shredder, survey, multitool |
-| Brand films | `https://brand.deployferry.io/media/motion/` conveyor belts, hero loop, 404 loop, conference loop |
-| Product films | `https://brand.deployferry.io/media/films/` with posters in `https://brand.deployferry.io/media/posters/` |
-| Product stills | `https://brand.deployferry.io/assets/product/` |
-| Templates | `https://brand.deployferry.io/downloads/templates/` |
-| Fonts and colour files | `https://brand.deployferry.io/downloads/fonts/`, `https://brand.deployferry.io/downloads/colour/` |
+| Logo and mark, SVG and PNG | `https://yyyyyyyyuri.github.io/ferry-brand/assets/logo/` (ferry-logo-dark, -light, -green; ferry-mark-*) |
+| Favicons | `https://yyyyyyyyuri.github.io/ferry-brand/assets/favicon/` |
+| Illustrations | `https://yyyyyyyyuri.github.io/ferry-brand/assets/illustrations/` cutaway-01..11, cutaway-11-a/b/c, exploded-01..04, object-sensor, object-gear-motor, object-control-cabinet, object-field-backpack (full .webp and -preview.webp) |
+| Icons | `https://yyyyyyyyuri.github.io/ferry-brand/assets/icons/` alarm, cursor, document, gauge, lock, binder, server-stack, hard-hat, layered-frame, bar-blocks, monitor-trend, magnifier, governor |
+| Photography | `https://yyyyyyyyuri.github.io/ferry-brand/assets/photography/` in-motion-01..04 and 23 more from the website and careers site (full .jpg and -preview.webp). The list with tags is in `https://yyyyyyyyuri.github.io/ferry-brand/catalog.json` |
+| Live figures (HTML) | `https://yyyyyyyyuri.github.io/ferry-brand/figures/` rack, cabinet, shredder, survey, multitool |
+| Brand films | `https://yyyyyyyyuri.github.io/ferry-brand/media/motion/` conveyor belts, hero loop, 404 loop, conference loop |
+| Product films | `https://yyyyyyyyuri.github.io/ferry-brand/media/films/` with posters in `https://yyyyyyyyuri.github.io/ferry-brand/media/posters/` |
+| Product stills | `https://yyyyyyyyuri.github.io/ferry-brand/assets/product/` |
+| Templates | `https://yyyyyyyyuri.github.io/ferry-brand/downloads/templates/` |
+| Fonts and colour files | `https://yyyyyyyyuri.github.io/ferry-brand/downloads/fonts/`, `https://yyyyyyyyuri.github.io/ferry-brand/downloads/colour/` |
 
 ### Logo
 
@@ -97,7 +97,7 @@ Isometric technical drawings in the style of a service manual. Light from the up
 
 Real plants in motion: people in hard hats and hi-vis crossing the frame, blurred by movement, sharp machinery around them. Portrait 4:5. Full-bleed band or one large image beside a heading. Grade: practical light, terracotta shadows (#B78A71 to #5C3F2E), slate highlights (#9DB0BE to #374753), desaturated, film grain, no green casts. No stock offices, glowing data or cold tech blue.
 
-Generate new photographs and drawings with the prompts at https://brand.deployferry.io/resources/prompts/. Every existing image, tagged, with where it is used: https://brand.deployferry.io/resources/library/ and https://brand.deployferry.io/catalog.json.
+Generate new photographs and drawings with the prompts at https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/. Every existing image, tagged, with where it is used: https://yyyyyyyyuri.github.io/ferry-brand/resources/library/ and https://yyyyyyyyuri.github.io/ferry-brand/catalog.json.
 
 ## Colour
 
@@ -178,21 +178,21 @@ Use the token. Hex values are for tools that can't read CSS.
 
 Every component has a page with a live demo, its code, states and best practices, and a markdown file for agents. Use these classes before writing anything new.
 
-**Foundations.** [State rules](https://brand.deployferry.io/components/state-rules.md)
+**Foundations.** [State rules](https://yyyyyyyyuri.github.io/ferry-brand/components/state-rules.md)
 
-**Actions.** [Button](https://brand.deployferry.io/components/button.md), [Button group](https://brand.deployferry.io/components/button-group.md), [Toggle](https://brand.deployferry.io/components/toggle.md), [Text link](https://brand.deployferry.io/components/text-link.md), [Chip](https://brand.deployferry.io/components/chip.md)
+**Actions.** [Button](https://yyyyyyyyuri.github.io/ferry-brand/components/button.md), [Button group](https://yyyyyyyyuri.github.io/ferry-brand/components/button-group.md), [Toggle](https://yyyyyyyyuri.github.io/ferry-brand/components/toggle.md), [Text link](https://yyyyyyyyuri.github.io/ferry-brand/components/text-link.md), [Chip](https://yyyyyyyyuri.github.io/ferry-brand/components/chip.md)
 
-**Forms.** [Input and field](https://brand.deployferry.io/components/field.md), [Textarea](https://brand.deployferry.io/components/textarea.md), [Select](https://brand.deployferry.io/components/select.md), [Checkbox](https://brand.deployferry.io/components/checkbox.md), [Radio](https://brand.deployferry.io/components/radio.md), [Switch](https://brand.deployferry.io/components/switch.md), [Choice cards](https://brand.deployferry.io/components/choice-cards.md), [Slider](https://brand.deployferry.io/components/slider.md), [Input OTP](https://brand.deployferry.io/components/input-otp.md), [Combobox](https://brand.deployferry.io/components/combobox.md), [Calendar](https://brand.deployferry.io/components/calendar.md), [Date picker](https://brand.deployferry.io/components/date-picker.md)
+**Forms.** [Input and field](https://yyyyyyyyuri.github.io/ferry-brand/components/field.md), [Textarea](https://yyyyyyyyuri.github.io/ferry-brand/components/textarea.md), [Select](https://yyyyyyyyuri.github.io/ferry-brand/components/select.md), [Checkbox](https://yyyyyyyyuri.github.io/ferry-brand/components/checkbox.md), [Radio](https://yyyyyyyyuri.github.io/ferry-brand/components/radio.md), [Switch](https://yyyyyyyyuri.github.io/ferry-brand/components/switch.md), [Choice cards](https://yyyyyyyyuri.github.io/ferry-brand/components/choice-cards.md), [Slider](https://yyyyyyyyuri.github.io/ferry-brand/components/slider.md), [Input OTP](https://yyyyyyyyuri.github.io/ferry-brand/components/input-otp.md), [Combobox](https://yyyyyyyyuri.github.io/ferry-brand/components/combobox.md), [Calendar](https://yyyyyyyyuri.github.io/ferry-brand/components/calendar.md), [Date picker](https://yyyyyyyyuri.github.io/ferry-brand/components/date-picker.md)
 
-**Feedback.** [Alert](https://brand.deployferry.io/components/alert.md), [Toast](https://brand.deployferry.io/components/toast.md), [Progress](https://brand.deployferry.io/components/progress.md), [Spinner](https://brand.deployferry.io/components/spinner.md), [Skeleton](https://brand.deployferry.io/components/skeleton.md), [Empty state](https://brand.deployferry.io/components/empty-state.md), [Flag](https://brand.deployferry.io/components/flag.md)
+**Feedback.** [Alert](https://yyyyyyyyuri.github.io/ferry-brand/components/alert.md), [Toast](https://yyyyyyyyuri.github.io/ferry-brand/components/toast.md), [Progress](https://yyyyyyyyuri.github.io/ferry-brand/components/progress.md), [Spinner](https://yyyyyyyyuri.github.io/ferry-brand/components/spinner.md), [Skeleton](https://yyyyyyyyuri.github.io/ferry-brand/components/skeleton.md), [Empty state](https://yyyyyyyyuri.github.io/ferry-brand/components/empty-state.md), [Flag](https://yyyyyyyyuri.github.io/ferry-brand/components/flag.md)
 
-**Overlays.** [Dialog](https://brand.deployferry.io/components/dialog.md), [Sheet](https://brand.deployferry.io/components/sheet.md), [Popover](https://brand.deployferry.io/components/popover.md), [Tooltip](https://brand.deployferry.io/components/tooltip.md), [Dropdown menu](https://brand.deployferry.io/components/dropdown-menu.md), [Context menu](https://brand.deployferry.io/components/context-menu.md), [Command palette](https://brand.deployferry.io/components/command.md)
+**Overlays.** [Dialog](https://yyyyyyyyuri.github.io/ferry-brand/components/dialog.md), [Sheet](https://yyyyyyyyuri.github.io/ferry-brand/components/sheet.md), [Popover](https://yyyyyyyyuri.github.io/ferry-brand/components/popover.md), [Tooltip](https://yyyyyyyyuri.github.io/ferry-brand/components/tooltip.md), [Dropdown menu](https://yyyyyyyyuri.github.io/ferry-brand/components/dropdown-menu.md), [Context menu](https://yyyyyyyyuri.github.io/ferry-brand/components/context-menu.md), [Command palette](https://yyyyyyyyuri.github.io/ferry-brand/components/command.md)
 
-**Display.** [Badge](https://brand.deployferry.io/components/badge.md), [Avatar](https://brand.deployferry.io/components/avatar.md), [Keyboard key](https://brand.deployferry.io/components/kbd.md), [Marker](https://brand.deployferry.io/components/marker.md), [Breadcrumb](https://brand.deployferry.io/components/breadcrumb.md), [Tabs](https://brand.deployferry.io/components/tabs.md), [Pagination](https://brand.deployferry.io/components/pagination.md), [Table](https://brand.deployferry.io/components/table.md), [Data table](https://brand.deployferry.io/components/data-table.md), [Chart](https://brand.deployferry.io/components/chart.md), [Item](https://brand.deployferry.io/components/item.md), [Collapsible and FAQ](https://brand.deployferry.io/components/collapsible.md), [Metric tile](https://brand.deployferry.io/components/metric.md), [Scroll area](https://brand.deployferry.io/components/scroll-area.md), [Resizable panes](https://brand.deployferry.io/components/resizable.md)
+**Display.** [Badge](https://yyyyyyyyuri.github.io/ferry-brand/components/badge.md), [Avatar](https://yyyyyyyyuri.github.io/ferry-brand/components/avatar.md), [Keyboard key](https://yyyyyyyyuri.github.io/ferry-brand/components/kbd.md), [Marker](https://yyyyyyyyuri.github.io/ferry-brand/components/marker.md), [Breadcrumb](https://yyyyyyyyuri.github.io/ferry-brand/components/breadcrumb.md), [Tabs](https://yyyyyyyyuri.github.io/ferry-brand/components/tabs.md), [Pagination](https://yyyyyyyyuri.github.io/ferry-brand/components/pagination.md), [Table](https://yyyyyyyyuri.github.io/ferry-brand/components/table.md), [Data table](https://yyyyyyyyuri.github.io/ferry-brand/components/data-table.md), [Chart](https://yyyyyyyyuri.github.io/ferry-brand/components/chart.md), [Item](https://yyyyyyyyuri.github.io/ferry-brand/components/item.md), [Collapsible and FAQ](https://yyyyyyyyuri.github.io/ferry-brand/components/collapsible.md), [Metric tile](https://yyyyyyyyuri.github.io/ferry-brand/components/metric.md), [Scroll area](https://yyyyyyyyuri.github.io/ferry-brand/components/scroll-area.md), [Resizable panes](https://yyyyyyyyuri.github.io/ferry-brand/components/resizable.md)
 
-**Product.** [Agent trace](https://brand.deployferry.io/components/trace.md), [Message thread](https://brand.deployferry.io/components/message-thread.md), [Sidebar rail](https://brand.deployferry.io/components/sidebar.md)
+**Product.** [Agent trace](https://yyyyyyyyuri.github.io/ferry-brand/components/trace.md), [Message thread](https://yyyyyyyyuri.github.io/ferry-brand/components/message-thread.md), [Sidebar rail](https://yyyyyyyyuri.github.io/ferry-brand/components/sidebar.md)
 
-**Website.** [Page hero](https://brand.deployferry.io/components/page-hero.md), [Section header](https://brand.deployferry.io/components/section-header.md), [Cards](https://brand.deployferry.io/components/card.md), [Illustration card](https://brand.deployferry.io/components/illustration-card.md), [CTA band](https://brand.deployferry.io/components/cta-band.md), [Flow steps](https://brand.deployferry.io/components/steps.md), [Timeline](https://brand.deployferry.io/components/timeline.md), [Navigation bar](https://brand.deployferry.io/components/nav.md), [Footer](https://brand.deployferry.io/components/footer.md), [Logo component](https://brand.deployferry.io/components/logo.md), [Lift hover](https://brand.deployferry.io/components/lift.md), [Live figure](https://brand.deployferry.io/components/figure.md), [Browser frame](https://brand.deployferry.io/components/browser-frame.md)
+**Website.** [Page hero](https://yyyyyyyyuri.github.io/ferry-brand/components/page-hero.md), [Section header](https://yyyyyyyyuri.github.io/ferry-brand/components/section-header.md), [Cards](https://yyyyyyyyuri.github.io/ferry-brand/components/card.md), [Illustration card](https://yyyyyyyyuri.github.io/ferry-brand/components/illustration-card.md), [CTA band](https://yyyyyyyyuri.github.io/ferry-brand/components/cta-band.md), [Flow steps](https://yyyyyyyyuri.github.io/ferry-brand/components/steps.md), [Timeline](https://yyyyyyyyuri.github.io/ferry-brand/components/timeline.md), [Navigation bar](https://yyyyyyyyuri.github.io/ferry-brand/components/nav.md), [Footer](https://yyyyyyyyuri.github.io/ferry-brand/components/footer.md), [Logo component](https://yyyyyyyyuri.github.io/ferry-brand/components/logo.md), [Lift hover](https://yyyyyyyyuri.github.io/ferry-brand/components/lift.md), [Live figure](https://yyyyyyyyuri.github.io/ferry-brand/components/figure.md), [Browser frame](https://yyyyyyyyuri.github.io/ferry-brand/components/browser-frame.md)
 
 Buttons, the reference for every control: `ferry-btn` is ink with paper text, 4px radius, padding 15/24/14, DM Mono 14 upper case at 0.6px tracking. On hover it turns sage `#A9B9A2` with deep sage text `#2D3928`. `ferry-btn--secondary` is a stone wash, `ferry-btn--tertiary` is terracotta text with an arrow, `ferry-btn--icon` carries a sage badge with the arrow. One primary action per view.
 
