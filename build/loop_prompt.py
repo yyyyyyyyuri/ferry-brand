@@ -26,6 +26,7 @@ STEP 2. THE VISUALS
 List every visual the film needs. For each one, first look in the image library: reuse a Ferry image when one fits. For the rest, write the filled-in Ferry image prompt (from the end of this message: Cutaway, Exploded, Object, Icon or Photograph), with the subject in the square brackets.
 - Ask before generating anything: generation costs credits. If you can make images, generate one first and show it to me before the rest. If you can't, give me the filled prompts and I will generate them (Gemini or another image model) and put the files in a folder for you.
 - Plan the visuals for the camera: a wide cutaway of the whole place plus close-ups of the parts you will zoom into, drawn at the same angle so one can dissolve into the other; parts that will move or separate as their own images on plain stone so you can cut them out.
+- Pick drawings that are mostly white and taupe with sage on one part; a drawing with sage everywhere reads too loud on screen.
 - Every visual is in the Ferry style: isometric at 30 degrees, light from the upper left, warm white #FCFCF4, taupe #B3AAA3, ink #2B2C30, one part in sage. If a generated image misses the style, regenerate it; never restyle it with filters.
 
 STEP 3. STILLS
@@ -36,16 +37,16 @@ Build a playable animatic in one HTML page: a deterministic frame(t) function, a
 
 THE CAMERA
 - The camera is a 2D transform over a large canvas where the visuals sit at their real relative sizes, so everything stays in the isometric angle of the drawings. No perspective, no tilting the drawings.
-- Play with scale. The signature move: start locked on one small part (a button, a valve) filling the frame, hold, then pull out on a constant logarithmic zoom to the unit, the plant, the whole site. Use the close-up and the wide image and dissolve between them at the moment they line up.
+- Play with scale. The signature move: start locked on one small part (a button, a valve) filling the frame, hold, then pull out on a constant logarithmic zoom to the unit, the plant, the whole site. Use the close-up and the wide image and dissolve between them at the moment they line up. Never enlarge a drawing past about 1.5 times its own resolution: if the library has no close-up, the close-up is a visual to generate.
 - Pans run along the isometric axes, never straight up or across.
 - Jump cuts between parts of the place, about 2.5 s each, each part drifting slowly with its tag in DM Mono pinned at the centre of the frame.
 - Depth: put cut-out parts on their own layers and move them slightly faster than the background; blur the layers far from the subject a little (7 px at most at 1080).
 - Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. No shake, no flashes.
-- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0. A loop usually ends by zooming back into the part it started on.
+- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0 (the grain is the only thing allowed to differ). A loop usually ends by zooming back into the part it started on.
 
 FROM THE PHYSICAL TO WHAT THE AI SEES
 This is the heart of the Ferry film. Two worlds: paper (the illustrations, on stone) and ink (what Ferry sees, on ink #2B2C30).
-- Dots: sample the pixels of an illustration into thousands of small paper-coloured dots, so the picture dissolves into a drifting field and can rebuild into another picture.
+- Dots: when the drawing turns into what Ferry sees, the ground turns from stone to ink and the drawing's pixels become small paper-coloured dots, so the picture dissolves into a drifting field and can rebuild into another picture. Keep the field sparse and varied (a few thousand dots, slightly different sizes and brightness), and give the drift a direction, never random noise.
 - Wireframe: trace the edges of an illustration into fine paper lines on ink: the same place as a technical drawing.
 - Layers of data on the wireframe, one at a time, each at its real position: instrument tags, flow along the pipes, control loops, alarms. Sage marks only what matters: the active tag, the path being traced.
 - Cards (icon, title, one line) come in one at a time with a short sage sweep.
