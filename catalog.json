@@ -21,7 +21,7 @@
   {
    "path": "ferry.js",
    "group": "kit",
-   "bytes": 36922,
+   "bytes": 36961,
    "use": "Motion, lift, overlays, form controls, charts, toasts.",
    "url": "https://brand.deployferry.io/ferry.js"
   },
@@ -35,7 +35,7 @@
   {
    "path": "catalog.json",
    "group": "rules",
-   "bytes": 99487,
+   "bytes": null,
    "use": "Every file with its URL.",
    "url": "https://brand.deployferry.io/catalog.json"
   },

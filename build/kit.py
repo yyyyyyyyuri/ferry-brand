@@ -284,6 +284,8 @@ def relink(s, depth):
 
     def rep(m):
         attr, rest = m.group(1), m.group(2)
+        if MODE["artifact"] and rest.startswith("downloads/") and rest.endswith((".pptx", ".zip")):
+            return f'{attr}="{SITE}/{rest}'  # binary downloads stay on the Pages site
         if MODE["artifact"] and (rest == "" or rest.endswith("/")) and not rest.startswith(("assets", "media", "downloads")):
             rest += "index.html"
         return f'{attr}="{pre}{rest}'

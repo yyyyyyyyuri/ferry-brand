@@ -65,7 +65,7 @@
       return;
     }
     if ((b = e.target.closest("[data-replay]"))) { var tg = b.dataset.replay ? $(b.dataset.replay) : b.closest(".g-demo").querySelector(".g-stage"); $$("[data-motion]", tg).filter(function (x) { return !x.dataset.child && !x.classList.contains("ferry-line"); }).forEach(function (m) { Ferry.motion.replay(m); }); $$("video", tg).forEach(function (v) { v.currentTime = 0; v.play(); }); return; }
-    if ((b = e.target.closest("[data-dl]")) && downloads) {
+    if ((b = e.target.closest("[data-dl]")) && downloads && !/^https?:/.test(b.getAttribute("href"))) {
       e.preventDefault(); var url = b.getAttribute("href");
       fetch(url).then(function (r) { return r.blob(); }).then(function (blob) { return downloads.save({ filename: url.split("/").pop().split("?")[0], data: blob }); }).then(function () { say("Saved", "success"); }, function (err) { if (!err || err.code !== "declined") window.open(url, "_blank", "noopener"); });
     }

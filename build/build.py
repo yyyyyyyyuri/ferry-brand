@@ -86,7 +86,7 @@ def write_catalog(out):
     out = Path(out)
     files = []
     for p, g, u in TOP:
-        files.append(dict(path=p, group=g, bytes=(out / p).stat().st_size, use=u, url=f"{SITE}/{p}"))
+        files.append(dict(path=p, group=g, bytes=(out / p).stat().st_size if p != "catalog.json" else None, use=u, url=f"{SITE}/{p}"))
     for pre, g, u in USES:
         base = out if (out / pre).exists() else ROOT
         d = base / pre
