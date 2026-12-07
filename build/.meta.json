@@ -1172,5 +1172,433 @@
 "ferry.css:1796641494879691957": {
 "bytes": 61756,
 "ext": "CSS"
+},
+"ferry.css:1796643470894115958": {
+"bytes": 61756,
+"ext": "CSS"
+},
+"assets/illustrations/ferry-illustration-object-sensor.webp:1796643035497760916": {
+"bytes": 21578,
+"ext": "WEBP",
+"w": 1408,
+"h": 768
+},
+"assets/illustrations/ferry-illustration-object-gear-motor.webp:1796643037311978749": {
+"bytes": 41832,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/illustrations/ferry-illustration-object-control-cabinet.webp:1796643037418268041": {
+"bytes": 32910,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/illustrations/ferry-illustration-object-field-backpack.webp:1796643037201303916": {
+"bytes": 39276,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/icons/ferry-icon-binder.webp:1796643030837501249": {
+"bytes": 17602,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-server-stack.webp:1796643031183865833": {
+"bytes": 19856,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-hard-hat.webp:1796643031563787999": {
+"bytes": 14394,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-layered-frame.webp:1796643032308713499": {
+"bytes": 15868,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-bar-blocks.webp:1796643032672527041": {
+"bytes": 13436,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-monitor-trend.webp:1796643033051745166": {
+"bytes": 13254,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-magnifier.webp:1796643033437318208": {
+"bytes": 16312,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-governor.webp:1796643034217994499": {
+"bytes": 95060,
+"ext": "WEBP",
+"w": 1024,
+"h": 1024
+},
+"assets/photography/ferry-photography-machine-shop-gangway.jpg:1796643025531955332": {
+"bytes": 1008494,
+"ext": "JPG",
+"w": 2048,
+"h": 2048
+},
+"assets/photography/ferry-photography-kiln-walkway.jpg:1796643026052536833": {
+"bytes": 990336,
+"ext": "JPG",
+"w": 2048,
+"h": 2048
+},
+"assets/photography/ferry-photography-mill-gangway.jpg:1796643026572412999": {
+"bytes": 991550,
+"ext": "JPG",
+"w": 2048,
+"h": 2048
+},
+"assets/photography/ferry-photography-control-room-day.jpg:1796643028584798916": {
+"bytes": 230005,
+"ext": "JPG",
+"w": 1200,
+"h": 896
+},
+"assets/photography/ferry-photography-site-walk-team.jpg:1796643028845410749": {
+"bytes": 411477,
+"ext": "JPG",
+"w": 1536,
+"h": 1600
+},
+"assets/photography/ferry-photography-team-on-the-floor.jpg:1796643029304815791": {
+"bytes": 681460,
+"ext": "JPG",
+"w": 2400,
+"h": 1800
+},
+"assets/photography/ferry-photography-machine-hall.jpg:1796643025034944666": {
+"bytes": 242754,
+"ext": "JPG",
+"w": 1584,
+"h": 672
+},
+"assets/photography/ferry-photography-warehouse-forklift.jpg:1796643025242179916": {
+"bytes": 265215,
+"ext": "JPG",
+"w": 1584,
+"h": 672
+},
+"assets/photography/ferry-photography-refinery-at-dusk.jpg:1796643026954227457": {
+"bytes": 211622,
+"ext": "JPG",
+"w": 1376,
+"h": 768
+},
+"assets/photography/ferry-photography-plant-hall-wide.jpg:1796643027490029541": {
+"bytes": 309827,
+"ext": "JPG",
+"w": 1584,
+"h": 672
+},
+"assets/photography/ferry-photography-valve-check-tablet.jpg:1796643027697204041": {
+"bytes": 206879,
+"ext": "JPG",
+"w": 1024,
+"h": 1024
+},
+"assets/photography/ferry-photography-machine-shop-crew.jpg:1796643027919057291": {
+"bytes": 202172,
+"ext": "JPG",
+"w": 1024,
+"h": 1024
+},
+"assets/photography/ferry-photography-line-walkthrough.jpg:1796643028131815874": {
+"bytes": 255169,
+"ext": "JPG",
+"w": 1264,
+"h": 848
+},
+"assets/photography/ferry-photography-control-room-night.jpg:1796643028385163958": {
+"bytes": 187258,
+"ext": "JPG",
+"w": 1264,
+"h": 848
+},
+"assets/photography/ferry-photography-workshop-planning.jpg:1796643029634839041": {
+"bytes": 103851,
+"ext": "JPG",
+"w": 800,
+"h": 533
+},
+"assets/photography/ferry-photography-site-visit.jpg:1796643029747847624": {
+"bytes": 75232,
+"ext": "JPG",
+"w": 800,
+"h": 533
+},
+"assets/photography/ferry-photography-mezzanine-overview.jpg:1796643029839303083": {
+"bytes": 120788,
+"ext": "JPG",
+"w": 800,
+"h": 533
+},
+"assets/photography/ferry-photography-dashboard-review.jpg:1796643029968807624": {
+"bytes": 109080,
+"ext": "JPG",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-whiteboard-sketch.jpg:1796643030113743374": {
+"bytes": 89963,
+"ext": "JPG",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-floor-standup.jpg:1796643030251041749": {
+"bytes": 165027,
+"ext": "JPG",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-floor-briefing.jpg:1796643030461777791": {
+"bytes": 243712,
+"ext": "JPG",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-coffee-conversation.jpg:1796643030713800583": {
+"bytes": 85568,
+"ext": "JPG",
+"w": 800,
+"h": 533
+},
+"assets/photography/ferry-photography-archive-engine-house.jpg:1796643027151880708": {
+"bytes": 312501,
+"ext": "JPG",
+"w": 1264,
+"h": 848
+},
+"assets/icons/ferry-icon-bar-blocks-preview.webp:1796643033027113416": {
+"bytes": 10226,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-binder-preview.webp:1796643031150329833": {
+"bytes": 9592,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-governor-preview.webp:1796643035446031583": {
+"bytes": 32226,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-hard-hat-preview.webp:1796643032281149583": {
+"bytes": 16142,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-layered-frame-preview.webp:1796643032646212833": {
+"bytes": 14846,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-magnifier-preview.webp:1796643034080231749": {
+"bytes": 12690,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-monitor-trend-preview.webp:1796643033407094583": {
+"bytes": 10954,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/icons/ferry-icon-server-stack-preview.webp:1796643031539714833": {
+"bytes": 13348,
+"ext": "WEBP",
+"w": 512,
+"h": 512
+},
+"assets/illustrations/ferry-illustration-object-control-cabinet-preview.webp:1796643037466707583": {
+"bytes": 24836,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/illustrations/ferry-illustration-object-field-backpack-preview.webp:1796643037252793082": {
+"bytes": 29496,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/illustrations/ferry-illustration-object-gear-motor-preview.webp:1796643037365100207": {
+"bytes": 31068,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/illustrations/ferry-illustration-object-sensor-preview.webp:1796643037140232833": {
+"bytes": 28598,
+"ext": "WEBP",
+"w": 1200,
+"h": 655
+},
+"assets/photography/ferry-photography-archive-engine-house-preview.webp:1796643027446266041": {
+"bytes": 168024,
+"ext": "WEBP",
+"w": 1200,
+"h": 805
+},
+"assets/photography/ferry-photography-coffee-conversation-preview.webp:1796643030802526541": {
+"bytes": 54364,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/photography/ferry-photography-control-room-day-preview.webp:1796643028782318083": {
+"bytes": 106740,
+"ext": "WEBP",
+"w": 1200,
+"h": 896
+},
+"assets/photography/ferry-photography-control-room-night-preview.webp:1796643028548730958": {
+"bytes": 55872,
+"ext": "WEBP",
+"w": 1200,
+"h": 805
+},
+"assets/photography/ferry-photography-dashboard-review-preview.webp:1796643030094241041": {
+"bytes": 51032,
+"ext": "WEBP",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-floor-briefing-preview.webp:1796643030700434041": {
+"bytes": 158696,
+"ext": "WEBP",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-floor-standup-preview.webp:1796643030429206291": {
+"bytes": 91300,
+"ext": "WEBP",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-kiln-walkway-preview.webp:1796643026436617041": {
+"bytes": 184282,
+"ext": "WEBP",
+"w": 1200,
+"h": 1200
+},
+"assets/photography/ferry-photography-line-walkthrough-preview.webp:1796643028354806916": {
+"bytes": 102696,
+"ext": "WEBP",
+"w": 1200,
+"h": 805
+},
+"assets/photography/ferry-photography-machine-hall-preview.webp:1796643025203380999": {
+"bytes": 63876,
+"ext": "WEBP",
+"w": 1200,
+"h": 509
+},
+"assets/photography/ferry-photography-machine-shop-crew-preview.webp:1796643028094925624": {
+"bytes": 79888,
+"ext": "WEBP",
+"w": 1024,
+"h": 1024
+},
+"assets/photography/ferry-photography-machine-shop-gangway-preview.webp:1796643025912040124": {
+"bytes": 172926,
+"ext": "WEBP",
+"w": 1200,
+"h": 1200
+},
+"assets/photography/ferry-photography-mezzanine-overview-preview.webp:1796643029948022291": {
+"bytes": 80054,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/photography/ferry-photography-mill-gangway-preview.webp:1796643026921894124": {
+"bytes": 135382,
+"ext": "WEBP",
+"w": 1200,
+"h": 1200
+},
+"assets/photography/ferry-photography-plant-hall-wide-preview.webp:1796643027664685041": {
+"bytes": 100122,
+"ext": "WEBP",
+"w": 1200,
+"h": 509
+},
+"assets/photography/ferry-photography-refinery-at-dusk-preview.webp:1796643027108859499": {
+"bytes": 66704,
+"ext": "WEBP",
+"w": 1200,
+"h": 670
+},
+"assets/photography/ferry-photography-site-visit-preview.webp:1796643029822894416": {
+"bytes": 39658,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"assets/photography/ferry-photography-site-walk-team-preview.webp:1796643029201977416": {
+"bytes": 171964,
+"ext": "WEBP",
+"w": 1200,
+"h": 1250
+},
+"assets/photography/ferry-photography-team-on-the-floor-preview.webp:1796643029619185874": {
+"bytes": 153416,
+"ext": "WEBP",
+"w": 1200,
+"h": 900
+},
+"assets/photography/ferry-photography-valve-check-tablet-preview.webp:1796643027887064583": {
+"bytes": 85340,
+"ext": "WEBP",
+"w": 1024,
+"h": 1024
+},
+"assets/photography/ferry-photography-warehouse-forklift-preview.webp:1796643025389758749": {
+"bytes": 72994,
+"ext": "WEBP",
+"w": 1200,
+"h": 509
+},
+"assets/photography/ferry-photography-whiteboard-sketch-preview.webp:1796643030226717999": {
+"bytes": 38138,
+"ext": "WEBP",
+"w": 1200,
+"h": 800
+},
+"assets/photography/ferry-photography-workshop-planning-preview.webp:1796643029734879583": {
+"bytes": 66422,
+"ext": "WEBP",
+"w": 800,
+"h": 533
+},
+"ferry.css:1796643590026833208": {
+"bytes": 61756,
+"ext": "CSS"
 }
 }

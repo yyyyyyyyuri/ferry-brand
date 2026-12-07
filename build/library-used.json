@@ -1,0 +1,178 @@
+{
+ "icon-gauge": [
+  "deployferry.io/use-cases",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "photography-in-motion-04": [
+  "deployferry.io/research"
+ ],
+ "illustration-exploded-02": [
+  "deployferry.io/research"
+ ],
+ "illustration-cutaway-02": [
+  "deployferry.io/research"
+ ],
+ "illustration-cutaway-03": [
+  "deployferry.io/research"
+ ],
+ "illustration-cutaway-08": [
+  "deployferry.io/research",
+  "deployferry.io/research/agents-and-control-systems",
+  "deployferry.io/research/alarm-rationalization-is-a-data-problem-not-a-discipline-problem",
+  "deployferry.io/research/sovereign-deployment-for-industrial-ai",
+  "deployferry.io/research/the-historian-already-knows-what-happened-last-tuesday",
+  "deployferry.io/research/the-judgment-loop",
+  "deployferry.io/use-cases/forty-minutes-of-handover-in-four",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
+  "deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
+ ],
+ "photography-in-motion-03": [
+  "deployferry.io/research/agents-and-control-systems",
+  "deployferry.io/research/alarm-rationalization-is-a-data-problem-not-a-discipline-problem",
+  "deployferry.io/research/sovereign-deployment-for-industrial-ai",
+  "deployferry.io/research/the-historian-already-knows-what-happened-last-tuesday",
+  "deployferry.io/research/the-judgment-loop",
+  "deployferry.io/use-cases/forty-minutes-of-handover-in-four",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
+  "deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
+ ],
+ "photography-in-motion-01": [
+  "careers.deployferry.io/",
+  "deployferry.io/research/agents-and-control-systems",
+  "deployferry.io/research/alarm-rationalization-is-a-data-problem-not-a-discipline-problem",
+  "deployferry.io/research/sovereign-deployment-for-industrial-ai",
+  "deployferry.io/research/the-historian-already-knows-what-happened-last-tuesday",
+  "deployferry.io/research/the-judgment-loop",
+  "deployferry.io/use-cases/forty-minutes-of-handover-in-four",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off",
+  "deployferry.io/use-cases/three-hundred-alarms-reviewed-in-a-fortnight"
+ ],
+ "icon-lock": [
+  "deployferry.io/research/the-judgment-loop",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "photography-in-motion-02": [
+  "deployferry.io/research/the-judgment-loop",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "illustration-cutaway-05": [
+  "deployferry.io/research/the-judgment-loop",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "icon-alarm": [
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "icon-document": [
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "photography-machine-hall": [
+  "deployferry.io/operations"
+ ],
+ "photography-warehouse-forklift": [
+  "deployferry.io/supply-chain"
+ ],
+ "photography-machine-shop-gangway": [
+  "deployferry.io/use-cases",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "photography-kiln-walkway": [
+  "deployferry.io/use-cases"
+ ],
+ "photography-mill-gangway": [
+  "deployferry.io/use-cases"
+ ],
+ "photography-refinery-at-dusk": [
+  "deployferry.io/mission"
+ ],
+ "photography-archive-engine-house": [
+  "deployferry.io/mission"
+ ],
+ "photography-plant-hall-wide": [
+  "deployferry.io/mission"
+ ],
+ "photography-valve-check-tablet": [
+  "deployferry.io/mission"
+ ],
+ "photography-machine-shop-crew": [
+  "deployferry.io/mission"
+ ],
+ "photography-line-walkthrough": [
+  "deployferry.io/mission"
+ ],
+ "photography-control-room-night": [
+  "deployferry.io/mission"
+ ],
+ "photography-control-room-day": [
+  "deployferry.io/research/the-judgment-loop"
+ ],
+ "photography-site-walk-team": [
+  "careers.deployferry.io/"
+ ],
+ "photography-team-on-the-floor": [
+  "careers.deployferry.io/"
+ ],
+ "photography-workshop-planning": [
+  "careers.deployferry.io/"
+ ],
+ "photography-site-visit": [
+  "careers.deployferry.io/"
+ ],
+ "photography-mezzanine-overview": [
+  "careers.deployferry.io/"
+ ],
+ "photography-dashboard-review": [
+  "careers.deployferry.io/"
+ ],
+ "photography-whiteboard-sketch": [
+  "careers.deployferry.io/"
+ ],
+ "photography-floor-standup": [
+  "careers.deployferry.io/"
+ ],
+ "photography-floor-briefing": [
+  "careers.deployferry.io/"
+ ],
+ "photography-coffee-conversation": [
+  "careers.deployferry.io/"
+ ],
+ "icon-binder": [
+  "deployferry.io/operations"
+ ],
+ "icon-server-stack": [
+  "deployferry.io/operations"
+ ],
+ "icon-hard-hat": [
+  "deployferry.io/operations"
+ ],
+ "icon-layered-frame": [
+  "deployferry.io/operations",
+  "deployferry.io/platform",
+  "deployferry.io/supply-chain"
+ ],
+ "icon-bar-blocks": [
+  "deployferry.io/platform"
+ ],
+ "icon-monitor-trend": [
+  "deployferry.io/platform"
+ ],
+ "icon-magnifier": [
+  "deployferry.io/platform"
+ ],
+ "icon-governor": [
+  "deployferry.io/research",
+  "deployferry.io/research/the-judgment-loop"
+ ],
+ "illustration-object-sensor": [
+  "deployferry.io/research/the-judgment-loop",
+  "deployferry.io/use-cases/the-alarm-nobody-could-switch-off"
+ ],
+ "illustration-object-field-backpack": [
+  "careers.deployferry.io/"
+ ],
+ "illustration-object-gear-motor": [
+  "careers.deployferry.io/"
+ ],
+ "illustration-object-control-cabinet": [
+  "careers.deployferry.io/"
+ ]
+}

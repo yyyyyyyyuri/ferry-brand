@@ -45,7 +45,7 @@ Start with https://brand.deployferry.io/design.md. Build with https://brand.depl
 - [Colour](https://brand.deployferry.io/overview/colour/): Stone is the page, ink is the contrast, sage is the signal. Use the token names; the hex values are for tools that cannot read CSS. Click a value to copy it.
 - [Type](https://brand.deployferry.io/overview/type/): Montagu Slab for headings, Figtree for reading, DM Mono for the small machine parts.
 - [Layout](https://brand.deployferry.io/overview/layout/): The grid, spacing, corners, the one shadow and the field-manual textures.
-- [Iconography](https://brand.deployferry.io/overview/iconography/): Five drawn icons, four interface glyphs and the status dots. Ferry has no icon library on purpose.
+- [Iconography](https://brand.deployferry.io/overview/iconography/): Drawn isometric icons, four interface glyphs and the status dots. Every drawn icon is in the image library.
 - [Illustration](https://brand.deployferry.io/overview/illustration/): Isometric technical drawings in the style of a service manual: warm white faces, taupe and ink shade, one part in sage.
 - [Photography](https://brand.deployferry.io/overview/photography/): Working plants with the people who run them, caught in motion.
 - [Motion](https://brand.deployferry.io/overview/motion/): Rise once on one long ease, lift on hover, films that show real work. Every preset here runs on ferry.js with the website's timings.
@@ -58,9 +58,9 @@ Start with https://brand.deployferry.io/design.md. Build with https://brand.depl
 - [Logo files](https://brand.deployferry.io/resources/logos/): Every logo and mark file, with favicons and app icons. SVG for screens, PNG where a tool cannot take SVG.
 - [Fonts](https://brand.deployferry.io/resources/fonts/): Montagu Slab, Figtree and DM Mono, to install or load from Google Fonts.
 - [Colour tokens](https://brand.deployferry.io/resources/colour/): The colours as files: CSS variables, a Tailwind theme and design tokens, plus the full ferry.css and ferry.js.
-- [Illustrations](https://brand.deployferry.io/resources/illustrations/): Every isometric drawing, at full size and as a screen preview.
-- [Icons](https://brand.deployferry.io/resources/icons/): The five drawn icons. Interface glyphs are characters, on the Iconography page.
-- [Photography](https://brand.deployferry.io/resources/photography/): The In Motion set: real plants, people crossing the frame.
+- [Illustrations](https://brand.deployferry.io/resources/illustrations/): Every isometric drawing: cutaways, exploded views and fine-line objects, at full size and as a screen preview.
+- [Icons](https://brand.deployferry.io/resources/icons/): Every drawn icon. Interface glyphs are characters, on the Iconography page.
+- [Photography](https://brand.deployferry.io/resources/photography/): Every photograph on the website and the careers site: in motion, documentary and archive.
 - [Live figures](https://brand.deployferry.io/resources/figures/): The drawings as live HTML that react to the pointer.
 - [Brand films](https://brand.deployferry.io/resources/motion/): Loops of the drawings at work, for screens, social, stands and the website.
 - [Product films](https://brand.deployferry.io/resources/product/films/): The product at work: six website films and twelve line scenarios, each with a poster frame.
@@ -68,6 +68,8 @@ Start with https://brand.deployferry.io/design.md. Build with https://brand.depl
 - [Social](https://brand.deployferry.io/resources/social/): The share image and the sizes for every post, cover and banner.
 - [Templates](https://brand.deployferry.io/resources/templates/): Start from these instead of a blank file. Every slide is shown; the previews are rendered from the files.
 - [Email signature](https://brand.deployferry.io/resources/email-signature/): Fill in your details, then copy the signature into Gmail, Outlook or Apple Mail.
+- [Image library](https://brand.deployferry.io/resources/library/): Every Ferry drawing, icon and photograph, tagged, with where it is used and the prompt that makes more.
+- [Image prompts](https://brand.deployferry.io/resources/prompts/): The five Gemini gems behind every Ferry image, with full prompts you can copy and a builder that fills in the blanks.
 
 ## Components
 

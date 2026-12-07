@@ -66,9 +66,9 @@ Never redraw the logo, recolour an asset or generate stand-in imagery. Every fil
 |---|---|
 | Logo and mark, SVG and PNG | `https://brand.deployferry.io/assets/logo/` (ferry-logo-dark, -light, -green; ferry-mark-*) |
 | Favicons | `https://brand.deployferry.io/assets/favicon/` |
-| Illustrations | `https://brand.deployferry.io/assets/illustrations/` cutaway-01..11, cutaway-11-a/b/c, exploded-01..04 (full .webp and -preview.webp) |
-| Icons | `https://brand.deployferry.io/assets/icons/` alarm, cursor, document, gauge, lock |
-| Photography | `https://brand.deployferry.io/assets/photography/` in-motion-01..04 |
+| Illustrations | `https://brand.deployferry.io/assets/illustrations/` cutaway-01..11, cutaway-11-a/b/c, exploded-01..04, object-sensor, object-gear-motor, object-control-cabinet, object-field-backpack (full .webp and -preview.webp) |
+| Icons | `https://brand.deployferry.io/assets/icons/` alarm, cursor, document, gauge, lock, binder, server-stack, hard-hat, layered-frame, bar-blocks, monitor-trend, magnifier, governor |
+| Photography | `https://brand.deployferry.io/assets/photography/` in-motion-01..04 and 23 more from the website and careers site (full .jpg and -preview.webp). The list with tags is in `https://brand.deployferry.io/catalog.json` |
 | Live figures (HTML) | `https://brand.deployferry.io/figures/` rack, cabinet, shredder, survey, multitool |
 | Brand films | `https://brand.deployferry.io/media/motion/` conveyor belts, hero loop, 404 loop, conference loop |
 | Product films | `https://brand.deployferry.io/media/films/` with posters in `https://brand.deployferry.io/media/posters/` |
@@ -95,7 +95,9 @@ Isometric technical drawings in the style of a service manual. Light from the up
 
 ### Photography
 
-Real plants in motion: people in hard hats and hi-vis crossing the frame, blurred by movement, sharp machinery around them. Portrait 4:5. Full-bleed band or one large image beside a heading. No stock offices, laptops, glowing data or blue grading.
+Real plants in motion: people in hard hats and hi-vis crossing the frame, blurred by movement, sharp machinery around them. Portrait 4:5. Full-bleed band or one large image beside a heading. Grade: practical light, terracotta shadows (#B78A71 to #5C3F2E), slate highlights (#9DB0BE to #374753), desaturated, film grain, no green casts. No stock offices, glowing data or cold tech blue.
+
+Generate new photographs and drawings with the prompts at https://brand.deployferry.io/resources/prompts/. Every existing image, tagged, with where it is used: https://brand.deployferry.io/resources/library/ and https://brand.deployferry.io/catalog.json.
 
 ## Colour
 

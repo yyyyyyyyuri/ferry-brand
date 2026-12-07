@@ -6,6 +6,8 @@ import kit
 from components import build_components, write_component_md
 from overview import build_overview
 from resources import build_resources
+from library import build_library, LIB
+LIB_BY_FILE = {p: x for x in LIB for p in (x['full'], x['preview'])}
 from examples import build_examples_1, write_standalone
 from examples2 import build_examples_2
 
@@ -100,6 +102,9 @@ def write_catalog(out):
                 for k in ("w", "h", "dur", "fps"):
                     if m.get(k):
                         e[{"w": "width", "h": "height", "dur": "seconds", "fps": "fps"}[k]] = m[k]
+                lib = LIB_BY_FILE.get(rel)
+                if lib:
+                    e.update(title=lib["title"], style=lib["style"], tags=lib["tags"], used_on=["https://" + u for u in lib["used"]], prompt=f"{SITE}/resources/prompts/#{lib['gem']}" if lib["gem"] else None)
                 files.append(e)
     (out / "catalog.json").write_text(json.dumps(dict(name="Ferry brand guide", version=2, updated=TODAY, site=SITE, files=files), indent=1, ensure_ascii=False))
 
@@ -114,6 +119,7 @@ def main():
     build_components()
     build_overview()
     build_resources()
+    build_library()
     build_examples_1()
     build_examples_2()
     agents_page()

@@ -57,24 +57,16 @@ module.exports = { theme: { extend: ferry } }""", lang="js")),
     ])
     page("resources/colour/", "Colour tokens", "Resources", "The colours as files: CSS variables, a Tailwind theme and design tokens, plus the full ferry.css and ferry.js.", body, kw="tokens css tailwind json download variables", short="Colour tokens")
 
-    # ------------------------------------------------------------ illustrations
-    def ill(n, label, ar="4/3"):
-        f = f"assets/illustrations/ferry-illustration-{n}"
-        return tile(f"{f}-preview.webp", label, f"Full {facts(f + '.webp')}<br>Preview {facts(f + '-preview.webp')}", "", dl(f + ".webp", "Full WebP") + dl(f + "-preview.webp", "Preview"), "g-stone", ar)
-    cut = [ill(f"cutaway-{n:02d}", f"Cutaway {n}") for n in range(1, 12)]
-    seq = [ill(f"cutaway-11-{x}", f"Cutaway 11, step {i}") for i, x in enumerate("abc", 1)]
-    exp = [ill(f"exploded-{n:02d}", f"Exploded {n}", "16/10") for n in range(1, 5)]
-    body = "".join([sec("Cutaways", grid(cut, 3), sub="Machines opened to show where the work happens."), sec("Build sequence", grid(seq, 3), sub="Cutaway 11 in three steps, for slides that assemble the machine."), sec("Exploded views", grid(exp, 2), sub="Systems pulled apart to show how they fit."),
-                    note("Use the preview (1200px wide at most) on screens and the full file in print. The rules are on the <a class=ferry-link href=~/overview/illustration/>Illustration</a> page.")])
-    page("resources/illustrations/", "Illustrations", "Resources", "Every isometric drawing, at full size and as a screen preview.", body, kw="drawings cutaway exploded webp download")
-
-    # ------------------------------------------------------------ icons
-    icons = [tile(f"assets/icons/ferry-icon-{i}-preview.webp", i.capitalize(), f"Full {facts(f'assets/icons/ferry-icon-{i}.webp')}", "", dl(f"assets/icons/ferry-icon-{i}.webp", "Full WebP") + dl(f"assets/icons/ferry-icon-{i}-preview.webp", "Preview"), "g-stone", "1/1") for i in ["alarm", "cursor", "document", "gauge", "lock"]]
-    page("resources/icons/", "Icons", "Resources", "The five drawn icons. Interface glyphs are characters, on the <a class=ferry-link href=~/overview/iconography/>Iconography</a> page.", sec("Drawn icons", grid(icons, 5)), kw="icon download webp")
-
-    # ------------------------------------------------------------ photography
-    ph = [tile(f"assets/photography/ferry-photography-in-motion-{n:02d}-preview.webp", f"In motion {n}", f"Full {facts(f'assets/photography/ferry-photography-in-motion-{n:02d}.jpg')}<br>Preview {facts(f'assets/photography/ferry-photography-in-motion-{n:02d}-preview.webp')}", "", dl(f"assets/photography/ferry-photography-in-motion-{n:02d}.jpg", "Full JPG") + dl(f"assets/photography/ferry-photography-in-motion-{n:02d}-preview.webp", "Preview"), "", "4/5", True) for n in range(1, 5)]
-    page("resources/photography/", "Photography", "Resources", "The In Motion set: real plants, people crossing the frame.", sec("In motion", grid(ph, 4)) + note("Each page of the website uses its own photograph. Check which page already uses one before you place it."), kw="photos jpg download")
+    # ------------------------------------------------------------ illustrations, icons, photography: views of the image library
+    from library import LIB, library_grid
+    pick = lambda kind: [x for x in LIB if x["kind"] == kind]
+    more = lambda what: note(f"Need {what} that isn't here? Make one with the <a class=ferry-link href=~/resources/prompts/>image prompts</a>, then send it to the design team. Everything is also in the <a class=ferry-link href=~/resources/library/>image library</a>.")
+    page("resources/illustrations/", "Illustrations", "Resources", "Every isometric drawing: cutaways, exploded views and fine-line objects, at full size and as a screen preview.",
+         library_grid(pick("illustration"), 3, types=False) + more("a drawing"), kw="drawings cutaway exploded webp download")
+    page("resources/icons/", "Icons", "Resources", "Every drawn icon. Interface glyphs are characters, on the <a class=ferry-link href=~/overview/iconography/>Iconography</a> page.",
+         library_grid(pick("icon"), 4, types=False) + more("an icon"), kw="icon download webp")
+    page("resources/photography/", "Photography", "Resources", "Every photograph on the website and the careers site: in motion, documentary and archive.",
+         library_grid(pick("photography"), 3, types=False) + note("Each page of the website uses its own photograph. Check the used-on line before you place one.") + more("a photograph"), kw="photos jpg download")
 
     # ------------------------------------------------------------ figures
     FIGS = [("rack", "Rack"), ("cabinet", "Cabinet"), ("shredder", "Shredder"), ("survey", "Survey"), ("multitool", "Multitool")]

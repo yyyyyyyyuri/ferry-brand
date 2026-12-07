@@ -71,6 +71,54 @@
     }
   });
 
+  /* filterable lists: type and subject chips plus a search field narrow [data-item] tiles. #type=icon&tags=safety presets them. */
+  $$("[data-filter-root]").forEach(function (root) {
+    var items = $$("[data-item]", root), q = $("[data-filter-q]", root), count = $("[data-filter-count]", root), empty = $("[data-filter-empty]", root), state = {};
+    function mark() { $$("[data-filter]", root).forEach(function (x) { x.setAttribute("aria-pressed", (x.dataset.value || "") === (state[x.dataset.filter] || "")); }); }
+    function run() {
+      var t = q ? q.value.trim().toLowerCase() : "", n = 0;
+      items.forEach(function (it) {
+        var ok = Object.keys(state).every(function (g) { return !state[g] || (" " + (it.getAttribute("data-" + g) || "") + " ").indexOf(" " + state[g] + " ") > -1; }) && (!t || t.split(/\s+/).every(function (w) { return it.dataset.text.indexOf(w) > -1; }));
+        it.hidden = !ok; if (ok) n++;
+      });
+      if (count) count.textContent = n + (n === 1 ? " image" : " images");
+      if (empty) empty.hidden = n > 0;
+    }
+    root.addEventListener("click", function (e) {
+      var c = e.target.closest("[data-filter]"); if (!c) return;
+      var g = c.dataset.filter, v = c.dataset.value || "";
+      state[g] = state[g] === v ? "" : v; mark(); run();
+    });
+    if (q) q.addEventListener("input", run);
+    function fromHash() { location.hash.replace(/^#/, "").split("&").forEach(function (kv) { var p = kv.split("="); if (p[1] && (p[0] === "type" || p[0] === "tags")) state[p[0]] = decodeURIComponent(p[1]); }); mark(); run(); }
+    addEventListener("hashchange", fromHash); fromHash();
+  });
+
+  /* prompt builder: pick a gem, fill its blanks, copy */
+  var B = $("[data-builder]"), G = $("#g-gems");
+  if (B && G) {
+    var gems = JSON.parse(G.textContent), cur = Object.keys(gems)[0], vals = {}, accent = true;
+    var slotsEl = $("[data-slots]", B), out = $("[data-out]", B), copyB = $("[data-out-copy]", B), gemA = $("[data-out-gem]", B);
+    var esc = function (s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/'/g, "&#39;"); };
+    var render = function () {
+      var g = gems[cur], text = g.prompt.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, function (m, id, def) { var v = (vals[cur + id] || "").trim(); return v || "[" + def + "]"; });
+      text = text.replace(/\{\{accent\}\}([\s\S]*?)\{\{\/accent\}\}\n?/, function (m, inner) { return accent ? inner + "\n" : ""; });
+      out.textContent = text; copyB.setAttribute("data-copy-text", text); gemA.href = g.url;
+    };
+    var fields = function () {
+      var g = gems[cur], h = "";
+      g.slots.forEach(function (s) { h += "<div class='ferry-field'><label class='ferry-field-label' for='gb-" + s.id + "'>" + s.label + "</label><input class='ferry-input' id='gb-" + s.id + "' data-slot='" + s.id + "' placeholder='" + esc(s.eg) + "' value='" + esc(vals[cur + s.id] || "") + "'></div>"; });
+      if (g.accent) h += "<label class='ferry-check'><input type='checkbox' data-accent" + (accent ? " checked" : "") + "> One part in sage</label>";
+      slotsEl.innerHTML = h; render();
+    };
+    var press = function () { $$("[data-gem]", B).forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.gem === cur); }); };
+    B.addEventListener("click", function (e) { var c = e.target.closest("[data-gem]"); if (!c) return; cur = c.dataset.gem; press(); fields(); });
+    B.addEventListener("input", function (e) { var t = e.target; if (t.dataset.slot) { vals[cur + t.dataset.slot] = t.value; render(); } });
+    B.addEventListener("change", function (e) { if (e.target.hasAttribute("data-accent")) { accent = e.target.checked; render(); } });
+    var h0 = location.hash.replace("#", ""); if (gems[h0]) { cur = h0; press(); }
+    fields();
+  }
+
   /* videos play only when seen */
   if ("IntersectionObserver" in window) {
     var vo = new IntersectionObserver(function (es) { es.forEach(function (en) { var v = en.target; if (en.isIntersecting) { if (v.preload === "none") v.preload = "metadata"; if (v.autoplay || v.dataset.autoplay) v.play().catch(function () {}); } else if (!v.controls || v.dataset.autoplay) v.pause(); }); }, { threshold: .25 });
