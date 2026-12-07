@@ -24,113 +24,361 @@
 </aside>
 <main class="g-main" id="main">
 <header class="g-head"><ol class="ferry-breadcrumb"><li><a href="../../">Guide</a></li><li>Resources</li></ol><h1 class="ferry-h1">Brand films</h1><p class="ferry-lead">The conference loop and the website loops, with the prompt that makes a new film like them.</p></header>
-<section class="g-sec g-anchor" id="conference-loop"><h2 class="ferry-h3"><a href="#conference-loop">Conference loop</a></h2><p class=g-sub>Silent, 1920×1080, loops with no seam: the last frame is the first.</p><div class="g-tile"><video class="g-video" src="../../media/motion/ferry-conference-loop.mp4" poster="../../media/posters/ferry-conference-loop.jpg" controls muted loop playsinline preload="none" data-autoplay></video><h3>Conference loop</h3><div class="g-meta">MP4 · 1920×1080 · 211.3s · 30 fps · 44.3 MB</div><p>The booth film from Düsseldorf: one camera from a valve button out to the whole plant and back, about 3.5 minutes. For a TV on a stand. Big file.</p><div class="g-acts"><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/motion/ferry-conference-loop.mp4" download data-dl>MP4<span aria-hidden="true">↓</span></a><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/posters/ferry-conference-loop.jpg" download data-dl>Poster<span aria-hidden="true">↓</span></a></div></div></section><section class="g-sec g-anchor" id="make"><h2 class="ferry-h3"><a href="#make">Make a film like it</a></h2><p class=g-sub>Copy the prompt, paste it into an AI coding agent, answer its questions.</p><p class="g-lede">This prompt holds everything we learned making the conference loop: the look, the camera, the grade and the way of working. Copy it and paste it into Claude Code or another AI coding agent. It asks you what to show, how long and how energetic the film should be, then makes stills for your approval, then the film.</p><div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0"><button class="ferry-btn ferry-btn--secondary ferry-btn--sm" type="button" data-copy-label="Prompt copied" data-copy-text="You are making a silent brand film for Ferry, the AI for industrial operations, in the style of the Ferry conference loop. You build everything in the browser with code: the 3D world, the graphics, the camera and the export. Nothing is filmed.
+<section class="g-sec g-anchor" id="conference-loop"><h2 class="ferry-h3"><a href="#conference-loop">Conference loop</a></h2><p class=g-sub>Silent, 1920×1080, loops with no seam: the last frame is the first.</p><div class="g-tile"><video class="g-video" src="../../media/motion/ferry-conference-loop.mp4" poster="../../media/posters/ferry-conference-loop.jpg" controls muted loop playsinline preload="none" data-autoplay></video><h3>Conference loop</h3><div class="g-meta">MP4 · 1920×1080 · 211.3s · 30 fps · 44.3 MB</div><p>The booth film from Düsseldorf: one camera from a valve button out to the whole plant and back, about 3.5 minutes. For a TV on a stand. Big file.</p><div class="g-acts"><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/motion/ferry-conference-loop.mp4" download data-dl>MP4<span aria-hidden="true">↓</span></a><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/posters/ferry-conference-loop.jpg" download data-dl>Poster<span aria-hidden="true">↓</span></a></div></div></section><section class="g-sec g-anchor" id="make"><h2 class="ferry-h3"><a href="#make">Make a film like it</a></h2><p class=g-sub>Copy the prompt, paste it into an AI coding agent, answer its questions.</p><p class="g-lede">This prompt holds everything we learned making the conference loop: the camera, the move from the physical plant to what Ferry sees, the grade and the way of working. It carries the Ferry image prompts too, so the agent makes every visual in the Ferry style or reuses one from the image library. Copy it and paste it into Claude Code or another AI coding agent. It asks what to show, how long and how energetic the film should be, lists the visuals it needs, then makes stills for your approval, then the film.</p><div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0"><button class="ferry-btn ferry-btn--secondary ferry-btn--sm" type="button" data-copy-label="Prompt copied" data-copy-text="You are making a silent brand film for Ferry, the AI for industrial operations, in the style of the Ferry conference loop. The film is made from Ferry illustrations and photographs, made with the Ferry image prompts below, and brought to life with code: a camera that moves over them, dissolves into dots, layers of data, and cuts. Nothing is filmed and nothing is a generic 3D render.
 
 Before you start, read these:
 - Brand rules for agents: https://yyyyyyyyuri.github.io/ferry-brand/design.md
-- The conference loop, the reference for the look and the camera: https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conference-loop.mp4
+- The conference loop, the reference for the look, the pace and the camera: https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conference-loop.mp4 (pull frames from it and look at them)
+- The image library, Ferry visuals you can reuse as they are: https://yyyyyyyyuri.github.io/ferry-brand/resources/library/
 - Product films you can place on screens: https://yyyyyyyyuri.github.io/ferry-brand/resources/product/films/
-- Drawings and icons: https://yyyyyyyyuri.github.io/ferry-brand/resources/library/
 
 STEP 1. ASK ME FIRST
 Ask me these questions, all in one message, and wait for my answers. Suggest a default for each one so I can just say &quot;yes&quot;.
 1. What do you want to show? A place (a dairy plant, a refinery, a port), a story (a problem and how Ferry solves it), a product feature, or a mix.
 2. What is it for and where will it play? A booth TV, a keynote screen, the website, social, a sales deck.
 3. How long should it be, and should it loop?
-4. How energetic should it be? Calm and slow (long holds, slow pulls), medium, or punchy (faster cuts, quicker moves).
-5. What should it say? Paste the headlines, or ask me to draft some for approval. Or no words at all.
+4. How energetic should it be? Calm, medium or punchy.
+5. Words on screen? The default is none: the pictures carry it. If I want words, I paste them.
 6. Format: 16:9 at 1920×1080, 4:5 or 9:16 for social, or something else.
-7. Anything it must include or avoid: product films, use cases, a call to action at the end.
-Then write back a short plan: the beats in order with rough timings, the camera move for each beat, and the words on screen. Wait for my OK.
+7. Anything it must include or avoid: product films, a logo end card, a call to action.
+Then write back a short plan: the beats in order with rough timings, the camera move for each beat, and the visuals each beat needs. Wait for my OK.
 
-STEP 2. STILLS
-Make one still frame for every beat, at the final size, and show them to me as a contact sheet. Do not animate anything until I approve the stills.
+STEP 2. THE VISUALS
+List every visual the film needs. For each one, first look in the image library: reuse a Ferry image when one fits. For the rest, write the filled-in Ferry image prompt (from the end of this message: Cutaway, Exploded, Object, Icon or Photograph), with the subject in the square brackets.
+- Ask before generating anything: generation costs credits. If you can make images, generate one first and show it to me before the rest. If you can&#x27;t, give me the filled prompts and I will generate them (Gemini or another image model) and put the files in a folder for you.
+- Plan the visuals for the camera: a wide cutaway of the whole place plus close-ups of the parts you will zoom into, drawn at the same angle so one can dissolve into the other; parts that will move or separate as their own images on plain stone so you can cut them out.
+- Every visual is in the Ferry style: isometric at 30 degrees, light from the upper left, warm white #FCFCF4, taupe #B3AAA3, ink #2B2C30, one part in sage. If a generated image misses the style, regenerate it; never restyle it with filters.
 
-STEP 3. THE FILM
+STEP 3. STILLS
+Make one still frame for every beat from those visuals, at the final size, and show them to me as a contact sheet. Do not animate anything until I approve the stills.
+
+STEP 4. THE FILM
 Build a playable animatic in one HTML page: a deterministic frame(t) function, a play bar, and each section in its own block so one section can change length without moving the others. When I approve it, export it frame by frame (never screen-record in real time): 60 fps, H.264 at CRF 17, plus a small review copy under 25 MB. Send me the stills, then the animatic, then the MP4, and say what you could not do.
 
-THE LOOK
-- The world is isometric 3D, built in three.js, drawn like the Ferry illustrations, not like a 3D render. Flat cel shading with three tones and no lit gradients: faces toward the upper left warm white #FCFCF4, side faces taupe #B3AAA3, faces away from the light ink #2B2C30 or a dark taupe. A bold ink outline #2B2C30 on every silhouette and crease, about 2 px at 1080 (an edge or outline pass, not a 1 px wireframe). One part in sage #91A389, the part the film is about. Units, pipe runs and instruments at a believable scale, with enough detail (flanges, ladders, supports) to read as a real plant.
-- Two worlds: paper (the physical plant, in colour, on stone) and ink (what the AI sees: paper-coloured dots, wireframes, tags and data on ink #2B2C30). In the ink world sage marks only what matters: the active tag, the path being traced. Moving from one to the other is the main trick: the plant dissolves into dots, dots settle back into the plant, the plant turns into a wireframe and its software lands on it in layers.
-- Graphics sit full screen on the dark scene, never in white panels. Cards come in one at a time with a short sage sweep.
-- Product films play full frame, with a one-line caption at the bottom.
-- Headlines in Montagu Slab 400, sentence case, revealed word by word with a short lift. Every headline is fully on screen for at least 2 s before it leaves. Body in Figtree, tags and labels in DM Mono capitals. The Ferry logo sits small in one corner the whole time: dark on light scenes, light on dark scenes, crossfading when the ground changes.
-
 THE CAMERA
-- One continuous camera where you can. Orthographic only: perspective cameras and offline renderers gave seams and glitches every time we tried them.
-- About 30 degrees up. Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. Orbits go clockwise seen from above.
-- The moves that worked: start locked on one small part and pull out to the whole site; jump cuts between real parts, orbiting each one slowly with its tag pinned at the centre; a slow orbit while something builds; a hold on the wide shot for the end card.
-- Play with scale: a button, a valve, a plant, a district.
-- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0, and the loop joins with no repeated frame.
-- Give the depth buffer 24 bits (stencil on), or close-ups get a saw-tooth edge.
-- The grade on every 3D shot: natural depth of field focused on the centre of the screen, a light handheld drift made of a few slow sines keyed to film time (zero at the loop point), a soft glow (a faint bloom on the lightest areas, never a halo) and fine film grain (about 3% luminance noise, changing every frame). Depth blur at most 7 px at 1080. No vignette, no focus pulls, no camera shake, no flashes.
+- The camera is a 2D transform over a large canvas where the visuals sit at their real relative sizes, so everything stays in the isometric angle of the drawings. No perspective, no tilting the drawings.
+- Play with scale. The signature move: start locked on one small part (a button, a valve) filling the frame, hold, then pull out on a constant logarithmic zoom to the unit, the plant, the whole site. Use the close-up and the wide image and dissolve between them at the moment they line up.
+- Pans run along the isometric axes, never straight up or across.
+- Jump cuts between parts of the place, about 2.5 s each, each part drifting slowly with its tag in DM Mono pinned at the centre of the frame.
+- Depth: put cut-out parts on their own layers and move them slightly faster than the background; blur the layers far from the subject a little (7 px at most at 1080).
+- Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. No shake, no flashes.
+- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0. A loop usually ends by zooming back into the part it started on.
+
+FROM THE PHYSICAL TO WHAT THE AI SEES
+This is the heart of the Ferry film. Two worlds: paper (the illustrations, on stone) and ink (what Ferry sees, on ink #2B2C30).
+- Dots: sample the pixels of an illustration into thousands of small paper-coloured dots, so the picture dissolves into a drifting field and can rebuild into another picture.
+- Wireframe: trace the edges of an illustration into fine paper lines on ink: the same place as a technical drawing.
+- Layers of data on the wireframe, one at a time, each at its real position: instrument tags, flow along the pipes, control loops, alarms. Sage marks only what matters: the active tag, the path being traced.
+- Cards (icon, title, one line) come in one at a time with a short sage sweep.
+- Product films play full frame on a dark ground.
+
+THE GRADE
+A light handheld drift made of a few slow sines (zero at the loop point), a faint bloom on the lightest areas and fine film grain (about 3% luminance noise, changing every frame). No vignette, no focus pulls, no colour filters on the drawings. The Ferry logo sits small in one corner: dark on stone, light on ink, crossfading when the ground changes.
 
 ENERGY
 - Calm: holds of 4 s or more, slow pulls, cuts every 5 to 8 s.
-- Medium: cuts every 3 to 5 s, orbits at about 5 degrees a second.
-- Punchy: cuts every 1.5 to 3 s, faster pulls, jump cuts on the beat. Still no flashes or shake.
-- Whatever the energy, leave reading time: about 3 s per headline line. Exits take about 0.9 s.
-- Short films (under 15 s) can&#x27;t hold all of this: keep one idea and one headline, scale every hold down in proportion, and never cut the headline&#x27;s 2 s on screen.
+- Medium: cuts every 3 to 5 s.
+- Punchy: cuts every 1.5 to 3 s, faster pulls. Still no flashes or shake.
+- Short films (under 15 s): one idea, one move or two, holds scaled down in proportion.
 
 RULES
 - Everything is fictional: plants, lines, tags and numbers. No customer names or logos, no real figures, no competitor or AI model names.
-- Never invent copy and put it on screen as final. New lines are drafts until I approve them.
-- No em dashes, no leading zeros, no eyebrow labels. Deployment always has two stages.
-- Colours only from design.md: slate is the darkest, sage is the one signal colour, red only means stopped.
-- Never make playback wait for every clip to download: load each clip shortly before it is needed.">Copy prompt</button></div><pre>You are making a silent brand film for Ferry, the AI for industrial operations, in the style of the Ferry conference loop. You build everything in the browser with code: the 3D world, the graphics, the camera and the export. Nothing is filmed.
+- Words on screen only if I gave them. Headlines in Montagu Slab 400, sentence case, fully on screen for at least 2 s. No em dashes, no leading zeros, no eyebrow labels.
+- Colours only from design.md: ink is the darkest, sage is the one signal colour, red only means stopped.
+
+THE FERRY IMAGE PROMPTS
+Use these as they are; only replace the words in square brackets.
+
+--- PHOTOGRAPHY IN MOTION ---
+Documentary-style editorial photograph, shot on 35mm film with a slow shutter (approximately 1/8 to 1/15 sec), camera braced or tripod-mounted. [One or two workers] moving through [location: manufacturing floor, control room, workshop, or physical infrastructure setting], walking a gangway, crossing between machines, turning at a control desk, reaching across a bench. The moving figures are rendered as continuous motion blur: limbs and torso smear into directional streaks, no facial features are resolvable, no frozen detail on any person. The machinery, structure and surfaces around them stay perfectly sharp and static. The contrast between the still plant and the blurred human is the subject of the photograph.
+
+Lighting: natural or practical light only: overhead fluorescents, ambient window light, or warm tungsten work lamps. No studio strobes, no artificial fill, no rim lighting. Shadows fall naturally.
+
+Colour grade (Ferry LUT, apply consistently across every image): a warm/cool split-tone built from Ferry&#x27;s brand palette, not a generic environmental cast. Shadows and midtones lean warm terracotta: muted clay, rust, and umber (reference range #B78A71 to #5C3F2E), as if cast by tungsten work lighting or rust/warm metal surfaces in frame. Highlights and cooler light sources (overhead fluorescents, daylight through windows, steel/machinery surfaces) lean toward Ferry&#x27;s slate blue (reference range #9DB0BE to #374753), never a true cold white.
+
+Do not introduce green or sage casts anywhere in the image: no green-tinted fluorescent light, no green shadow tones. If ambient lighting would naturally read green, shift it toward the neutral warm greys in the palette instead (reference range #B3AAA3 to #464547). The overall grade should feel desaturated and filmic, not saturated or graphic. The terracotta and blue should read as a quiet tonal signature, not a colour-blocked effect.
+
+Composition: the sharp working environment holds the frame, tools, machinery and infrastructure clearly legible, while the human passes through it as a soft directional trace. Do not freeze the figure. Do not blur the background. Shallow depth of field with soft out-of-focus foreground elements for a candid, observed-not-staged feel.
+
+Texture and finish: visible film grain, slightly imperfect exposure, no HDR, no digital sharpening, no glossy corporate polish. Real workwear, no styling.
+
+Mood: quiet, dignified, matter-of-fact, captured as if a photojournalist walked into the room, not directed.
+
+PPE and personnel: everyone shown on the plant floor wears the full protective equipment that the depicted environment genuinely requires, worn completely and correctly, specific to the facility shown. Read the environment and equip people for its real hazards. Even blurred, the silhouette must clearly read as correctly worn PPE: hard hat on the head, hi-vis over the torso, sleeves fully down. Hands, wrists and neck stay bare of jewellery, watches and loose lanyards. The no-green rule above applies to the colour grade and lighting only. Where the environment&#x27;s correct workwear or hi-vis is genuinely a green garment, render it in its real colour as worn, this is not a green cast and is allowed.
+
+Legibility: signage, labels, screen interfaces and printed text must be out of focus, at an oblique angle, or partially occluded so that no lettering is legible. One element in frame is slightly out of focus or clipped by the frame edge. Minor imperfection is required: dust on surfaces, a smudge, uneven wear, a slightly crooked horizon.
+
+Aspect ratio: [CONFIRMED CROP]
+
+After generating the image, suggest one follow-up shot that would pair well with it for the set. Propose a different subject, action, or framing (e.g. tight portrait vs. working-action vs. environment-wide) so the set builds variety rather than repeating the same composition, and ask if I&#x27;d like it generated.
+
+--- CUTAWAY ILLUSTRATION ---
+Subject: A detailed, precise vector illustration of [DESCRIBE THE OBJECT], shown fully assembled with a section of its outer housing or surface removed to expose the mechanism underneath.
+
+Composition: Isometric perspective, angled at approximately 30 degrees. The object is shown intact and assembled, with a clean cutaway section revealing its internal structure. Identify the object&#x27;s real internal components (such as its drive or connective mechanism, wiring or piping runs, structural framing, and any layered or moving parts) and expose them through the cutaway in a way that reads clearly. What&#x27;s revealed must reflect what the object is actually built from, not a generic mechanical interior.
+
+Light direction: A single consistent light source from the upper left. Every surface, both exterior and the newly exposed interior, follows the same light logic, applied uniformly across the whole object, not decided independently per component.
+
+Illustrative Style: Clean-line vector art, precise outlines, flat colour fills with solid shading. Every surface is rendered in three tonal steps according to the light:
+Surfaces facing the light are the lit tone.
+Surfaces angled away from the light are the mid-shadow tone.
+Surfaces facing fully away from the light, or deep recesses within the exposed interior, are filled solid in the darkest tone, the strongest shadow reads as a flat solid fill, not a gradient.
+
+Colour Palette:
+#FCFCF4 (Warm White) for every lit surface, on the exterior housing and on exposed internal elements such as structural framing, moving parts, or distinct interior components.
+#B3AAA3 (Taupe) for mid-shadow surfaces, on internal chassis structures and secondary interior elements.
+#2B2C30 (Dark Charcoal) for all outline linework, and as a solid fill on the deepest shadow-planes and recesses, wherever a surface faces fully away from the light source, this includes the cut edge of the housing where it meets the exposed interior.
+#91A389 (Muted Sage Green) used only on the single mechanism, bundle, or component that represents where the object&#x27;s real function happens. This accent still follows the same three-tone light logic, a lit sage face, a mid-shadow sage face, and a solid dark sage-adjacent recess where relevant, it must not spread beyond that one part.
+
+Texture &amp; Detail: Discrete textured patterns, such as a precise grid vent pattern or small perforations, applied to the accent component and any chassis elements where the object&#x27;s real construction would show them.
+
+Background: Solid #ECE9E4 (Off-White Beige).
+
+Constraints: No text, no labels, no icons, no annotations, no leader lines, no callouts, no zoomed-in or inset details of any kind. The illustration is the full cutaway object only, nothing magnified or extracted from it.
+
+--- EXPLODED ILLUSTRATION ---
+Subject: A detailed, precise vector illustration of [DESCRIBE THE OBJECT], in an exploded-view perspective.
+
+Composition: Isometric perspective, angled at approximately 30 degrees. All individual components are separated along a central assembly axis, floating in space to show their relationship, in a logical front-to-back order. Identify the object&#x27;s real components (such as its outer casing, any intake or connective elements, internal chassis or core structures, and rear or mounting panels) and explode them accordingly, the number and type of parts should reflect what the object is actually made of.
+
+Light direction: A single consistent light source from the upper left. Every component, regardless of its position in the exploded sequence, follows the same light logic, applied uniformly across all parts, not decided independently per component.
+
+Illustrative Style: Clean-line vector art, precise outlines, flat colour fills with solid shading. Each component is rendered in three tonal steps according to the light:
+Surfaces facing the light are the lit tone.
+Surfaces angled away from the light are the mid-shadow tone.
+Surfaces facing fully away from the light, or deep recesses within the exploded form, are filled solid in the darkest tone, the strongest shadow reads as a flat solid fill, not a gradient.
+
+Colour Palette:
+#FCFCF4 (Warm White) for every lit surface, on the exterior casing and on core internal elements such as blades, filter sheets, or distinct interior components.
+#B3AAA3 (Taupe) for mid-shadow surfaces, on internal chassis structures and rear or secondary panels.
+#2B2C30 (Dark Charcoal) for all outline linework, and as a solid fill on the deepest shadow-planes and recesses, wherever a surface faces fully away from the light source.
+#91A389 (Muted Sage Green) used only on the single component that represents where the object&#x27;s real function happens, such as its grille, vent, or primary connective element. This accent still follows the same three-tone light logic, a lit sage face, a mid-shadow sage face, and a solid dark sage-adjacent recess where relevant, it must not spread beyond that one part.
+
+Texture &amp; Detail: Discrete textured patterns, such as a precise grid vent pattern or small perforations, applied to the accent component and any chassis elements where the object&#x27;s real construction would show them.
+
+Background: Solid #ECE9E4 (Off-White Beige).
+
+Constraints: No text, no labels, no icons, no annotations, no leader lines, no callouts, no zoomed-in or inset details of any kind. The illustration is the full exploded object only, nothing magnified or extracted from it.
+
+--- FINE-LINE OBJECT ---
+An analytical, quasi-scientific illustrative diagram of [INSERT OBJECT OR SCENE HERE]. The composition is highly precise and strictly structural, presented in a clean oblique or shallow-isometric perspective.
+
+Style &amp; Linework: Precision clean-line vector art. All main object surfaces are purely white with crisp, dark charcoal outlines. The critical stylistic defining feature is the use of stark, solid dark charcoal for all side-planes and under-planes, acting as hard-edged, geometric drop shadows that strictly follow a single light source to create deep 3D contrast.
+
+Strict Color Palette (USE ONLY THESE HEX CODES):
+#FCFCF4 (Warm White): Used for ALL primary illuminated surfaces of the objects.
+#2B2C30 (Dark Charcoal): Used for all linework/outlines AND all solid shadow-planes/side-planes.
+#ECE9E4 (Off-White Beige): Used exclusively for the solid background.
+#B3AAA3 (Taupe): Used sparingly for intermediate depth planes or secondary internal structures.
+#91A389 (Muted Sage Green): Used ONLY as a minimal, strategic accent color to highlight a specific key node or focal point.
+
+Constraints: Absolutely NO text, NO labels, NO icons, and NO annotations of any kind. The focus is purely on the geometric form, analytical layout, and high-contrast shadow rendering.
+
+--- ICON ---
+A single, simple isometric icon representing [DESCRIBE THE CONCEPT OR OBJECT].
+
+Use the conventional, immediately recognisable icon metaphor for this concept, the shape a person would already expect, not an original or clever interpretation. Then render that familiar form as a physical, three-dimensional object sitting in isometric space, as though it were a small manufactured thing rather than a flat symbol. The metaphor stays standard. Only the rendering is distinctive.
+
+Draw it as one complete object. No cutaway, no exploded parts, no separated components.
+
+Composition: Isometric perspective, angled at approximately 30 degrees, matching a technical drawing grid. The object is centred, upright, and reads as a single clear silhouette. Reduce it to its defining form and its two or three most identifying features only. Generous even margin on all sides, filling the frame confidently without crowding the edges.
+
+Scale: Designed to be legible at thumbnail size, roughly 48px. Every element must survive reduction. No fine internal detail, no small perforations, no texture patterns, no thin parallel lines that would merge or vanish when scaled down. Any feature too small to read at thumbnail size is omitted rather than shrunk.
+
+Light direction: A single consistent light source from the upper left. Every face follows the same light logic.
+
+Illustrative Style: Clean vector art with a heavy, confident outline, noticeably thicker in proportion to the object than a technical illustration would use, weighted for small-scale legibility. Flat colour fills with solid shading in three tonal steps:
+Faces toward the light are the lit tone.
+Faces angled away from the light are the mid-shadow tone.
+Faces fully away from the light, or any deep recess, are filled solid in the darkest tone, a flat solid fill, never a gradient.
+
+Colour palette:
+#FCFCF4 (Warm White) for all lit faces.
+#B3AAA3 (Taupe) for mid-shadow faces.
+#2B2C30 (Dark Charcoal) for the outline throughout, and as a solid fill on the darkest shadow faces and recesses.
+[INCLUDE ONLY IF THIS ICON CARRIES THE ACCENT:] #91A389 (Muted Sage Green) on the single element that represents where the object&#x27;s real function happens, following the same light logic, a lit sage face and a shadowed sage face. Nowhere else in the icon.
+
+Background: Solid #ECE9E4 (Off-White Beige), flat, edge to edge. No ground plane, no cast shadow beneath the object.
+
+Constraints: No text, no labels, no annotations, no leader lines, no callouts. No rounded corners, no gloss, no gradients, no grain or texture. One whole object only.
+">Copy prompt</button></div><pre>You are making a silent brand film for Ferry, the AI for industrial operations, in the style of the Ferry conference loop. The film is made from Ferry illustrations and photographs, made with the Ferry image prompts below, and brought to life with code: a camera that moves over them, dissolves into dots, layers of data, and cuts. Nothing is filmed and nothing is a generic 3D render.
 
 Before you start, read these:
 - Brand rules for agents: https://yyyyyyyyuri.github.io/ferry-brand/design.md
-- The conference loop, the reference for the look and the camera: https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conference-loop.mp4
+- The conference loop, the reference for the look, the pace and the camera: https://yyyyyyyyuri.github.io/ferry-brand/media/motion/ferry-conference-loop.mp4 (pull frames from it and look at them)
+- The image library, Ferry visuals you can reuse as they are: https://yyyyyyyyuri.github.io/ferry-brand/resources/library/
 - Product films you can place on screens: https://yyyyyyyyuri.github.io/ferry-brand/resources/product/films/
-- Drawings and icons: https://yyyyyyyyuri.github.io/ferry-brand/resources/library/
 
 STEP 1. ASK ME FIRST
 Ask me these questions, all in one message, and wait for my answers. Suggest a default for each one so I can just say &quot;yes&quot;.
 1. What do you want to show? A place (a dairy plant, a refinery, a port), a story (a problem and how Ferry solves it), a product feature, or a mix.
 2. What is it for and where will it play? A booth TV, a keynote screen, the website, social, a sales deck.
 3. How long should it be, and should it loop?
-4. How energetic should it be? Calm and slow (long holds, slow pulls), medium, or punchy (faster cuts, quicker moves).
-5. What should it say? Paste the headlines, or ask me to draft some for approval. Or no words at all.
+4. How energetic should it be? Calm, medium or punchy.
+5. Words on screen? The default is none: the pictures carry it. If I want words, I paste them.
 6. Format: 16:9 at 1920×1080, 4:5 or 9:16 for social, or something else.
-7. Anything it must include or avoid: product films, use cases, a call to action at the end.
-Then write back a short plan: the beats in order with rough timings, the camera move for each beat, and the words on screen. Wait for my OK.
+7. Anything it must include or avoid: product films, a logo end card, a call to action.
+Then write back a short plan: the beats in order with rough timings, the camera move for each beat, and the visuals each beat needs. Wait for my OK.
 
-STEP 2. STILLS
-Make one still frame for every beat, at the final size, and show them to me as a contact sheet. Do not animate anything until I approve the stills.
+STEP 2. THE VISUALS
+List every visual the film needs. For each one, first look in the image library: reuse a Ferry image when one fits. For the rest, write the filled-in Ferry image prompt (from the end of this message: Cutaway, Exploded, Object, Icon or Photograph), with the subject in the square brackets.
+- Ask before generating anything: generation costs credits. If you can make images, generate one first and show it to me before the rest. If you can&#x27;t, give me the filled prompts and I will generate them (Gemini or another image model) and put the files in a folder for you.
+- Plan the visuals for the camera: a wide cutaway of the whole place plus close-ups of the parts you will zoom into, drawn at the same angle so one can dissolve into the other; parts that will move or separate as their own images on plain stone so you can cut them out.
+- Every visual is in the Ferry style: isometric at 30 degrees, light from the upper left, warm white #FCFCF4, taupe #B3AAA3, ink #2B2C30, one part in sage. If a generated image misses the style, regenerate it; never restyle it with filters.
 
-STEP 3. THE FILM
+STEP 3. STILLS
+Make one still frame for every beat from those visuals, at the final size, and show them to me as a contact sheet. Do not animate anything until I approve the stills.
+
+STEP 4. THE FILM
 Build a playable animatic in one HTML page: a deterministic frame(t) function, a play bar, and each section in its own block so one section can change length without moving the others. When I approve it, export it frame by frame (never screen-record in real time): 60 fps, H.264 at CRF 17, plus a small review copy under 25 MB. Send me the stills, then the animatic, then the MP4, and say what you could not do.
 
-THE LOOK
-- The world is isometric 3D, built in three.js, drawn like the Ferry illustrations, not like a 3D render. Flat cel shading with three tones and no lit gradients: faces toward the upper left warm white #FCFCF4, side faces taupe #B3AAA3, faces away from the light ink #2B2C30 or a dark taupe. A bold ink outline #2B2C30 on every silhouette and crease, about 2 px at 1080 (an edge or outline pass, not a 1 px wireframe). One part in sage #91A389, the part the film is about. Units, pipe runs and instruments at a believable scale, with enough detail (flanges, ladders, supports) to read as a real plant.
-- Two worlds: paper (the physical plant, in colour, on stone) and ink (what the AI sees: paper-coloured dots, wireframes, tags and data on ink #2B2C30). In the ink world sage marks only what matters: the active tag, the path being traced. Moving from one to the other is the main trick: the plant dissolves into dots, dots settle back into the plant, the plant turns into a wireframe and its software lands on it in layers.
-- Graphics sit full screen on the dark scene, never in white panels. Cards come in one at a time with a short sage sweep.
-- Product films play full frame, with a one-line caption at the bottom.
-- Headlines in Montagu Slab 400, sentence case, revealed word by word with a short lift. Every headline is fully on screen for at least 2 s before it leaves. Body in Figtree, tags and labels in DM Mono capitals. The Ferry logo sits small in one corner the whole time: dark on light scenes, light on dark scenes, crossfading when the ground changes.
-
 THE CAMERA
-- One continuous camera where you can. Orthographic only: perspective cameras and offline renderers gave seams and glitches every time we tried them.
-- About 30 degrees up. Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. Orbits go clockwise seen from above.
-- The moves that worked: start locked on one small part and pull out to the whole site; jump cuts between real parts, orbiting each one slowly with its tag pinned at the centre; a slow orbit while something builds; a hold on the wide shot for the end card.
-- Play with scale: a button, a valve, a plant, a district.
-- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0, and the loop joins with no repeated frame.
-- Give the depth buffer 24 bits (stencil on), or close-ups get a saw-tooth edge.
-- The grade on every 3D shot: natural depth of field focused on the centre of the screen, a light handheld drift made of a few slow sines keyed to film time (zero at the loop point), a soft glow (a faint bloom on the lightest areas, never a halo) and fine film grain (about 3% luminance noise, changing every frame). Depth blur at most 7 px at 1080. No vignette, no focus pulls, no camera shake, no flashes.
+- The camera is a 2D transform over a large canvas where the visuals sit at their real relative sizes, so everything stays in the isometric angle of the drawings. No perspective, no tilting the drawings.
+- Play with scale. The signature move: start locked on one small part (a button, a valve) filling the frame, hold, then pull out on a constant logarithmic zoom to the unit, the plant, the whole site. Use the close-up and the wide image and dissolve between them at the moment they line up.
+- Pans run along the isometric axes, never straight up or across.
+- Jump cuts between parts of the place, about 2.5 s each, each part drifting slowly with its tag in DM Mono pinned at the centre of the frame.
+- Depth: put cut-out parts on their own layers and move them slightly faster than the background; blur the layers far from the subject a little (7 px at most at 1080).
+- Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. No shake, no flashes.
+- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0. A loop usually ends by zooming back into the part it started on.
+
+FROM THE PHYSICAL TO WHAT THE AI SEES
+This is the heart of the Ferry film. Two worlds: paper (the illustrations, on stone) and ink (what Ferry sees, on ink #2B2C30).
+- Dots: sample the pixels of an illustration into thousands of small paper-coloured dots, so the picture dissolves into a drifting field and can rebuild into another picture.
+- Wireframe: trace the edges of an illustration into fine paper lines on ink: the same place as a technical drawing.
+- Layers of data on the wireframe, one at a time, each at its real position: instrument tags, flow along the pipes, control loops, alarms. Sage marks only what matters: the active tag, the path being traced.
+- Cards (icon, title, one line) come in one at a time with a short sage sweep.
+- Product films play full frame on a dark ground.
+
+THE GRADE
+A light handheld drift made of a few slow sines (zero at the loop point), a faint bloom on the lightest areas and fine film grain (about 3% luminance noise, changing every frame). No vignette, no focus pulls, no colour filters on the drawings. The Ferry logo sits small in one corner: dark on stone, light on ink, crossfading when the ground changes.
 
 ENERGY
 - Calm: holds of 4 s or more, slow pulls, cuts every 5 to 8 s.
-- Medium: cuts every 3 to 5 s, orbits at about 5 degrees a second.
-- Punchy: cuts every 1.5 to 3 s, faster pulls, jump cuts on the beat. Still no flashes or shake.
-- Whatever the energy, leave reading time: about 3 s per headline line. Exits take about 0.9 s.
-- Short films (under 15 s) can&#x27;t hold all of this: keep one idea and one headline, scale every hold down in proportion, and never cut the headline&#x27;s 2 s on screen.
+- Medium: cuts every 3 to 5 s.
+- Punchy: cuts every 1.5 to 3 s, faster pulls. Still no flashes or shake.
+- Short films (under 15 s): one idea, one move or two, holds scaled down in proportion.
 
 RULES
 - Everything is fictional: plants, lines, tags and numbers. No customer names or logos, no real figures, no competitor or AI model names.
-- Never invent copy and put it on screen as final. New lines are drafts until I approve them.
-- No em dashes, no leading zeros, no eyebrow labels. Deployment always has two stages.
-- Colours only from design.md: slate is the darkest, sage is the one signal colour, red only means stopped.
-- Never make playback wait for every clip to download: load each clip shortly before it is needed.</pre></div><ul class="g-rules"><li><b>Stills first.</b> The agent shows a contact sheet before any animation. Approve the look, then the motion.</li><li><b>Words are drafts</b> until the brand team approves them.</li><li><b>Check it on the real screen</b> before the event: headlines should read from 5 metres.</li></ul></section><section class="g-sec g-anchor" id="website-loops"><h2 class="ferry-h3"><a href="#website-loops">Website loops</a></h2><p class=g-sub>Silent loops. They play on this page when you scroll to them.</p><div class="g-grid" style="--c:2"><div class="g-tile"><video class="g-video" src="../../media/motion/ferry-hero-loop.mp4" poster="../../media/posters/ferry-hero-loop.jpg" muted loop playsinline preload="none" data-autoplay></video><h3>Hero loop</h3><div class="g-meta">MP4 · 1280×720 · 10s · 24 fps · 1.2 MB</div><p>The homepage hero background, 10 seconds, loops cleanly.</p><div class="g-acts"><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/motion/ferry-hero-loop.mp4" download data-dl>MP4<span aria-hidden="true">↓</span></a><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/posters/ferry-hero-loop.jpg" download data-dl>Poster<span aria-hidden="true">↓</span></a></div></div><div class="g-tile"><video class="g-video" src="../../media/motion/ferry-404-loop.mp4" poster="../../media/posters/ferry-404-loop.jpg" muted loop playsinline preload="none" data-autoplay></video><h3>404 loop</h3><div class="g-meta">MP4 · 1200×500 · 7.5s · 24 fps · 819 KB</div><p>The not-found page. A wide strip for a banner or an error state.</p><div class="g-acts"><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/motion/ferry-404-loop.mp4" download data-dl>MP4<span aria-hidden="true">↓</span></a><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/posters/ferry-404-loop.jpg" download data-dl>Poster<span aria-hidden="true">↓</span></a></div></div></div></section><section class="g-sec g-anchor" id="rules"><h2 class="ferry-h3"><a href="#rules">Rules</a></h2><ul class="g-rules"><li>Loop them muted. Never add music on the website.</li><li>Never cut them into a montage or speed them up.</li><li>For a booth or a screen, use the conference loop at 1920×1080.</li></ul></section>
+- Words on screen only if I gave them. Headlines in Montagu Slab 400, sentence case, fully on screen for at least 2 s. No em dashes, no leading zeros, no eyebrow labels.
+- Colours only from design.md: ink is the darkest, sage is the one signal colour, red only means stopped.
+
+THE FERRY IMAGE PROMPTS
+Use these as they are; only replace the words in square brackets.
+
+--- PHOTOGRAPHY IN MOTION ---
+Documentary-style editorial photograph, shot on 35mm film with a slow shutter (approximately 1/8 to 1/15 sec), camera braced or tripod-mounted. [One or two workers] moving through [location: manufacturing floor, control room, workshop, or physical infrastructure setting], walking a gangway, crossing between machines, turning at a control desk, reaching across a bench. The moving figures are rendered as continuous motion blur: limbs and torso smear into directional streaks, no facial features are resolvable, no frozen detail on any person. The machinery, structure and surfaces around them stay perfectly sharp and static. The contrast between the still plant and the blurred human is the subject of the photograph.
+
+Lighting: natural or practical light only: overhead fluorescents, ambient window light, or warm tungsten work lamps. No studio strobes, no artificial fill, no rim lighting. Shadows fall naturally.
+
+Colour grade (Ferry LUT, apply consistently across every image): a warm/cool split-tone built from Ferry&#x27;s brand palette, not a generic environmental cast. Shadows and midtones lean warm terracotta: muted clay, rust, and umber (reference range #B78A71 to #5C3F2E), as if cast by tungsten work lighting or rust/warm metal surfaces in frame. Highlights and cooler light sources (overhead fluorescents, daylight through windows, steel/machinery surfaces) lean toward Ferry&#x27;s slate blue (reference range #9DB0BE to #374753), never a true cold white.
+
+Do not introduce green or sage casts anywhere in the image: no green-tinted fluorescent light, no green shadow tones. If ambient lighting would naturally read green, shift it toward the neutral warm greys in the palette instead (reference range #B3AAA3 to #464547). The overall grade should feel desaturated and filmic, not saturated or graphic. The terracotta and blue should read as a quiet tonal signature, not a colour-blocked effect.
+
+Composition: the sharp working environment holds the frame, tools, machinery and infrastructure clearly legible, while the human passes through it as a soft directional trace. Do not freeze the figure. Do not blur the background. Shallow depth of field with soft out-of-focus foreground elements for a candid, observed-not-staged feel.
+
+Texture and finish: visible film grain, slightly imperfect exposure, no HDR, no digital sharpening, no glossy corporate polish. Real workwear, no styling.
+
+Mood: quiet, dignified, matter-of-fact, captured as if a photojournalist walked into the room, not directed.
+
+PPE and personnel: everyone shown on the plant floor wears the full protective equipment that the depicted environment genuinely requires, worn completely and correctly, specific to the facility shown. Read the environment and equip people for its real hazards. Even blurred, the silhouette must clearly read as correctly worn PPE: hard hat on the head, hi-vis over the torso, sleeves fully down. Hands, wrists and neck stay bare of jewellery, watches and loose lanyards. The no-green rule above applies to the colour grade and lighting only. Where the environment&#x27;s correct workwear or hi-vis is genuinely a green garment, render it in its real colour as worn, this is not a green cast and is allowed.
+
+Legibility: signage, labels, screen interfaces and printed text must be out of focus, at an oblique angle, or partially occluded so that no lettering is legible. One element in frame is slightly out of focus or clipped by the frame edge. Minor imperfection is required: dust on surfaces, a smudge, uneven wear, a slightly crooked horizon.
+
+Aspect ratio: [CONFIRMED CROP]
+
+After generating the image, suggest one follow-up shot that would pair well with it for the set. Propose a different subject, action, or framing (e.g. tight portrait vs. working-action vs. environment-wide) so the set builds variety rather than repeating the same composition, and ask if I&#x27;d like it generated.
+
+--- CUTAWAY ILLUSTRATION ---
+Subject: A detailed, precise vector illustration of [DESCRIBE THE OBJECT], shown fully assembled with a section of its outer housing or surface removed to expose the mechanism underneath.
+
+Composition: Isometric perspective, angled at approximately 30 degrees. The object is shown intact and assembled, with a clean cutaway section revealing its internal structure. Identify the object&#x27;s real internal components (such as its drive or connective mechanism, wiring or piping runs, structural framing, and any layered or moving parts) and expose them through the cutaway in a way that reads clearly. What&#x27;s revealed must reflect what the object is actually built from, not a generic mechanical interior.
+
+Light direction: A single consistent light source from the upper left. Every surface, both exterior and the newly exposed interior, follows the same light logic, applied uniformly across the whole object, not decided independently per component.
+
+Illustrative Style: Clean-line vector art, precise outlines, flat colour fills with solid shading. Every surface is rendered in three tonal steps according to the light:
+Surfaces facing the light are the lit tone.
+Surfaces angled away from the light are the mid-shadow tone.
+Surfaces facing fully away from the light, or deep recesses within the exposed interior, are filled solid in the darkest tone, the strongest shadow reads as a flat solid fill, not a gradient.
+
+Colour Palette:
+#FCFCF4 (Warm White) for every lit surface, on the exterior housing and on exposed internal elements such as structural framing, moving parts, or distinct interior components.
+#B3AAA3 (Taupe) for mid-shadow surfaces, on internal chassis structures and secondary interior elements.
+#2B2C30 (Dark Charcoal) for all outline linework, and as a solid fill on the deepest shadow-planes and recesses, wherever a surface faces fully away from the light source, this includes the cut edge of the housing where it meets the exposed interior.
+#91A389 (Muted Sage Green) used only on the single mechanism, bundle, or component that represents where the object&#x27;s real function happens. This accent still follows the same three-tone light logic, a lit sage face, a mid-shadow sage face, and a solid dark sage-adjacent recess where relevant, it must not spread beyond that one part.
+
+Texture &amp; Detail: Discrete textured patterns, such as a precise grid vent pattern or small perforations, applied to the accent component and any chassis elements where the object&#x27;s real construction would show them.
+
+Background: Solid #ECE9E4 (Off-White Beige).
+
+Constraints: No text, no labels, no icons, no annotations, no leader lines, no callouts, no zoomed-in or inset details of any kind. The illustration is the full cutaway object only, nothing magnified or extracted from it.
+
+--- EXPLODED ILLUSTRATION ---
+Subject: A detailed, precise vector illustration of [DESCRIBE THE OBJECT], in an exploded-view perspective.
+
+Composition: Isometric perspective, angled at approximately 30 degrees. All individual components are separated along a central assembly axis, floating in space to show their relationship, in a logical front-to-back order. Identify the object&#x27;s real components (such as its outer casing, any intake or connective elements, internal chassis or core structures, and rear or mounting panels) and explode them accordingly, the number and type of parts should reflect what the object is actually made of.
+
+Light direction: A single consistent light source from the upper left. Every component, regardless of its position in the exploded sequence, follows the same light logic, applied uniformly across all parts, not decided independently per component.
+
+Illustrative Style: Clean-line vector art, precise outlines, flat colour fills with solid shading. Each component is rendered in three tonal steps according to the light:
+Surfaces facing the light are the lit tone.
+Surfaces angled away from the light are the mid-shadow tone.
+Surfaces facing fully away from the light, or deep recesses within the exploded form, are filled solid in the darkest tone, the strongest shadow reads as a flat solid fill, not a gradient.
+
+Colour Palette:
+#FCFCF4 (Warm White) for every lit surface, on the exterior casing and on core internal elements such as blades, filter sheets, or distinct interior components.
+#B3AAA3 (Taupe) for mid-shadow surfaces, on internal chassis structures and rear or secondary panels.
+#2B2C30 (Dark Charcoal) for all outline linework, and as a solid fill on the deepest shadow-planes and recesses, wherever a surface faces fully away from the light source.
+#91A389 (Muted Sage Green) used only on the single component that represents where the object&#x27;s real function happens, such as its grille, vent, or primary connective element. This accent still follows the same three-tone light logic, a lit sage face, a mid-shadow sage face, and a solid dark sage-adjacent recess where relevant, it must not spread beyond that one part.
+
+Texture &amp; Detail: Discrete textured patterns, such as a precise grid vent pattern or small perforations, applied to the accent component and any chassis elements where the object&#x27;s real construction would show them.
+
+Background: Solid #ECE9E4 (Off-White Beige).
+
+Constraints: No text, no labels, no icons, no annotations, no leader lines, no callouts, no zoomed-in or inset details of any kind. The illustration is the full exploded object only, nothing magnified or extracted from it.
+
+--- FINE-LINE OBJECT ---
+An analytical, quasi-scientific illustrative diagram of [INSERT OBJECT OR SCENE HERE]. The composition is highly precise and strictly structural, presented in a clean oblique or shallow-isometric perspective.
+
+Style &amp; Linework: Precision clean-line vector art. All main object surfaces are purely white with crisp, dark charcoal outlines. The critical stylistic defining feature is the use of stark, solid dark charcoal for all side-planes and under-planes, acting as hard-edged, geometric drop shadows that strictly follow a single light source to create deep 3D contrast.
+
+Strict Color Palette (USE ONLY THESE HEX CODES):
+#FCFCF4 (Warm White): Used for ALL primary illuminated surfaces of the objects.
+#2B2C30 (Dark Charcoal): Used for all linework/outlines AND all solid shadow-planes/side-planes.
+#ECE9E4 (Off-White Beige): Used exclusively for the solid background.
+#B3AAA3 (Taupe): Used sparingly for intermediate depth planes or secondary internal structures.
+#91A389 (Muted Sage Green): Used ONLY as a minimal, strategic accent color to highlight a specific key node or focal point.
+
+Constraints: Absolutely NO text, NO labels, NO icons, and NO annotations of any kind. The focus is purely on the geometric form, analytical layout, and high-contrast shadow rendering.
+
+--- ICON ---
+A single, simple isometric icon representing [DESCRIBE THE CONCEPT OR OBJECT].
+
+Use the conventional, immediately recognisable icon metaphor for this concept, the shape a person would already expect, not an original or clever interpretation. Then render that familiar form as a physical, three-dimensional object sitting in isometric space, as though it were a small manufactured thing rather than a flat symbol. The metaphor stays standard. Only the rendering is distinctive.
+
+Draw it as one complete object. No cutaway, no exploded parts, no separated components.
+
+Composition: Isometric perspective, angled at approximately 30 degrees, matching a technical drawing grid. The object is centred, upright, and reads as a single clear silhouette. Reduce it to its defining form and its two or three most identifying features only. Generous even margin on all sides, filling the frame confidently without crowding the edges.
+
+Scale: Designed to be legible at thumbnail size, roughly 48px. Every element must survive reduction. No fine internal detail, no small perforations, no texture patterns, no thin parallel lines that would merge or vanish when scaled down. Any feature too small to read at thumbnail size is omitted rather than shrunk.
+
+Light direction: A single consistent light source from the upper left. Every face follows the same light logic.
+
+Illustrative Style: Clean vector art with a heavy, confident outline, noticeably thicker in proportion to the object than a technical illustration would use, weighted for small-scale legibility. Flat colour fills with solid shading in three tonal steps:
+Faces toward the light are the lit tone.
+Faces angled away from the light are the mid-shadow tone.
+Faces fully away from the light, or any deep recess, are filled solid in the darkest tone, a flat solid fill, never a gradient.
+
+Colour palette:
+#FCFCF4 (Warm White) for all lit faces.
+#B3AAA3 (Taupe) for mid-shadow faces.
+#2B2C30 (Dark Charcoal) for the outline throughout, and as a solid fill on the darkest shadow faces and recesses.
+[INCLUDE ONLY IF THIS ICON CARRIES THE ACCENT:] #91A389 (Muted Sage Green) on the single element that represents where the object&#x27;s real function happens, following the same light logic, a lit sage face and a shadowed sage face. Nowhere else in the icon.
+
+Background: Solid #ECE9E4 (Off-White Beige), flat, edge to edge. No ground plane, no cast shadow beneath the object.
+
+Constraints: No text, no labels, no annotations, no leader lines, no callouts. No rounded corners, no gloss, no gradients, no grain or texture. One whole object only.
+</pre></div><ul class="g-rules"><li><b>Stills first.</b> The agent shows a contact sheet before any animation. Approve the look, then the motion.</li><li><b>Images cost credits.</b> The agent asks before it generates, and makes one first.</li><li><b>Words are drafts</b> until the brand team approves them.</li><li><b>Check it on the real screen</b> before the event: headlines should read from 5 metres.</li></ul></section><section class="g-sec g-anchor" id="website-loops"><h2 class="ferry-h3"><a href="#website-loops">Website loops</a></h2><p class=g-sub>Silent loops. They play on this page when you scroll to them.</p><div class="g-grid" style="--c:2"><div class="g-tile"><video class="g-video" src="../../media/motion/ferry-hero-loop.mp4" poster="../../media/posters/ferry-hero-loop.jpg" muted loop playsinline preload="none" data-autoplay></video><h3>Hero loop</h3><div class="g-meta">MP4 · 1280×720 · 10s · 24 fps · 1.2 MB</div><p>The homepage hero background, 10 seconds, loops cleanly.</p><div class="g-acts"><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/motion/ferry-hero-loop.mp4" download data-dl>MP4<span aria-hidden="true">↓</span></a><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/posters/ferry-hero-loop.jpg" download data-dl>Poster<span aria-hidden="true">↓</span></a></div></div><div class="g-tile"><video class="g-video" src="../../media/motion/ferry-404-loop.mp4" poster="../../media/posters/ferry-404-loop.jpg" muted loop playsinline preload="none" data-autoplay></video><h3>404 loop</h3><div class="g-meta">MP4 · 1200×500 · 7.5s · 24 fps · 819 KB</div><p>The not-found page. A wide strip for a banner or an error state.</p><div class="g-acts"><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/motion/ferry-404-loop.mp4" download data-dl>MP4<span aria-hidden="true">↓</span></a><a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="../../media/posters/ferry-404-loop.jpg" download data-dl>Poster<span aria-hidden="true">↓</span></a></div></div></div></section><section class="g-sec g-anchor" id="rules"><h2 class="ferry-h3"><a href="#rules">Rules</a></h2><ul class="g-rules"><li>Loop them muted. Never add music on the website.</li><li>Never cut them into a montage or speed them up.</li><li>For a booth or a screen, use the conference loop at 1920×1080.</li></ul></section>
 </main>
 </div>
 <dialog class="ferry-command" id="g-search" aria-label="Search the guide">

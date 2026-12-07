@@ -84,8 +84,9 @@ module.exports = { theme: { extend: ferry } }""", lang="js")),
     cp = copytext(PROMPT, "Copy prompt").replace("data-copy-text", 'data-copy-label="Prompt copied" data-copy-text', 1)
     pr = f'<div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0">{cp}</div><pre>{E(PROMPT)}</pre></div>'
     body = (sec("Conference loop", conf, sub="Silent, 1920×1080, loops with no seam: the last frame is the first.")
-            + sec("Make a film like it", '<p class="g-lede">This prompt holds everything we learned making the conference loop: the look, the camera, the grade and the way of working. Copy it and paste it into Claude Code or another AI coding agent. It asks you what to show, how long and how energetic the film should be, then makes stills for your approval, then the film.</p>' + pr
+            + sec("Make a film like it", '<p class="g-lede">This prompt holds everything we learned making the conference loop: the camera, the move from the physical plant to what Ferry sees, the grade and the way of working. It carries the Ferry image prompts too, so the agent makes every visual in the Ferry style or reuses one from the image library. Copy it and paste it into Claude Code or another AI coding agent. It asks what to show, how long and how energetic the film should be, lists the visuals it needs, then makes stills for your approval, then the film.</p>' + pr
                   + rules(["<b>Stills first.</b> The agent shows a contact sheet before any animation. Approve the look, then the motion.",
+                           "<b>Images cost credits.</b> The agent asks before it generates, and makes one first.",
                            "<b>Words are drafts</b> until the brand team approves them.",
                            "<b>Check it on the real screen</b> before the event: headlines should read from 5 metres."]),
                   sub="Copy the prompt, paste it into an AI coding agent, answer its questions.", id="make")
