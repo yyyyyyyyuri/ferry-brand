@@ -28,7 +28,7 @@
   {
    "path": "llms.txt",
    "group": "rules",
-   "bytes": 21388,
+   "bytes": 21381,
    "use": "Map of the site.",
    "url": "https://brand.deployferry.io/llms.txt"
   },
@@ -3829,7 +3829,7 @@
    "path": "examples/dashboard/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17173,
+   "bytes": 17311,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://brand.deployferry.io/examples/dashboard/index.html"
   },
@@ -3845,7 +3845,7 @@
    "path": "examples/deck/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 18275,
+   "bytes": 18413,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://brand.deployferry.io/examples/deck/index.html"
   },
@@ -3861,7 +3861,7 @@
    "path": "examples/kit/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 51114,
+   "bytes": 51252,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://brand.deployferry.io/examples/kit/index.html"
   },
@@ -3877,7 +3877,7 @@
    "path": "examples/report/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 16352,
+   "bytes": 16490,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://brand.deployferry.io/examples/report/index.html"
   },
@@ -3893,7 +3893,7 @@
    "path": "examples/social/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17781,
+   "bytes": 17919,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://brand.deployferry.io/examples/social/index.html"
   },
@@ -3909,7 +3909,7 @@
    "path": "examples/website/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17048,
+   "bytes": 17186,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://brand.deployferry.io/examples/website/index.html"
   },
@@ -3925,7 +3925,7 @@
    "path": "components/alert/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15270,
+   "bytes": 15308,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/alert/index.html"
   },
@@ -3941,7 +3941,7 @@
    "path": "components/avatar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12381,
+   "bytes": 12419,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/avatar/index.html"
   },
@@ -3957,7 +3957,7 @@
    "path": "components/badge/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15844,
+   "bytes": 15882,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/badge/index.html"
   },
@@ -3973,7 +3973,7 @@
    "path": "components/breadcrumb/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12105,
+   "bytes": 12143,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/breadcrumb/index.html"
   },
@@ -3989,7 +3989,7 @@
    "path": "components/browser-frame/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13472,
+   "bytes": 13510,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/browser-frame/index.html"
   },
@@ -4005,7 +4005,7 @@
    "path": "components/button/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 20666,
+   "bytes": 20704,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/button/index.html"
   },
@@ -4013,7 +4013,7 @@
    "path": "components/button-group/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15172,
+   "bytes": 15210,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/button-group/index.html"
   },
@@ -4037,7 +4037,7 @@
    "path": "components/calendar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11960,
+   "bytes": 11998,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/calendar/index.html"
   },
@@ -4053,7 +4053,7 @@
    "path": "components/card/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16942,
+   "bytes": 16980,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/card/index.html"
   },
@@ -4069,7 +4069,7 @@
    "path": "components/chart/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16591,
+   "bytes": 16629,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/chart/index.html"
   },
@@ -4085,7 +4085,7 @@
    "path": "components/checkbox/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15447,
+   "bytes": 15485,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/checkbox/index.html"
   },
@@ -4101,7 +4101,7 @@
    "path": "components/chip/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18945,
+   "bytes": 18983,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/chip/index.html"
   },
@@ -4117,7 +4117,7 @@
    "path": "components/choice-cards/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14516,
+   "bytes": 14554,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/choice-cards/index.html"
   },
@@ -4133,7 +4133,7 @@
    "path": "components/collapsible/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13879,
+   "bytes": 13917,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/collapsible/index.html"
   },
@@ -4149,7 +4149,7 @@
    "path": "components/combobox/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16758,
+   "bytes": 16796,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/combobox/index.html"
   },
@@ -4165,7 +4165,7 @@
    "path": "components/command/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15411,
+   "bytes": 15449,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/command/index.html"
   },
@@ -4181,7 +4181,7 @@
    "path": "components/context-menu/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14427,
+   "bytes": 14465,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/context-menu/index.html"
   },
@@ -4197,7 +4197,7 @@
    "path": "components/cta-band/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12665,
+   "bytes": 12703,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/cta-band/index.html"
   },
@@ -4213,7 +4213,7 @@
    "path": "components/data-table/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18027,
+   "bytes": 18065,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/data-table/index.html"
   },
@@ -4229,7 +4229,7 @@
    "path": "components/date-picker/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13008,
+   "bytes": 13046,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/date-picker/index.html"
   },
@@ -4245,7 +4245,7 @@
    "path": "components/dialog/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 19918,
+   "bytes": 19956,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/dialog/index.html"
   },
@@ -4261,7 +4261,7 @@
    "path": "components/dropdown-menu/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16103,
+   "bytes": 16141,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/dropdown-menu/index.html"
   },
@@ -4277,7 +4277,7 @@
    "path": "components/empty-state/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14503,
+   "bytes": 14541,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/empty-state/index.html"
   },
@@ -4293,7 +4293,7 @@
    "path": "components/field/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18899,
+   "bytes": 18937,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/field/index.html"
   },
@@ -4309,7 +4309,7 @@
    "path": "components/figure/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11759,
+   "bytes": 11797,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/figure/index.html"
   },
@@ -4325,7 +4325,7 @@
    "path": "components/flag/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11567,
+   "bytes": 11605,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/flag/index.html"
   },
@@ -4341,7 +4341,7 @@
    "path": "components/footer/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15726,
+   "bytes": 15764,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/footer/index.html"
   },
@@ -4357,7 +4357,7 @@
    "path": "components/illustration-card/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13383,
+   "bytes": 13421,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/illustration-card/index.html"
   },
@@ -4381,7 +4381,7 @@
    "path": "components/input-otp/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13491,
+   "bytes": 13529,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/input-otp/index.html"
   },
@@ -4397,7 +4397,7 @@
    "path": "components/item/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15038,
+   "bytes": 15076,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/item/index.html"
   },
@@ -4413,7 +4413,7 @@
    "path": "components/kbd/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12270,
+   "bytes": 12308,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/kbd/index.html"
   },
@@ -4429,7 +4429,7 @@
    "path": "components/lift/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14247,
+   "bytes": 14285,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/lift/index.html"
   },
@@ -4445,7 +4445,7 @@
    "path": "components/logo/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12996,
+   "bytes": 13034,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/logo/index.html"
   },
@@ -4461,7 +4461,7 @@
    "path": "components/marker/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13193,
+   "bytes": 13231,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/marker/index.html"
   },
@@ -4477,7 +4477,7 @@
    "path": "components/message-thread/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13250,
+   "bytes": 13288,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/message-thread/index.html"
   },
@@ -4493,7 +4493,7 @@
    "path": "components/metric/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16185,
+   "bytes": 16223,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/metric/index.html"
   },
@@ -4509,7 +4509,7 @@
    "path": "components/nav/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14182,
+   "bytes": 14220,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/nav/index.html"
   },
@@ -4525,7 +4525,7 @@
    "path": "components/page-hero/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12397,
+   "bytes": 12435,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/page-hero/index.html"
   },
@@ -4541,7 +4541,7 @@
    "path": "components/pagination/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13157,
+   "bytes": 13195,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/pagination/index.html"
   },
@@ -4557,7 +4557,7 @@
    "path": "components/popover/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12795,
+   "bytes": 12833,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/popover/index.html"
   },
@@ -4573,7 +4573,7 @@
    "path": "components/progress/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14301,
+   "bytes": 14339,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/progress/index.html"
   },
@@ -4589,7 +4589,7 @@
    "path": "components/radio/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13188,
+   "bytes": 13226,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/radio/index.html"
   },
@@ -4605,7 +4605,7 @@
    "path": "components/resizable/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13093,
+   "bytes": 13131,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/resizable/index.html"
   },
@@ -4621,7 +4621,7 @@
    "path": "components/scroll-area/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13271,
+   "bytes": 13309,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/scroll-area/index.html"
   },
@@ -4637,7 +4637,7 @@
    "path": "components/section-header/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14228,
+   "bytes": 14266,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/section-header/index.html"
   },
@@ -4653,7 +4653,7 @@
    "path": "components/select/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12893,
+   "bytes": 12931,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/select/index.html"
   },
@@ -4669,7 +4669,7 @@
    "path": "components/sheet/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15737,
+   "bytes": 15775,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/sheet/index.html"
   },
@@ -4685,7 +4685,7 @@
    "path": "components/sidebar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13793,
+   "bytes": 13831,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/sidebar/index.html"
   },
@@ -4701,7 +4701,7 @@
    "path": "components/skeleton/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12488,
+   "bytes": 12526,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/skeleton/index.html"
   },
@@ -4717,7 +4717,7 @@
    "path": "components/slider/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13268,
+   "bytes": 13306,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/slider/index.html"
   },
@@ -4733,7 +4733,7 @@
    "path": "components/spinner/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12484,
+   "bytes": 12522,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/spinner/index.html"
   },
@@ -4749,7 +4749,7 @@
    "path": "components/state-rules/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 19955,
+   "bytes": 19993,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/state-rules/index.html"
   },
@@ -4765,7 +4765,7 @@
    "path": "components/steps/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13770,
+   "bytes": 13808,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/steps/index.html"
   },
@@ -4781,7 +4781,7 @@
    "path": "components/switch/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13282,
+   "bytes": 13320,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/switch/index.html"
   },
@@ -4797,7 +4797,7 @@
    "path": "components/table/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14856,
+   "bytes": 14894,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/table/index.html"
   },
@@ -4813,7 +4813,7 @@
    "path": "components/tabs/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16451,
+   "bytes": 16489,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/tabs/index.html"
   },
@@ -4829,7 +4829,7 @@
    "path": "components/text-link/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13963,
+   "bytes": 14001,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/text-link/index.html"
   },
@@ -4845,7 +4845,7 @@
    "path": "components/textarea/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13062,
+   "bytes": 13100,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/textarea/index.html"
   },
@@ -4861,7 +4861,7 @@
    "path": "components/timeline/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13515,
+   "bytes": 13553,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/timeline/index.html"
   },
@@ -4877,7 +4877,7 @@
    "path": "components/toast/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13901,
+   "bytes": 13939,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/toast/index.html"
   },
@@ -4893,7 +4893,7 @@
    "path": "components/toggle/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13132,
+   "bytes": 13170,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/toggle/index.html"
   },
@@ -4909,7 +4909,7 @@
    "path": "components/tooltip/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12728,
+   "bytes": 12766,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/tooltip/index.html"
   },
@@ -4925,7 +4925,7 @@
    "path": "components/trace/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14905,
+   "bytes": 14943,
    "use": "One markdown file per component, for agents.",
    "url": "https://brand.deployferry.io/components/trace/index.html"
   },

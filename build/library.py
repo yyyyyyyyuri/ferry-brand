@@ -2,7 +2,7 @@
 brand set, tagged, with where it is used and the gem that makes more like it."""
 import json
 from kit import *
-from gems import GEMS, GEM_BY_STYLE, GEM_URL, full
+from gems import GEMS, GEM_BY_STYLE, usable
 
 USED = json.loads((ROOT / "build/library-used.json").read_text())
 
@@ -114,7 +114,7 @@ def lib_tile(x, search=True):
         used = f'<p class="g-used">Used on {links}{more}</p>'
     acts = dl(x["full"], "Full") + dl(x["preview"], "Preview")
     if x["gem"]:
-        acts += f'<a class="g-pill" href="~/resources/prompts/#{x["gem"]}">Make one like this</a>'
+        acts += f'<a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="~/resources/prompts/#{x["gem"]}">Prompt</a>'
     text = " ".join([x["title"], x["style"], x["type"], " ".join(x["tags"])]).lower()
     img = f'<img src="~/{x["preview"]}" alt="{E(x["title"])}" loading="lazy">'
     return (f'<div class="g-tile" data-item data-type="{x["kind"]}" data-tags="{" ".join(slug(t) for t in x["tags"])}" data-text="{E(text)}">'
@@ -138,14 +138,14 @@ def library_grid(items, c=3, filters=True, types=True):
 
 
 def _gem_json():
-    data = {g["key"]: dict(name=g["name"], url=GEM_URL + g["id"], prompt=g["prompt"], slots=[dict(id=a, label=b, eg=c) for a, b, c in g["slots"]], accent=g.get("accent", False)) for g in GEMS}
+    data = {g["key"]: dict(prompt=g["prompt"] + ("\n\n" + g["after"] if g.get("after") else ""), slots=[dict(id=a, label=b, eg=c) for a, b, c in g["slots"]], accent=g.get("accent", False)) for g in GEMS}
     return json.dumps(data).replace("</", "<\\/")
 
 
 def build_library():
     n_site = sum(1 for x in LIB if x["used"])
     body = "".join([
-        f'<p class="g-lede">{len(LIB)} images: the brand set plus every drawing, icon and photograph live on deployferry.io and careers.deployferry.io. Filter by type or subject, then download the full file or a screen preview. Under each image, Make one like this opens the prompt that made it.</p>',
+        f'<p class="g-lede">{len(LIB)} images: the brand set plus every drawing, icon and photograph live on deployferry.io and careers.deployferry.io. Filter by type or subject, then download the full file or a screen preview. Under each image, Prompt opens the prompt that makes more like it.</p>',
         library_grid(LIB, 3),
         sec("Before you use one", rules([
             "<b>Use the preview</b> (1200px wide at most) on screens and the full file in print.",
@@ -159,22 +159,20 @@ def build_library():
     # ------------------------------------------------------------ prompts
     chips = "".join(f'<button class="ferry-chip" type="button" data-gem="{g["key"]}" aria-pressed="{str(i == 0).lower()}">{g["title"]}</button>' for i, g in enumerate(GEMS))
     builder = (f'<div class="g-builder" data-builder><div class="ferry-chips" role="group" aria-label="Style">{chips}</div><div class="g-slots" data-slots></div>'
-               f'<div class="g-prompt"><pre data-out></pre><div class="g-acts" style="margin:0"><button class="g-pill" type="button" data-copy-text="" data-out-copy>Copy prompt</button>'
-               f'<a class="g-pill" data-out-gem href="#" target="_blank" rel="noopener">Open the gem ↗</a></div></div></div>'
+               f'<div class="g-prompt"><div class="g-acts" style="margin:0"><button class="ferry-btn ferry-btn--secondary ferry-btn--sm" type="button" data-copy-text="" data-copy-label="Prompt copied" data-out-copy>Copy prompt</button></div><pre data-out></pre></div></div>'
                f'<script type="application/json" id="g-gems">{_gem_json()}</script>')
     secs = []
     for g in GEMS:
         ex = [BY_KEY[k] for k in g["examples"] if k in BY_KEY]
         thumbs = '<div class="g-grid" style="--c:4">' + "".join(
             f'<div class="g-plate {"g-fill" if x["kind"] == "photography" else ("g-white" if x["key"].endswith(("backpack", "gear-motor", "control-cabinet")) else "g-stone")}" style="--ar:{"4/3" if x["kind"] != "icon" else "1/1"}"><img src="~/{x["preview"]}" alt="{E(x["title"])}" loading="lazy"></div>' for x in ex) + "</div>"
-        text = full(g)
+        text = usable(g)
         blanks = ", ".join(f"<b>{lab}</b> (for example, {eg})" for _, lab, eg in g["slots"])
-        info = (f'<dl class="g-facts"><dt>Makes</dt><dd>{g["makes"]}</dd><dt>Use it for</dt><dd>{g["use"]}</dd><dt>Fill in</dt><dd>{blanks}{". Leave the sage line out when the icon has no working part." if g.get("accent") else ""}</dd>'
-                f'<dt>Gem</dt><dd><a class="ferry-link" href="{GEM_URL + g["id"]}" target="_blank" rel="noopener">{g["name"]}</a></dd></dl>')
-        pr = f'<details class="g-full"><summary>Full prompt</summary><div class="g-prompt"><pre>{E(text)}</pre><div class="g-acts" style="margin:0">{copytext(text, "Copy full prompt")}</div></div></details>'
+        info = (f'<dl class="g-facts"><dt>Makes</dt><dd>{g["makes"]}</dd><dt>Use it for</dt><dd>{g["use"]}</dd><dt>Fill in</dt><dd>The words in square brackets: {blanks}{". Delete the sage line when the icon has no working part." if g.get("accent") else ""}</dd></dl>')
+        pr = f'<div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0">{copytext(text, "Copy prompt").replace("data-copy-text", "data-copy-label=\"Prompt copied\" data-copy-text", 1)}</div><pre>{E(text)}</pre></div>'
         secs.append(sec(g["title"], thumbs + info + pr, id=g["key"]))
     body = "".join([
-        f'<p class="g-lede">Every Ferry drawing, icon and photograph in the <a class="ferry-link" href="~/resources/library/">image library</a> was made with one of five Gemini gems. Use the gem if it is shared with you. If not, copy its prompt into Gemini or another image model and fill in the blanks.</p>',
+        f'<p class="g-lede">Every Ferry drawing, icon and photograph in the <a class="ferry-link" href="~/resources/library/">image library</a> was made with one of these five prompts. Copy one, paste it into Gemini (or another image model that makes pictures), replace the words in square brackets and generate. The builder below fills the brackets in for you.</p>',
         sec("Make a prompt", builder, sub="Pick a style, describe the subject, copy the prompt."),
         *secs,
         sec("Before you publish a generated image", rules([
@@ -185,5 +183,5 @@ def build_library():
             "<b>No real customer sites or logos.</b> Generated plants stay anonymous.",
             "<b>Send new images to the design team</b> before they go on the website, so they join the library with tags."])),
     ])
-    page("resources/prompts/", "Image prompts", "Resources", "The five Gemini gems behind every Ferry image, with full prompts you can copy and a builder that fills in the blanks.", body,
+    page("resources/prompts/", "Image prompts", "Resources", "The five prompts behind every Ferry image, ready to copy into Gemini, with a builder that fills in the blanks.", body,
          kw="prompts gemini gem ai generate image photography illustration icon midjourney", short="Image prompts")

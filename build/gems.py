@@ -159,5 +159,10 @@ def plain(text):
     return text.replace("{{accent}}", "[INCLUDE ONLY IF THIS ICON CARRIES THE ACCENT:] ").replace("{{/accent}}", "")
 
 
+def usable(g):
+    """The prompt to paste into any chat: no gem-only setup, blanks in brackets, the follow-up offer kept."""
+    return "\n\n".join(x for x in [plain(g["prompt"]), g.get("after")] if x)
+
+
 def full(g):
     return "\n\n".join(x for x in [g.get("before"), plain(g["prompt"]), g.get("after")] if x)

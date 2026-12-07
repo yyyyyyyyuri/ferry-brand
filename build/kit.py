@@ -189,19 +189,19 @@ def demo(src, layout="", ground="", show_code=True, grounds=True, replay=False, 
 
 def dl(path, label=None):
     label = label or Path(path).suffix[1:].upper()
-    return f'<a class="g-pill" href="~/{path}" download data-dl>↓ {label}</a>'
+    return f'<a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="~/{path}" download data-dl>{label}<span aria-hidden="true">↓</span></a>'
 
 
 def openlink(path, label="Open"):
-    return f'<a class="g-pill" href="~/{path}" target="_blank" rel="noopener">{label} ↗</a>'
+    return f'<a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="~/{path}" target="_blank" rel="noopener">{label}<span aria-hidden="true">↗</span></a>'
 
 
 def copysrc(path, label="Copy"):
-    return f'<button class="g-pill" type="button" data-copy-src="~/{path}" data-copy-label="Copied">{label}</button>'
+    return f'<button class="ferry-btn ferry-btn--secondary ferry-btn--sm" type="button" data-copy-src="~/{path}" data-copy-label="Copied">{label}</button>'
 
 
 def copytext(text, label="Copy"):
-    return f'<button class="g-pill" type="button" data-copy-text="{E(text)}">{label}</button>'
+    return f'<button class="ferry-btn ferry-btn--secondary ferry-btn--sm" type="button" data-copy-text="{E(text)}">{label}</button>'
 
 
 def tile(img, title, meta_line="", note_="", acts="", ground="", ar="16/10", fill=False, alt=None, video=None, poster=None):

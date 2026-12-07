@@ -69,7 +69,7 @@ Start with https://brand.deployferry.io/design.md. Build with https://brand.depl
 - [Templates](https://brand.deployferry.io/resources/templates/): Start from these instead of a blank file. Every slide is shown; the previews are rendered from the files.
 - [Email signature](https://brand.deployferry.io/resources/email-signature/): Fill in your details, then copy the signature into Gmail, Outlook or Apple Mail.
 - [Image library](https://brand.deployferry.io/resources/library/): Every Ferry drawing, icon and photograph, tagged, with where it is used and the prompt that makes more.
-- [Image prompts](https://brand.deployferry.io/resources/prompts/): The five Gemini gems behind every Ferry image, with full prompts you can copy and a builder that fills in the blanks.
+- [Image prompts](https://brand.deployferry.io/resources/prompts/): The five prompts behind every Ferry image, ready to copy into Gemini, with a builder that fills in the blanks.
 
 ## Components
 

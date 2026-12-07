@@ -892,7 +892,7 @@ def comp_page(c):
     if c["related"]:
         names = {x["slug"]: x for x in COMPONENTS}
         body.append(sec("Related", '<div class="g-mini">' + "".join(mini(f"components/{r}/", names[r]["title"], names[r]["summary"][:80].rsplit(" ", 1)[0] + "…") for r in c["related"] if r in names) + "</div>"))
-    acts = f'<a class="g-pill" href="~/components/{c["slug"]}.md">Markdown for agents</a>' + (f'<span class="ferry-badge ferry-badge--sand">Framer: {E(c["framer"].split(" (")[0])}</span>' if c["framer"] else "")
+    acts = f'<a class="ferry-btn ferry-btn--secondary ferry-btn--sm" href="~/components/{c["slug"]}.md">Markdown for agents</a>' + (f'<span class="ferry-badge ferry-badge--sand">Framer: {E(c["framer"].split(" (")[0])}</span>' if c["framer"] else "")
     page(f"components/{c['slug']}/", c["title"], "Components", c["summary"], "".join(body), kw=c["kw"] + " " + c["cat"], head_actions=acts)
 
 

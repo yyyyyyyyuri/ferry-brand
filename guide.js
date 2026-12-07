@@ -98,12 +98,12 @@
   var B = $("[data-builder]"), G = $("#g-gems");
   if (B && G) {
     var gems = JSON.parse(G.textContent), cur = Object.keys(gems)[0], vals = {}, accent = true;
-    var slotsEl = $("[data-slots]", B), out = $("[data-out]", B), copyB = $("[data-out-copy]", B), gemA = $("[data-out-gem]", B);
+    var slotsEl = $("[data-slots]", B), out = $("[data-out]", B), copyB = $("[data-out-copy]", B);
     var esc = function (s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/'/g, "&#39;"); };
     var render = function () {
       var g = gems[cur], text = g.prompt.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, function (m, id, def) { var v = (vals[cur + id] || "").trim(); return v || "[" + def + "]"; });
       text = text.replace(/\{\{accent\}\}([\s\S]*?)\{\{\/accent\}\}\n?/, function (m, inner) { return accent ? inner + "\n" : ""; });
-      out.textContent = text; copyB.setAttribute("data-copy-text", text); gemA.href = g.url;
+      out.textContent = text; copyB.setAttribute("data-copy-text", text);
     };
     var fields = function () {
       var g = gems[cur], h = "";
