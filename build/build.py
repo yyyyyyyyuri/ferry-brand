@@ -6,6 +6,7 @@ import kit
 from components import build_components, write_component_md
 from overview import build_overview
 from resources import build_resources
+from skills import build_skills
 from library import build_library, LIB
 LIB_BY_FILE = {p: x for x in LIB for p in (x['full'], x['preview'])}
 from examples import build_examples_1, write_standalone
@@ -120,6 +121,7 @@ def main():
     build_overview()
     build_resources()
     build_library()
+    build_skills()
     build_examples_1()
     build_examples_2()
     agents_page()

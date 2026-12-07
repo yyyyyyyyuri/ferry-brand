@@ -238,7 +238,7 @@ def frame(w, h, inner, cls=""):
 NAV = [
     ("Start", ["", "agents/"]),
     ("Overview", ["overview/rationale/", "overview/logo/", "overview/colour/", "overview/type/", "overview/layout/", "overview/iconography/", "overview/illustration/", "overview/photography/", "overview/motion/", "overview/product-ui/", "overview/data-viz/", "overview/voice/"]),
-    ("Resources", ["resources/logos/", "resources/fonts/", "resources/colour/", "resources/library/", "resources/prompts/", "resources/illustrations/", "resources/icons/", "resources/photography/", "resources/figures/", "resources/motion/", "resources/product/films/", "resources/product/stills/", "resources/social/", "resources/templates/", "resources/email-signature/"]),
+    ("Resources", ["resources/logos/", "resources/fonts/", "resources/colour/", "resources/library/", "resources/prompts/", "resources/illustrations/", "resources/icons/", "resources/photography/", "resources/figures/", "resources/motion/", "resources/product/films/", "resources/product/stills/", "resources/skills/", "resources/social/", "resources/templates/", "resources/email-signature/"]),
     ("Components", "COMPONENTS"),
     ("Examples", ["examples/kit/", "examples/website/", "examples/dashboard/", "examples/deck/", "examples/social/", "examples/report/"]),
 ]

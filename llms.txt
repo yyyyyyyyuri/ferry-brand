@@ -70,6 +70,7 @@ Start with https://yyyyyyyyuri.github.io/ferry-brand/design.md. Build with https
 - [Email signature](https://yyyyyyyyuri.github.io/ferry-brand/resources/email-signature/): Fill in your details, then copy the signature into Gmail, Outlook or Apple Mail.
 - [Image library](https://yyyyyyyyuri.github.io/ferry-brand/resources/library/): Every Ferry drawing, icon and photograph, tagged, with where it is used and the prompt that makes more.
 - [Image prompts](https://yyyyyyyyuri.github.io/ferry-brand/resources/prompts/): The five prompts behind every Ferry image, ready to copy into Gemini, with a builder that fills in the blanks.
+- [Skills](https://yyyyyyyyuri.github.io/ferry-brand/resources/skills/): Claude Code skills that make Ferry figures, brand films and product films the Ferry way.
 
 ## Components
 

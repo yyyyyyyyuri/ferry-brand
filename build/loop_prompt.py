@@ -1,74 +1,56 @@
 """The brand film recipe: one prompt an AI coding agent can follow to make a new Ferry film in the
 style of the conference loop. The agent asks the brief questions first, then makes stills, then the film."""
 from kit import SITE
-from gems import GEMS, usable
 
-PROMPT = f"""You are making a silent brand film for Ferry, the AI for industrial operations, in the style of the Ferry conference loop. The film is made from Ferry illustrations and photographs, made with the Ferry image prompts below, and brought to life with code: a camera that moves over them, dissolves into dots, layers of data, and cuts. Nothing is filmed and nothing is a generic 3D render.
+PROMPT = f"""You are making a silent brand film for Ferry, the AI for industrial operations, the way the Ferry conference loop was made: Ferry 3D objects, drawn in the Ferry illustration style, and one camera moving around them. No dots, no fades, no generic 3D render, no words unless I give them.
 
 Before you start, read these:
 - Brand rules for agents: {SITE}/design.md
-- The conference loop, the reference for the look, the pace and the camera: {SITE}/media/motion/ferry-conference-loop.mp4 (pull frames from it and look at them)
-- The image library, Ferry visuals you can reuse as they are: {SITE}/resources/library/
-- Product films you can place on screens: {SITE}/resources/product/films/
+- The conference loop, the reference for the camera and the pace: {SITE}/media/motion/ferry-conference-loop.mp4 (pull frames from it and look at them)
+- The Ferry figure skill, which builds the 3D objects: {SITE}/resources/skills/ (install ferry-figure; if you can't install it, download it and follow its SKILL.md by hand)
+- The live figures, examples of finished objects: {SITE}/resources/figures/
 
 STEP 1. ASK ME FIRST
 Ask me these questions, all in one message, and wait for my answers. Suggest a default for each one so I can just say "yes".
-1. What do you want to show? A place (a dairy plant, a refinery, a port), a story (a problem and how Ferry solves it), a product feature, or a mix.
-2. What is it for and where will it play? A booth TV, a keynote screen, the website, social, a sales deck.
+1. What do you want to show? One object (a valve, a filler, a pump) or a small group (a unit with its pipes and tanks).
+2. Where will it play? A booth TV, a keynote screen, the website, social, a deck.
 3. How long should it be, and should it loop?
 4. How energetic should it be? Calm, medium or punchy.
-5. Words on screen? The default is none: the pictures carry it. If I want words, I paste them.
-6. Format: 16:9 at 1920×1080, 4:5 or 9:16 for social, or something else.
-7. Anything it must include or avoid: product films, a logo end card, a call to action.
-Then write back a short plan: the beats in order with rough timings, the camera move for each beat, and the visuals each beat needs. Wait for my OK.
+5. The camera: orbit around it, push in to one part, pull out from one part to the whole, or a mix. Suggest one.
+6. Format: 16:9 at 1920×1080, 4:5 or 9:16 for social.
+Then write back a short plan: the object or objects, which part is sage, and the camera path as keys (time, azimuth, elevation, zoom, what is at the centre of the frame). Wait for my OK.
 
-STEP 2. THE VISUALS
-List every visual the film needs. For each one, first look in the image library: reuse a Ferry image when one fits. For the rest, write the filled-in Ferry image prompt (from the end of this message: Cutaway, Exploded, Object, Icon or Photograph), with the subject in the square brackets.
-- Ask before generating anything: generation costs credits. If you can make images, generate one first and show it to me before the rest. If you can't, give me the filled prompts and I will generate them (Gemini or another image model) and put the files in a folder for you.
-- Plan the visuals for the camera: a wide cutaway of the whole place plus close-ups of the parts you will zoom into, drawn at the same angle so one can dissolve into the other; parts that will move or separate as their own images on plain stone so you can cut them out.
-- Pick drawings that are mostly white and taupe with sage on one part; a drawing with sage everywhere reads too loud on screen.
-- Every visual is in the Ferry style: isometric at 30 degrees, light from the upper left, warm white #FCFCF4, taupe #B3AAA3, ink #2B2C30, one part in sage. If a generated image misses the style, regenerate it; never restyle it with filters.
+STEP 2. THE OBJECTS
+Build each object with the ferry-figure skill: an isometric object of flat faces, lit from the upper left, warm white #FCFCF4, taupe #B3AAA3, ink #2B2C30 outline and side planes, one part in sage #91A389, ground #ECE9E4. Follow the skill's rules and run its checks. Give each object the real features that make it what it is (flanges, bolts, handwheels, ladders, supports), so it holds up in a close-up. Show me each object at rest before you move on.
 
 STEP 3. STILLS
-Make one still frame for every beat from those visuals, at the final size, and show them to me as a contact sheet. Do not animate anything until I approve the stills.
+Make one still for each camera key, at the final size, and show them to me as a contact sheet. Do not animate anything until I approve the stills.
 
 STEP 4. THE FILM
-Build a playable animatic in one HTML page: a deterministic frame(t) function, a play bar, and each section in its own block so one section can change length without moving the others. When I approve it, export it frame by frame (never screen-record in real time): 60 fps, H.264 at CRF 17, plus a small review copy under 25 MB. Send me the stills, then the animatic, then the MP4, and say what you could not do.
+Build one HTML page that loads the kernel and the objects and draws the frame for any time t from the camera keys: a deterministic frame(t) and a play bar. Render it frame by frame (never screen-record in real time): 60 fps, H.264 at CRF 17, plus a small review copy under 25 MB. Send me the stills, then the page, then the MP4, and say what you could not do.
 
 THE CAMERA
-- The camera is a 2D transform over a large canvas where the visuals sit at their real relative sizes, so everything stays in the isometric angle of the drawings. No perspective, no tilting the drawings.
-- Play with scale. The signature move: start locked on one small part (a button, a valve) filling the frame, hold, then pull out on a constant logarithmic zoom to the unit, the plant, the whole site. Use the close-up and the wide image and dissolve between them at the moment they line up. Never enlarge a drawing past about 1.5 times its own resolution: if the library has no close-up, the close-up is a visual to generate.
-- Pans run along the isometric axes, never straight up or across.
-- Jump cuts between parts of the place, about 2.5 s each, each part drifting slowly with its tag in DM Mono pinned at the centre of the frame.
-- Depth: put cut-out parts on their own layers and move them slightly faster than the background; blur the layers far from the subject a little (7 px at most at 1080).
-- Every move uses one curve, cubic-bezier(.65,0,.35,1), or a constant logarithmic zoom. No shake, no flashes.
-- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0 (the grain is the only thing allowed to differ). A loop usually ends by zooming back into the part it started on.
-
-FROM THE PHYSICAL TO WHAT THE AI SEES
-This is the heart of the Ferry film. Two worlds: paper (the illustrations, on stone) and ink (what Ferry sees, on ink #2B2C30).
-- Dots: when the drawing turns into what Ferry sees, the ground turns from stone to ink and the drawing's pixels become small paper-coloured dots, so the picture dissolves into a drifting field and can rebuild into another picture. Keep the field sparse and varied (a few thousand dots, slightly different sizes and brightness), and give the drift a direction, never random noise.
-- Wireframe: trace the edges of an illustration into fine paper lines on ink: the same place as a technical drawing.
-- Layers of data on the wireframe, one at a time, each at its real position: instrument tags, flow along the pipes, control loops, alarms. Sage marks only what matters: the active tag, the path being traced.
-- Cards (icon, title, one line) come in one at a time with a short sage sweep.
-- Product films play full frame on a dark ground.
+- The camera is the kernel's own camera, Cam(azimuth, k, scale), driven from frame(t). If a figure fixes its camera when it mounts, wrap HL.Cam so frame(t) supplies the azimuth, k and scale, and redraw every frame. The pointer is not used; the objects stay in their rest pose unless the plan says a part moves.
+- Orthographic, as the kernel draws it. No perspective.
+- Elevation around 30 degrees (k about 0.5). Azimuth turns the object; orbits go clockwise seen from above.
+- Camera keys are joined with a smooth spline (Catmull-Rom), so the camera never stops dead between keys. A single move uses one curve, cubic-bezier(.65,0,.35,1).
+- Zoom changes on a logarithmic scale, so a pull-out from a button to the whole unit feels constant.
+- The moves that worked: start locked on one small part filling the frame, hold 1.5 s, then pull out to the whole object while turning slowly; orbit a part at about 5 degrees a second; push in to the sage part; hold wide at the end.
+- If it loops, the frame after the last one is the first frame: render frames 0 to N-1 so that frame N would equal frame 0. A loop usually ends by turning and zooming back into where it started.
 
 THE GRADE
-A light handheld drift made of a few slow sines (zero at the loop point), a faint bloom on the lightest areas and fine film grain (about 3% luminance noise, changing every frame). No vignette, no focus pulls, no colour filters on the drawings. The Ferry logo sits small in one corner: dark on stone, light on ink, crossfading when the ground changes.
+On every frame: a light handheld drift made of a few slow sines keyed to film time (zero at the loop point), a faint bloom on the lightest areas, fine film grain (about 3% luminance noise, changing every frame; the grain is the only thing allowed to differ at the loop point). No vignette, no focus pulls, no shake, no flashes, no colour filters. The Ferry logo, if wanted, sits small in one corner.
 
 ENERGY
-- Calm: holds of 4 s or more, slow pulls, cuts every 5 to 8 s.
-- Medium: cuts every 3 to 5 s.
-- Punchy: cuts every 1.5 to 3 s, faster pulls. Still no flashes or shake.
-- Short films (under 15 s): one idea, one move or two, holds scaled down in proportion.
+- Calm: one long move, holds of 4 s or more, about 10 degrees of orbit a beat.
+- Medium: a move every 3 to 5 s, orbits at about 5 degrees a second.
+- Punchy: cuts between camera paths every 1.5 to 3 s, faster moves. Still no flashes or shake.
+- Short films (under 15 s): one object, one or two moves.
 
 RULES
-- Everything is fictional: plants, lines, tags and numbers. No customer names or logos, no real figures, no competitor or AI model names.
-- Words on screen only if I gave them. Headlines in Montagu Slab 400, sentence case, fully on screen for at least 2 s. No em dashes, no leading zeros, no eyebrow labels.
-- Colours only from design.md: ink is the darkest, sage is the one signal colour, red only means stopped.
-
-THE FERRY IMAGE PROMPTS
-Use these as they are; only replace the words in square brackets.
-""" + "".join(f"\n--- {g['title'].upper()} ---\n{usable(g)}\n" for g in GEMS if g['key'] in ('cutaway', 'exploded', 'object', 'icon', 'photo'))
+- Everything is fictional: plants, lines, tags and numbers. No customer names or logos, no competitor or AI model names.
+- Words on screen only if I gave them: Montagu Slab 400, sentence case, at least 2 s on screen. No em dashes, no leading zeros, no eyebrow labels.
+- Colours only from the figure palette and design.md. Sage on one part only."""
 
 
 PRODUCT_PROMPT = f"""You are making a silent product film for Ferry, the AI for industrial operations: the Ferry product at work on a fictional line, in the style of the Ferry product films. Nothing is screen-recorded. You hand-build the product screen as an HTML page driven by a time function, render it frame by frame with Playwright, and export an MP4.
@@ -77,6 +59,7 @@ Before you start, read these:
 - Brand rules for agents: {SITE}/design.md
 - The product films, the reference for the look and the motion: {SITE}/resources/product/films/ (the Supply plan film is the approved model)
 - How the product looks: {SITE}/overview/product-ui/
+- If you have the ferry-demo-film skill ({SITE}/resources/skills/), use it: it holds the full screen and motion system. This prompt is the short version.
 - The Ferry mark for the top bar: {SITE}/assets/logo/ferry-mark-dark.svg
 
 STEP 1. ASK ME FIRST

@@ -84,10 +84,9 @@ module.exports = { theme: { extend: ferry } }""", lang="js")),
     cp = copytext(PROMPT, "Copy prompt").replace("data-copy-text", 'data-copy-label="Prompt copied" data-copy-text', 1)
     pr = f'<div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0">{cp}</div><pre>{E(PROMPT)}</pre></div>'
     body = (sec("Conference loop", conf, sub="Silent, 1920×1080, loops with no seam: the last frame is the first.")
-            + sec("Make a film like it", '<p class="g-lede">This prompt holds everything we learned making the conference loop: the camera, the move from the physical plant to what Ferry sees, the grade and the way of working. It carries the Ferry image prompts too, so the agent makes every visual in the Ferry style or reuses one from the image library. Copy it and paste it into Claude Code or another AI coding agent. It asks what to show, how long and how energetic the film should be, lists the visuals it needs, then makes stills for your approval, then the film.</p>' + pr
+            + sec("Make a film like it", '<p class="g-lede">This prompt is how the conference loop was made: Ferry 3D objects, built with the <a class=ferry-link href=~/resources/skills/>ferry-figure skill</a>, and one camera moving around them. Copy it and paste it into Claude Code or another AI coding agent, or install the ferry-brand-film skill, which holds the same recipe. It asks what to show, how long and how energetic the film should be and how the camera moves, then shows the objects and stills for your approval before the film.</p>' + pr
                   + rules(["<b>Stills first.</b> The agent shows a contact sheet before any animation. Approve the look, then the motion.",
-                           "<b>Images cost credits.</b> The agent asks before it generates, and makes one first.",
-                           "<b>Words are drafts</b> until the brand team approves them.",
+                                                      "<b>Words are drafts</b> until the brand team approves them.",
                            "<b>Check it on the real screen</b> before the event: headlines should read from 5 metres."]),
                   sub="Copy the prompt, paste it into an AI coding agent, answer its questions.", id="make")
             + sec("Website loops", grid(loops, 2), sub="Silent loops. They play on this page when you scroll to them.")
@@ -107,7 +106,7 @@ module.exports = { theme: { extend: ferry } }""", lang="js")),
         lines.append(h3(lt) + grid(tiles, 4))
     from loop_prompt import PRODUCT_PROMPT
     cp2 = copytext(PRODUCT_PROMPT, "Copy prompt").replace("data-copy-text", 'data-copy-label="Prompt copied" data-copy-text', 1)
-    make = sec("Make a film like these", '<p class="g-lede">This prompt holds everything we learned making the product films: the screen, the camera, the motion and the way of working. Copy it and paste it into Claude Code or another AI coding agent. It asks you what to show, the story, how long and how energetic the film should be, then makes stills for your approval, then the film.</p>'
+    make = sec("Make a film like these", '<p class="g-lede">This prompt holds everything we learned making the product films: the screen, the camera, the motion and the way of working. Copy it and paste it into Claude Code or another AI coding agent, or install the <a class=ferry-link href=~/resources/skills/>ferry-demo-film skill</a>, which holds the full version. It asks what to show, the story, how long and how energetic the film should be, then makes stills for your approval, then the film.</p>'
                 + f'<div class="g-prompt g-prompt--full"><div class="g-acts" style="margin:0">{cp2}</div><pre>{E(PRODUCT_PROMPT)}</pre></div>'
                 + rules(["<b>Stills first.</b> The agent shows key frames before the full render. Approve the look, then the motion.", "<b>Words are drafts</b> until the brand team approves them.", "<b>Fictional only.</b> Every line, plant and number is made up."]),
                 sub="Copy the prompt, paste it into an AI coding agent, answer its questions.", id="make")
