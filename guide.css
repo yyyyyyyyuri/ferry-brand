@@ -2,7 +2,7 @@
 html { scroll-padding-top: 24px; }
 body { margin: 0; overflow-x: clip; }
 .g-shell { display: grid; grid-template-columns: 272px minmax(0, 1fr); min-height: 100vh; }
-.g-side { position: sticky; top: 0; height: 100vh; overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 18px; padding: 22px 14px 20px; border-right: 1px solid var(--rule); background: var(--canvas); scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+.g-side { position: sticky; top: 0; height: 100vh; overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 18px; padding: 22px 14px 72px; border-right: 1px solid var(--rule); background: var(--canvas); scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
 .g-brand { display: flex; align-items: center; gap: 12px; padding: 0 8px; text-decoration: none; color: inherit; }
 .g-brand img { height: 22px; width: auto; display: block; }
 .g-brand span { padding-top: 4px; font: 500 11px/1 var(--font-mono); letter-spacing: .5px; text-transform: uppercase; color: var(--text-muted); }
@@ -26,8 +26,9 @@ body { margin: 0; overflow-x: clip; }
 .g-nav details[open] > summary::after { content: "−"; }
 .g-nav details > summary:hover { background: var(--btn2-bg-hover); color: var(--text-ink); }
 .g-nav details ul { padding-left: 8px; margin-bottom: 4px; }
-.g-modes { margin-top: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; padding: 3px; border-radius: var(--radius); background: var(--btn2-bg); }
-.g-modes button { all: unset; display: grid; place-items: center; min-height: 32px; border-radius: 3px; color: var(--text-muted); font: 500 11px/1 var(--font-mono); letter-spacing: .5px; text-transform: uppercase; cursor: pointer; }
+/* colour mode: pinned to the corner, always on screen */
+.g-modes { position: fixed; left: 14px; bottom: 14px; z-index: 40; display: grid; grid-template-columns: repeat(3, 32px); gap: 2px; padding: 3px; border-radius: var(--radius); background: var(--surface-card); box-shadow: inset 0 0 0 1px var(--rule), 0 4px 14px rgba(43,44,48,.08); }
+.g-modes button { all: unset; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 3px; color: var(--text-muted); font: 500 11px/1 var(--font-mono); letter-spacing: .5px; text-transform: uppercase; cursor: pointer; }
 .g-modes button[aria-pressed="true"] { background: var(--btn-bg); color: var(--btn-fg); }
 .g-modes button:focus-visible { outline: 2px solid var(--mark); outline-offset: 1px; }
 .g-menu { display: none; }
@@ -162,10 +163,10 @@ pre.g-code { margin: 0; padding: 18px 20px; overflow-x: auto; background: #10131
   .g-side .g-search { width: 40px; height: 40px; padding: 0; justify-content: center; margin-left: auto; }
   .g-side .g-search span, .g-side .g-search .ferry-kbd { display: none; }
   .g-menu { display: inline-flex; }
-  .g-nav, .g-modes { display: none; }
+  .g-nav { display: none; }
+  .g-modes { left: auto; right: 14px; }
   .g-side.is-open { flex-wrap: wrap; height: 100dvh; overflow: auto; align-content: flex-start; }
   .g-side.is-open .g-nav { display: grid; flex: 1 1 100%; padding-top: 8px; }
-  .g-side.is-open .g-modes { display: grid; flex: 1 1 100%; }
   .g-main { padding-top: 32px; }
   .g-spec { grid-template-columns: 1fr; gap: 10px; }
   .g-dos { grid-template-columns: 1fr; }

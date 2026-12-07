@@ -3829,7 +3829,7 @@
    "path": "examples/dashboard/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17324,
+   "bytes": 18140,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/dashboard/index.html"
   },
@@ -3845,7 +3845,7 @@
    "path": "examples/deck/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 18426,
+   "bytes": 19242,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/deck/index.html"
   },
@@ -3861,7 +3861,7 @@
    "path": "examples/kit/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 51265,
+   "bytes": 52081,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/kit/index.html"
   },
@@ -3877,7 +3877,7 @@
    "path": "examples/report/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 16503,
+   "bytes": 17319,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/report/index.html"
   },
@@ -3893,7 +3893,7 @@
    "path": "examples/social/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17932,
+   "bytes": 18748,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/social/index.html"
   },
@@ -3909,7 +3909,7 @@
    "path": "examples/website/index.html",
    "group": "examples",
    "format": "html",
-   "bytes": 17199,
+   "bytes": 18015,
    "use": "Standalone example pages built only with ferry.css and ferry.js.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/examples/website/index.html"
   },
@@ -3925,7 +3925,7 @@
    "path": "components/alert/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15321,
+   "bytes": 16137,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/alert/index.html"
   },
@@ -3941,7 +3941,7 @@
    "path": "components/avatar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12432,
+   "bytes": 13248,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/avatar/index.html"
   },
@@ -3957,7 +3957,7 @@
    "path": "components/badge/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15895,
+   "bytes": 16711,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/badge/index.html"
   },
@@ -3973,7 +3973,7 @@
    "path": "components/breadcrumb/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12156,
+   "bytes": 12972,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/breadcrumb/index.html"
   },
@@ -3989,7 +3989,7 @@
    "path": "components/browser-frame/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13549,
+   "bytes": 14365,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/browser-frame/index.html"
   },
@@ -4005,7 +4005,7 @@
    "path": "components/button/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 20717,
+   "bytes": 21533,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/button/index.html"
   },
@@ -4013,7 +4013,7 @@
    "path": "components/button-group/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15223,
+   "bytes": 16039,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/button-group/index.html"
   },
@@ -4037,7 +4037,7 @@
    "path": "components/calendar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12011,
+   "bytes": 12827,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/calendar/index.html"
   },
@@ -4053,7 +4053,7 @@
    "path": "components/card/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 17006,
+   "bytes": 17822,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/card/index.html"
   },
@@ -4069,7 +4069,7 @@
    "path": "components/chart/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16642,
+   "bytes": 17458,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/chart/index.html"
   },
@@ -4085,7 +4085,7 @@
    "path": "components/checkbox/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15498,
+   "bytes": 16314,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/checkbox/index.html"
   },
@@ -4101,7 +4101,7 @@
    "path": "components/chip/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18996,
+   "bytes": 19812,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/chip/index.html"
   },
@@ -4117,7 +4117,7 @@
    "path": "components/choice-cards/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14567,
+   "bytes": 15383,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/choice-cards/index.html"
   },
@@ -4133,7 +4133,7 @@
    "path": "components/collapsible/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13930,
+   "bytes": 14746,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/collapsible/index.html"
   },
@@ -4149,7 +4149,7 @@
    "path": "components/combobox/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16809,
+   "bytes": 17625,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/combobox/index.html"
   },
@@ -4165,7 +4165,7 @@
    "path": "components/command/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15462,
+   "bytes": 16278,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/command/index.html"
   },
@@ -4181,7 +4181,7 @@
    "path": "components/context-menu/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14478,
+   "bytes": 15294,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/context-menu/index.html"
   },
@@ -4197,7 +4197,7 @@
    "path": "components/cta-band/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12729,
+   "bytes": 13545,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/cta-band/index.html"
   },
@@ -4213,7 +4213,7 @@
    "path": "components/data-table/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18078,
+   "bytes": 18894,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/data-table/index.html"
   },
@@ -4229,7 +4229,7 @@
    "path": "components/date-picker/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13059,
+   "bytes": 13875,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/date-picker/index.html"
   },
@@ -4245,7 +4245,7 @@
    "path": "components/dialog/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 19969,
+   "bytes": 20785,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/dialog/index.html"
   },
@@ -4261,7 +4261,7 @@
    "path": "components/dropdown-menu/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16154,
+   "bytes": 16970,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/dropdown-menu/index.html"
   },
@@ -4277,7 +4277,7 @@
    "path": "components/empty-state/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14554,
+   "bytes": 15370,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/empty-state/index.html"
   },
@@ -4293,7 +4293,7 @@
    "path": "components/field/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 18950,
+   "bytes": 19766,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/field/index.html"
   },
@@ -4309,7 +4309,7 @@
    "path": "components/figure/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11836,
+   "bytes": 12652,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/figure/index.html"
   },
@@ -4325,7 +4325,7 @@
    "path": "components/flag/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 11618,
+   "bytes": 12434,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/flag/index.html"
   },
@@ -4341,7 +4341,7 @@
    "path": "components/footer/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15790,
+   "bytes": 16606,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/footer/index.html"
   },
@@ -4357,7 +4357,7 @@
    "path": "components/illustration-card/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13447,
+   "bytes": 14263,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/illustration-card/index.html"
   },
@@ -4373,7 +4373,7 @@
    "path": "components/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 19708,
+   "bytes": 20524,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/index.html"
   },
@@ -4381,7 +4381,7 @@
    "path": "components/input-otp/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13542,
+   "bytes": 14358,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/input-otp/index.html"
   },
@@ -4397,7 +4397,7 @@
    "path": "components/item/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15089,
+   "bytes": 15905,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/item/index.html"
   },
@@ -4413,7 +4413,7 @@
    "path": "components/kbd/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12321,
+   "bytes": 13137,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/kbd/index.html"
   },
@@ -4429,7 +4429,7 @@
    "path": "components/lift/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14311,
+   "bytes": 15127,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/lift/index.html"
   },
@@ -4445,7 +4445,7 @@
    "path": "components/logo/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13073,
+   "bytes": 13889,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/logo/index.html"
   },
@@ -4461,7 +4461,7 @@
    "path": "components/marker/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13244,
+   "bytes": 14060,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/marker/index.html"
   },
@@ -4477,7 +4477,7 @@
    "path": "components/message-thread/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13301,
+   "bytes": 14117,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/message-thread/index.html"
   },
@@ -4493,7 +4493,7 @@
    "path": "components/metric/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16236,
+   "bytes": 17052,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/metric/index.html"
   },
@@ -4509,7 +4509,7 @@
    "path": "components/nav/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14246,
+   "bytes": 15062,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/nav/index.html"
   },
@@ -4525,7 +4525,7 @@
    "path": "components/page-hero/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12448,
+   "bytes": 13264,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/page-hero/index.html"
   },
@@ -4541,7 +4541,7 @@
    "path": "components/pagination/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13208,
+   "bytes": 14024,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/pagination/index.html"
   },
@@ -4557,7 +4557,7 @@
    "path": "components/popover/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12846,
+   "bytes": 13662,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/popover/index.html"
   },
@@ -4573,7 +4573,7 @@
    "path": "components/progress/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14352,
+   "bytes": 15168,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/progress/index.html"
   },
@@ -4589,7 +4589,7 @@
    "path": "components/radio/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13239,
+   "bytes": 14055,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/radio/index.html"
   },
@@ -4605,7 +4605,7 @@
    "path": "components/resizable/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13144,
+   "bytes": 13960,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/resizable/index.html"
   },
@@ -4621,7 +4621,7 @@
    "path": "components/scroll-area/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13322,
+   "bytes": 14138,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/scroll-area/index.html"
   },
@@ -4637,7 +4637,7 @@
    "path": "components/section-header/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14279,
+   "bytes": 15095,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/section-header/index.html"
   },
@@ -4653,7 +4653,7 @@
    "path": "components/select/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12944,
+   "bytes": 13760,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/select/index.html"
   },
@@ -4669,7 +4669,7 @@
    "path": "components/sheet/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 15788,
+   "bytes": 16604,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/sheet/index.html"
   },
@@ -4685,7 +4685,7 @@
    "path": "components/sidebar/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13844,
+   "bytes": 14660,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/sidebar/index.html"
   },
@@ -4701,7 +4701,7 @@
    "path": "components/skeleton/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12539,
+   "bytes": 13355,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/skeleton/index.html"
   },
@@ -4717,7 +4717,7 @@
    "path": "components/slider/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13319,
+   "bytes": 14135,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/slider/index.html"
   },
@@ -4733,7 +4733,7 @@
    "path": "components/spinner/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12535,
+   "bytes": 13351,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/spinner/index.html"
   },
@@ -4749,7 +4749,7 @@
    "path": "components/state-rules/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 20006,
+   "bytes": 20822,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/state-rules/index.html"
   },
@@ -4765,7 +4765,7 @@
    "path": "components/steps/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13821,
+   "bytes": 14637,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/steps/index.html"
   },
@@ -4781,7 +4781,7 @@
    "path": "components/switch/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13333,
+   "bytes": 14149,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/switch/index.html"
   },
@@ -4797,7 +4797,7 @@
    "path": "components/table/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14907,
+   "bytes": 15723,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/table/index.html"
   },
@@ -4813,7 +4813,7 @@
    "path": "components/tabs/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 16502,
+   "bytes": 17318,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/tabs/index.html"
   },
@@ -4829,7 +4829,7 @@
    "path": "components/text-link/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14014,
+   "bytes": 14830,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/text-link/index.html"
   },
@@ -4845,7 +4845,7 @@
    "path": "components/textarea/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13113,
+   "bytes": 13929,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/textarea/index.html"
   },
@@ -4861,7 +4861,7 @@
    "path": "components/timeline/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13566,
+   "bytes": 14382,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/timeline/index.html"
   },
@@ -4877,7 +4877,7 @@
    "path": "components/toast/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13952,
+   "bytes": 14768,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/toast/index.html"
   },
@@ -4893,7 +4893,7 @@
    "path": "components/toggle/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 13183,
+   "bytes": 13999,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/toggle/index.html"
   },
@@ -4909,7 +4909,7 @@
    "path": "components/tooltip/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 12779,
+   "bytes": 13595,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/tooltip/index.html"
   },
@@ -4925,7 +4925,7 @@
    "path": "components/trace/index.html",
    "group": "components",
    "format": "html",
-   "bytes": 14956,
+   "bytes": 15772,
    "use": "One markdown file per component, for agents.",
    "url": "https://yyyyyyyyuri.github.io/ferry-brand/components/trace/index.html"
   },
