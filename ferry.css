@@ -1,0 +1,164 @@
+/* ferry.css — Ferry brand stylesheet, v1
+   Tokens: the semantic names from ferry-colour.tokens.json (Brand assets/Colour palette).
+   Dark values: taken from the dark sections of deployferry.io; see design.md "Colour".
+   Use only the classes and custom properties in this file. Never redeclare a token. */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&family=Montagu+Slab:opsz,wght@16..144,400;16..144,500&display=swap");
+
+.ferry {
+  /* palette: only for defining semantics below */
+  --stone-50: #FCFCF4; --stone-100: #F4F2EC; --stone-200: #ECE9E4; --stone-300: #D0CAC4;
+  --stone-400: #B3AAA3; --stone-500: #98918C; --stone-600: #7D7875; --stone-700: #615E5E;
+  --stone-800: #464547; --stone-900: #2B2C30; --stone-950: #101319;
+  --sage-100: #EFF3ED; --sage-200: #DEE6DB; --sage-400: #A9B9A2; --sage-500: #91A389;
+  --sage-600: #748B6A; --sage-700: #5B6F53; --sage-800: #41503A; --sage-900: #2D3928;
+  --terracotta-100: #F6EEEA; --terracotta-900: #3F2D22; --terracotta-400: #C8A692; --terracotta-600: #A46F51; --terracotta-700: #83583F;
+  --dustyblue-400: #9DB0BE; --dustyblue-600: #617E94; --dustyblue-700: #4C6475;
+  --white: #FFFFFF; --sand: #E5DDD5; --signal-red: #9B3A2A;
+
+  /* semantics: the only names UI code uses */
+  --canvas: var(--stone-100);
+  --surface-card: var(--white);
+  --surface-paper: var(--stone-50);
+  --surface-sand: var(--sand);
+  --ink: var(--stone-900);
+  --ink-deep: var(--stone-950);
+  --text-ink: var(--stone-900);
+  --text-muted: var(--stone-700);
+  --disabled: var(--stone-500);
+  --text-on-dark: var(--stone-50);
+  --rule: var(--stone-200);
+  --border: var(--stone-300);
+  --border-strong: var(--stone-400);
+  --action: var(--stone-900);
+  --action-text: var(--stone-50);
+  --action-hover: var(--sage-700);
+  --mark: var(--sage-700);
+  --mark-strong: var(--sage-800);
+  --brand-field: var(--sage-600);
+  --mark-on-ink: var(--sage-400);
+  --mark-wash: var(--sage-100);
+  --mark-wash-border: var(--sage-200);
+  --annotation: var(--terracotta-600);
+  --annotation-strong: var(--terracotta-700);
+  --note-wash: var(--terracotta-100);
+  --data: var(--dustyblue-600);
+  --data-text: var(--dustyblue-700);
+  --state-success: var(--sage-700);
+  --state-warning: var(--terracotta-700);
+  --state-error: var(--signal-red);
+  --footer-field: var(--sage-400);
+  --lift-shadow: var(--terracotta-600);
+
+  /* type */
+  --font-slab: "Montagu Slab", Georgia, serif;
+  --font-sans: Figtree, system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+
+  /* shape */
+  --radius: 4px;
+  --radius-pill: 999px;
+  --hairline: 1px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+
+  color-scheme: light;
+  background: var(--canvas);
+  color: var(--text-ink);
+  font: 400 18px/1.45 var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* dark ground: the site's ink sections */
+.ferry.dark, .ferry .on-ink {
+  color-scheme: dark;
+  --canvas: var(--stone-900);
+  --surface-card: var(--stone-900);
+  --surface-paper: var(--stone-800);
+  --surface-sand: var(--stone-800);
+  --text-ink: var(--stone-50);
+  --text-muted: var(--stone-300);
+  --disabled: var(--stone-600);
+  --rule: var(--stone-800);
+  --border: var(--stone-600);
+  --border-strong: var(--stone-500);
+  --action: var(--stone-50);
+  --action-text: var(--stone-900);
+  --action-hover: var(--sage-400);
+  --mark: var(--sage-400);
+  --mark-strong: var(--sage-200);
+  --mark-wash: var(--sage-900);
+  --mark-wash-border: var(--sage-800);
+  --annotation: var(--terracotta-400);
+  --annotation-strong: var(--terracotta-400);
+  --note-wash: var(--terracotta-900);
+  --data: var(--dustyblue-400);
+  --data-text: var(--dustyblue-400);
+  --lift-shadow: var(--sage-400);
+}
+.ferry .on-ink { background: var(--canvas); color: var(--text-ink); }
+@media (prefers-color-scheme: dark) {
+  .ferry.system:not(.light) { color-scheme: dark; }
+  .ferry.system:not(.light) {
+    --canvas: var(--stone-900); --surface-card: var(--stone-900); --surface-paper: var(--stone-800);
+    --surface-sand: var(--stone-800); --text-ink: var(--stone-50); --text-muted: var(--stone-300);
+    --disabled: var(--stone-600); --rule: var(--stone-800); --border: var(--stone-600);
+    --border-strong: var(--stone-500); --action: var(--stone-50); --action-text: var(--stone-900);
+    --action-hover: var(--sage-400); --mark: var(--sage-400); --mark-strong: var(--sage-200);
+    --mark-wash: var(--sage-900); --mark-wash-border: var(--sage-800); --annotation: var(--terracotta-400);
+    --annotation-strong: var(--terracotta-400); --note-wash: var(--terracotta-900); --data: var(--dustyblue-400); --data-text: var(--dustyblue-400);
+    --lift-shadow: var(--sage-400);
+  }
+}
+
+/* type */
+.ferry-display { font: 400 clamp(36px, 4.2vw, 48px)/1 var(--font-slab); letter-spacing: -0.04em; text-wrap: balance; margin: 0; }
+.ferry-h1 { font: 400 clamp(30px, 3.4vw, 40px)/1 var(--font-slab); letter-spacing: -0.043em; text-wrap: balance; margin: 0; }
+.ferry-h2 { font: 500 clamp(26px, 2.6vw, 32px)/1.1 var(--font-slab); letter-spacing: -0.03em; text-wrap: balance; margin: 0; }
+.ferry-h3 { font: 500 24px/1.2 var(--font-slab); letter-spacing: -0.04em; margin: 0; }
+.ferry-lead { font: 400 22px/1.4 var(--font-sans); color: var(--text-ink); max-width: 36rem; }
+.ferry-body { font: 400 18px/1.45 var(--font-sans); max-width: 40rem; }
+.ferry-small { font: 400 15px/1.5 var(--font-sans); color: var(--text-muted); }
+.ferry-label { font: 400 11px/1.5 var(--font-mono); letter-spacing: 0.02em; text-transform: uppercase; }
+.ferry-num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* links */
+.ferry-link { color: var(--mark); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.ferry-link:hover { color: var(--mark-strong); }
+.ferry-cta { display: inline-flex; gap: 10px; align-items: center; font: 500 14px/1 var(--font-mono); letter-spacing: 0.043em; text-transform: uppercase; color: var(--text-ink); text-decoration: none; }
+.ferry-cta::after { content: "→"; transition: transform .45s var(--ease); }
+.ferry-cta:hover::after { transform: translateX(4px); }
+.on-ink .ferry-cta, .ferry.dark .ferry-cta { color: var(--mark-on-ink); }
+
+/* buttons: pill, label then a trailing arrow badge */
+.ferry-btn { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 6px 0 20px; border-radius: var(--radius-pill); border: var(--hairline) solid var(--action); background: var(--action); color: var(--action-text); font: 500 14px/1 var(--font-mono); letter-spacing: 0.043em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background .3s var(--ease), border-color .3s var(--ease); }
+.ferry-btn::after { content: "→"; display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--radius-pill); background: var(--action-text); color: var(--action); font-size: 14px; transition: transform .45s var(--ease); }
+.ferry-btn:hover, .ferry-btn:focus-visible { background: var(--action-hover); border-color: var(--action-hover); }
+.ferry-btn:hover::after { transform: translateX(2px); }
+.ferry-btn--secondary { background: transparent; color: var(--text-ink); border-color: var(--border); }
+.ferry-btn--secondary::after { background: var(--action); color: var(--action-text); }
+.ferry-btn--secondary:hover { background: transparent; border-color: var(--text-ink); }
+.ferry-btn--plain { padding: 0 20px; }
+.ferry-btn--plain::after { display: none; }
+.ferry-btn:focus-visible, .ferry-link:focus-visible, .ferry-cta:focus-visible { outline: 2px solid var(--mark); outline-offset: 3px; }
+
+/* badge */
+.ferry-badge { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: var(--radius-pill); background: var(--mark-wash); border: var(--hairline) solid var(--mark-wash-border); color: var(--mark-strong); font: 400 11px/1 var(--font-mono); letter-spacing: 0.02em; text-transform: uppercase; }
+.on-ink .ferry-badge, .ferry.dark .ferry-badge { background: transparent; border-color: var(--border); color: var(--mark-on-ink); }
+
+/* surfaces */
+.ferry-card { background: var(--surface-card); border-radius: var(--radius); padding: 28px; }
+.on-ink .ferry-card, .ferry.dark .ferry-card { border: var(--hairline) solid var(--border); }
+.ferry-band { background: var(--surface-sand); }
+.ferry-footer-field { background: var(--footer-field); color: var(--stone-900); border-radius: var(--radius); }
+.ferry-rule { border: 0; height: var(--hairline); background: var(--rule); margin: 0; }
+
+/* lift hover: 4px rise and a grainy shadow on a plate behind */
+.ferry-lift { position: relative; transition: transform .45s var(--ease); isolation: isolate; }
+.ferry-lift::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--lift-shadow); opacity: 0; transform: translate(0, 0); transition: opacity .45s var(--ease), transform .45s var(--ease); filter: url(#ferry-grain); }
+.ferry-lift:hover { transform: translateY(-4px); }
+.ferry-lift:hover::before { opacity: .42; transform: translate(6px, 10px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ferry *, .ferry *::before, .ferry *::after { transition: none !important; }
+  .ferry-lift:hover { transform: none; }
+}

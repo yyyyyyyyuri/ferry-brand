@@ -1,0 +1,19 @@
+# Ferry brand guide
+
+> The brand guide for Ferry, the applied AI laboratory for industrial operations: logo, colour, type, illustration, photography, components and writing rules.
+
+Start with https://brand.deployferry.io/design.md. Put ferry.css in any HTML you make and use only its classes and tokens. Every file is listed with its URL in https://brand.deployferry.io/catalog.json.
+
+## Rules
+- https://brand.deployferry.io/design.md: brand, priority order, set up, assets, colour, type, shape, components, writing
+- https://brand.deployferry.io/ferry.css: semantic colour tokens for light and dark (.ferry, .ferry.dark, .ferry.system, .on-ink), type classes, button, badge, card, lift
+
+## Assets
+- https://brand.deployferry.io/assets/logo/: ferry-logo-{dark,light,green}.svg/.png, ferry-mark-{dark,light,green}.svg
+- https://brand.deployferry.io/assets/icons/: ferry-icon-{alarm,cursor,document,gauge,lock}.webp
+- https://brand.deployferry.io/assets/illustrations/: ferry-illustration-cutaway-01..11, cutaway-11-a/b/c (build sequence), exploded-01..04
+- https://brand.deployferry.io/assets/photography/: ferry-photography-in-motion-01..04 (.jpg full, -preview.webp)
+- https://brand.deployferry.io/figures/: live HTML figures (rack, cabinet, shredder, survey, multitool)
+
+## Guide pages (https://brand.deployferry.io/#name)
+home, rationale, logo, colour, type, iconography, voice, illustration, photography, figures, templates, components, agents

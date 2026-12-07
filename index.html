@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferry Brand Guide</title>
+<link rel="stylesheet" href="ferry.css">
+<style>
+/* VOICE: a plant's service manual, calm and exact, ink on stone
+   IDEA: the Dex guide's structure in Ferry's own materials: one sidebar, a page per rule
+   PICTURE: the real files, shown big on their own grounds, each with copy and download
+   COLOUR and TYPE: stone canvas, ink text, one sage signal; Montagu Slab, Figtree, DM Mono
+   LAYOUT: 264px sidebar, 1040px content column, stacks to a top bar under 900px */
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;overflow-x:clip}
+a{color:inherit}
+.shell{display:grid;grid-template-columns:264px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--rule);padding:22px 16px 28px;display:flex;flex-direction:column;gap:18px;background:var(--canvas)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;padding:0 6px}
+.brand img{height:22px;width:auto}
+.brand span{font:400 11px/1.2 var(--font-mono);text-transform:uppercase;letter-spacing:.02em;color:var(--text-muted);padding-top:3px}
+.search{position:relative}
+.search input{width:100%;height:40px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-card);color:var(--text-ink);font:400 15px var(--font-sans);padding:0 44px 0 12px}
+.search input:focus{outline:2px solid var(--mark);outline-offset:1px}
+.search kbd{position:absolute;right:10px;top:11px;font:400 11px var(--font-mono);color:var(--disabled)}
+.nav h4{margin:0 6px 6px;font:400 11px/1.4 var(--font-mono);text-transform:uppercase;letter-spacing:.02em;color:var(--text-muted)}
+.nav ul{list-style:none;margin:0 0 18px;padding:0}
+.nav a{display:flex;align-items:center;min-height:34px;padding:0 8px;border-radius:var(--radius);font:400 15px var(--font-sans);text-decoration:none;color:var(--text-ink)}
+.nav a:hover{background:var(--rule)}
+.nav a[aria-current]{background:var(--surface-card);box-shadow:0 0 0 1px var(--rule)}
+.nav li[hidden]{display:none}
+.side-foot{margin-top:auto;padding:0 6px}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:3px;border-radius:var(--radius-pill);background:var(--rule)}
+.modes button{min-height:34px;border:0;border-radius:var(--radius-pill);background:transparent;color:var(--text-muted);font:500 11px var(--font-mono);text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+.modes button[aria-pressed=true]{background:var(--surface-card);color:var(--text-ink);box-shadow:0 0 0 1px var(--border)}
+.modes button:focus-visible{outline:2px solid var(--mark);outline-offset:1px}
+main{padding:56px clamp(20px,5vw,72px) 96px;max-width:1184px;width:100%}
+.crumb{font:400 11px var(--font-mono);text-transform:uppercase;letter-spacing:.02em;color:var(--text-muted);margin-bottom:14px}
+.lede{font:400 20px/1.45 var(--font-sans);color:var(--text-muted);max-width:40rem;margin:16px 0 0}
+section.s{margin-top:64px}
+section.s>h2{margin-bottom:8px}
+.sub{color:var(--text-muted);font-size:16px;max-width:42rem;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:20px}
+.tile{display:flex;flex-direction:column;gap:10px}
+.plate{position:relative;border-radius:var(--radius);background:var(--surface-card);aspect-ratio:var(--ar,16/10);display:grid;place-items:center;overflow:hidden;box-shadow:0 0 0 1px var(--rule)}
+.plate img{max-width:78%;max-height:78%;object-fit:contain}
+.plate.full img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:cover}
+.plate.ink{background:#2B2C30;box-shadow:none}.plate.stone{background:#F4F2EC}.plate.ground{background:#ECE9E4;box-shadow:none}.plate.sage{background:#A9B9A2;box-shadow:none}
+.tile h3{margin:4px 0 0;font:500 16px/1.3 var(--font-sans)}
+.tile p{margin:0;font-size:14px;line-height:1.45;color:var(--text-muted)}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.act{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border:1px solid var(--border);border-radius:var(--radius-pill);background:transparent;color:var(--text-ink);font:500 11px var(--font-mono);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;cursor:pointer}
+.act:hover{border-color:var(--text-ink)}
+.act:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.sw{border-radius:var(--radius);height:112px;box-shadow:0 0 0 1px var(--rule)}
+.swl{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-top:8px}
+.swl b{font:500 15px var(--font-sans)}
+.hex{font:400 12px var(--font-mono);color:var(--text-muted);white-space:nowrap}
+.tok{font:400 12px var(--font-mono);color:var(--mark)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:400 11px var(--font-mono);text-transform:uppercase;letter-spacing:.02em;color:var(--text-muted)}
+td code,.mono{font:400 13px var(--font-mono)}
+.chip{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:8px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.spec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.spec .meta{font:400 12px/1.6 var(--font-mono);color:var(--text-muted)}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:0;max-width:46rem}
+.rules li{padding:14px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.rules b{font-weight:600}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.say{border-radius:var(--radius);padding:22px;background:var(--surface-card)}
+.say .ferry-label{color:var(--text-muted);display:block;margin-bottom:10px}
+.say.no{background:transparent;box-shadow:inset 0 0 0 1px var(--border)}
+.say.no p{color:var(--text-muted)}
+.say p{margin:0 0 10px;font:500 20px/1.3 var(--font-slab);letter-spacing:-.02em}
+.qs{border-radius:var(--radius);background:var(--ink-deep);color:#ECE9E4;padding:20px 22px;margin-top:28px;max-width:46rem}
+.qs pre{margin:0 0 14px;white-space:pre-wrap;font:400 14px/1.6 var(--font-mono)}
+.qs .act{color:#FCFCF4;border-color:#615E5E}
+.explore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
+.ex{text-decoration:none;display:flex;flex-direction:column;gap:12px;border-radius:var(--radius)}
+.ex .plate{aspect-ratio:16/10}
+.ex h3{margin:0;font:500 22px/1.2 var(--font-slab);letter-spacing:-.03em}
+.ex p{margin:0;font-size:15px;color:var(--text-muted);line-height:1.45}
+.fig{aspect-ratio:1/1;border:0;width:100%;border-radius:var(--radius);background:#ECE9E4;display:block}
+.demo{border-radius:var(--radius);padding:32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;box-shadow:0 0 0 1px var(--rule);background:var(--canvas)}
+.demo.on-ink{box-shadow:none}
+pre.code{background:var(--ink-deep);color:#ECE9E4;border-radius:var(--radius);padding:16px 18px;overflow-x:auto;font:400 13px/1.6 var(--font-mono);margin:12px 0 0}
+.doc{max-height:560px;overflow:auto;white-space:pre-wrap;background:var(--surface-card);color:var(--text-ink);box-shadow:0 0 0 1px var(--rule);border-radius:var(--radius);padding:20px 22px;font:400 13px/1.65 var(--font-mono)}
+.note{font-size:14px;color:var(--text-muted);border-left:2px solid var(--annotation);padding:2px 0 2px 12px;max-width:44rem}
+.prop{display:inline-block;margin-left:8px;font:400 10px/1 var(--font-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--annotation-strong);border:1px solid var(--annotation);border-radius:var(--radius-pill);padding:4px 7px;vertical-align:3px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--text-ink);color:var(--canvas);padding:10px 16px;border-radius:var(--radius-pill);font:500 12px var(--font-mono);text-transform:uppercase;letter-spacing:.04em;transition:.3s var(--ease);pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.cs{position:relative;display:inline-block;padding:var(--p)}
+.cs::before{content:"";position:absolute;inset:0;border:1px dashed var(--annotation);border-radius:2px}
+.cs img{display:block;height:64px}
+@media(max-width:1100px){.grid{--c:2!important}.explore{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+ .shell{display:block}
+ .side{position:sticky;top:0;z-index:5;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px 16px;gap:10px;border-right:0;border-bottom:1px solid var(--rule)}
+ .search{flex:1 1 160px}.side-foot{margin:0;flex:0 0 200px;padding:0}
+ .nav{flex:1 1 100%;display:flex;overflow-x:auto;gap:4px;scrollbar-width:none}
+ .nav h4{display:none}.nav ul{display:flex;flex:none;margin:0;gap:2px}.nav li{flex:none}.nav a{white-space:nowrap}
+ main{padding-top:36px}
+ .spec{grid-template-columns:1fr;gap:8px}
+}
+@media(max-width:600px){.grid{--c:1!important}.explore{grid-template-columns:1fr}.pair{grid-template-columns:1fr}table{font-size:13px}.wide{overflow-x:auto}.wide table{min-width:600px}.wide td.mono{white-space:nowrap}}
+</style>
+</head>
+<body class="ferry system">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ferry-grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComposite in="SourceGraphic" in2="g" operator="in"/></filter></svg>
+<div class="shell">
+<aside class="side">
+ <a class="brand" href="#home" aria-label="Ferry brand guide home"><img id="brandlogo" src="assets/logo/ferry-logo-dark.svg" alt="Ferry"><span>Brand guide</span></a>
+ <div class="search"><input id="q" type="search" placeholder="Search" aria-label="Search the guide"><kbd>⌘K</kbd></div>
+ <nav class="nav" id="nav"></nav>
+ <div class="side-foot"><div class="modes" role="group" aria-label="Colour mode"><button type="button" data-mode="system">Auto</button><button type="button" data-mode="light">Light</button><button type="button" data-mode="dark">Dark</button></div></div>
+</aside>
+<main id="main" tabindex="-1"><p class="lede">Loading the Ferry brand guide…</p></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const P='';
+const NAV=[
+ ['Overview',[['home','Home','start'],['rationale','Rationale','idea mark name stone sage'],['logo','Logo','mark wordmark svg png clear space'],['colour','Colour','palette tokens hex stone sage terracotta dusty blue dark'],['type','Type','fonts montagu slab figtree dm mono scale'],['iconography','Iconography','icons glyphs arrow alarm gauge lock'],['voice','Tone of voice','writing copy rules em dash']]],
+ ['Resources',[['illustration','Illustration','cutaway exploded isometric drawings'],['photography','Photography','photos plant in motion'],['figures','Live figures','interactive pointer hairline'],['templates','Templates','deck pptx letterhead docx case study linkedin business cards signature animation']]],
+ ['Build',[['components','Components','button badge card lift footer cta'],['agents','For agents','design.md ferry.css llms catalog prompt claude']]]
+];
+const TITLES=Object.fromEntries(NAV.flatMap(g=>g[1]).map(([k,t])=>[k,t]));
+const GROUP=Object.fromEntries(NAV.flatMap(g=>g[1].map(([k])=>[k,g[0]])));
+
+$('#nav').innerHTML=NAV.map(([g,items])=>`<h4>${g}</h4><ul>${items.map(([k,t,kw])=>`<li data-k="${k}" data-s="${(t+' '+kw).toLowerCase()}"><a href="#${k}">${t}</a></li>`).join('')}</ul>`).join('');
+
+/* files */
+const LOGOS=[
+ ['ferry-logo-dark','Logo','The default. Ink on stone, paper or white.','stone',['svg','png']],
+ ['ferry-logo-light','Logo, light','On ink, ink deep and photographs.','ink',['svg','png']],
+ ['ferry-logo-green','Logo, sage','One colour sage, for quiet placements such as the email signature.','stone',['svg','png']],
+ ['ferry-mark-dark','Mark','Where "ferry" is written nearby or space is tight.','stone',['svg']],
+ ['ferry-mark-light','Mark, light','The mark on dark grounds.','ink',['svg']],
+ ['ferry-mark-green','Mark, sage','One colour sage.','stone',['svg']]
+];
+const ICONS=['alarm','cursor','document','gauge','lock'];
+const CUT=['01','02','03','04','05','06','07','08','09','10','11'];
+const SEQ=['11-a','11-b','11-c'];
+const EXP=['01','02','03','04'];
+const PHOTOS=['01','02','03','04'];
+const FIGS=[['rack','Rack'],['cabinet','Cabinet'],['shredder','Shredder'],['survey','Survey'],['multitool','Multitool']];
+
+/* colour */
+const KEY=[
+ ['Stone','#F4F2EC','--canvas','The page. Most of every layout.'],
+ ['Ink','#2B2C30','--ink · --text-ink','Text, primary buttons, dark sections.'],
+ ['Sage','#5B6F53','--mark','Links, focus, the one signal.'],
+ ['Sage field','#A9B9A2','--footer-field · --mark-on-ink','The footer ground. The only sage text on ink.']
+];
+const SURF=[['Canvas','#F4F2EC','#2B2C30','--canvas','Page background'],['Card','#FFFFFF','#2B2C30','--surface-card','White on stone, no stroke. On ink: ink with a border'],['Paper','#FCFCF4','#464547','--surface-paper','Quiet raised surface'],['Sand','#E5DDD5','#464547','--surface-sand','Warm band behind card modules'],['Ink deep','#101319','#101319','--ink-deep','Deepest band, code, photographic ground']];
+const TEXT=[['Text','#2B2C30','#FCFCF4','--text-ink','All primary text'],['Muted','#615E5E','#D0CAC4','--text-muted','Standfirsts, captions, meta'],['Disabled','#98918C','#7D7875','--disabled','Disabled and placeholders only'],['Rule','#ECE9E4','#464547','--rule','Hairlines between rows'],['Border','#D0CAC4','#7D7875','--border','Card borders on ink, secondary buttons'],['Border strong','#B3AAA3','#98918C','--border-strong','Inputs, blockquote rules']];
+const SIG=[['Action','#2B2C30','#FCFCF4','--action','Primary button at rest'],['Action hover','#5B6F53','#A9B9A2','--action-hover','Primary button on hover and focus'],['Mark','#5B6F53','#A9B9A2','--mark','Text links, active nav, focus rings'],['Mark strong','#41503A','#DEE6DB','--mark-strong','Pressed and link hover'],['Brand field','#748B6A','#748B6A','--brand-field','Large flat colour and chart series 1. Never text'],['Mark wash','#EFF3ED','#2D3928','--mark-wash','Badge ground, note callout'],['Annotation','#A46F51','#C8A692','--annotation','Figure numbers, margin notes, 18px and up'],['Annotation strong','#83583F','#C8A692','--annotation-strong','Annotation at body size'],['Note wash','#F6EEEA','#3F2D22','--note-wash','Caveat callout, caption strip'],['Data','#617E94','#9DB0BE','--data','Charts and diagrams only'],['Error','#9B3A2A','#9B3A2A','--state-error','Form errors and destructive actions only']];
+const RAMPS={stone:['#FCFCF4','#F4F2EC','#ECE9E4','#D0CAC4','#B3AAA3','#98918C','#7D7875','#615E5E','#464547','#2B2C30','#101319'],sage:['#F8FAF7','#EFF3ED','#DEE6DB','#C6D2C1','#A9B9A2','#91A389','#748B6A','#5B6F53','#41503A','#2D3928','#1D241A'],terracotta:['#FBF8F6','#F6EEEA','#ECDDD5','#DCC5B7','#C8A692','#B78A71','#A46F51','#83583F','#5C3F2E','#3F2D22','#271C17'],'dusty blue':['#F7F9FA','#ECF0F3','#D9E1E7','#BECBD5','#9DB0BE','#7E97A9','#617E94','#4C6475','#374753','#283239','#1A1F23']};
+const STEPS=[50,100,200,300,400,500,600,700,800,900,950];
+
+/* type */
+const TYPE=[
+ ['Display','ferry-display','Montagu Slab 400 · 48/48 · -0.04em','The applied AI laboratory for industrial operations.'],
+ ['Heading','ferry-h1','Montagu Slab 400 · 40/40 · -0.043em','Our approach'],
+ ['Title','ferry-h2','Montagu Slab 500 · 32/35 · -0.03em','Bring every constraint into view.'],
+ ['Card title','ferry-h3','Montagu Slab 500 · 24/29 · -0.04em','Ferry for Supply Chains'],
+ ['Lead','ferry-lead','Figtree 400 · 22/31','Bringing frontier intelligence into the physical world, expanding what industrial teams can understand, decide and achieve.'],
+ ['Body','ferry-body','Figtree 400 · 18/26','Ferry connects disparate systems, giving agents access to the data and engineering knowledge behind every operation.'],
+ ['Small','ferry-small','Figtree 400 · 15/22','Security and compliance'],
+ ['Label','ferry-label','DM Mono 400 · 11 · caps · 0.02em','Solutions'],
+ ['Action','ferry-cta','DM Mono 500 · 14 · caps · 0.043em','Explore']
+];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dark=()=>document.body.classList.contains('dark')||(!document.body.classList.contains('light')&&matchMedia('(prefers-color-scheme: dark)').matches);
+const head=(k,lede)=>`<div class="crumb">${GROUP[k]}</div><h1 class="ferry-display">${TITLES[k]}</h1><p class="lede">${lede}</p>`;
+const sec=(t,sub,body)=>`<section class="s"><h2 class="ferry-h2">${t}</h2>${sub?`<p class="sub">${sub}</p>`:''}${body}</section>`;
+const btn=(path,label)=>`<a class="act" href="${path}" download data-dl="${path}">↓ ${label}</a>`;
+const copyBtn=(path,label='Copy SVG')=>`<button class="act" type="button" data-copy="${path}">${label}</button>`;
+const tile=(img,ground,name,note,acts,ar,cls='')=>`<div class="tile"><div class="plate ${ground} ${cls}" style="--ar:${ar||'16/10'}"><img src="${img}" alt="${esc(name)}" loading="lazy"></div><h3>${esc(name)}</h3>${note?`<p>${note}</p>`:''}<div class="acts">${acts}</div></div>`;
+const rules=a=>`<ul class="rules">${a.map(r=>`<li>${r}</li>`).join('')}</ul>`;
+const swRow=(rows)=>`<div class="wide"><table><thead><tr><th>Name</th><th>Light</th><th>Dark</th><th>Token</th><th>Use</th></tr></thead><tbody>${rows.map(([n,l,d,t,u])=>`<tr><td>${n}</td><td class="mono"><span class="chip" style="background:${l}"></span>${l}</td><td class="mono"><span class="chip" style="background:${d}"></span>${d}</td><td class="mono">${t}</td><td>${u}</td></tr>`).join('')}</tbody></table></div>`;
+
+const PAGES={
+home:()=>`<div class="crumb">Overview</div><h1 class="ferry-display">Ferry Brand Guide</h1>
+<p class="lede">The logo, colour, type, drawings, photography and components for anything made for Ferry, the applied AI laboratory for industrial operations.</p>
+<div class="qs"><div class="ferry-label" style="color:#B3AAA3;margin-bottom:10px">Quick start</div><pre>Making something for Ferry with Claude, ChatGPT, v0 or Cursor? Start the chat with this prompt.
+
+Read https://brand.deployferry.io/design.md and follow it for anything you design or write for Ferry.</pre><div class="acts"><button class="act" type="button" data-text="Read https://brand.deployferry.io/design.md and follow it for anything you design or write for Ferry.">Copy prompt</button><a class="act" href="#agents">More for agents</a></div></div>
+${sec('Explore','',`<div class="explore">${[
+ ['logo','<img src="assets/logo/ferry-logo-dark.svg" alt="" style="max-width:56%">','stone','The mark and wordmark in three colourways, and the mark alone.'],
+ ['colour',`<div style="display:flex;width:100%;height:100%">${['#F4F2EC','#ECE9E4','#2B2C30','#5B6F53','#A9B9A2','#A46F51'].map(c=>`<span style="flex:1;background:${c}"></span>`).join('')}</div>`,'','Stone canvas, ink text and one sage signal, as tokens for light and dark.'],
+ ['type','<span style="font:400 64px/1 var(--font-slab);letter-spacing:-.04em;color:#2B2C30">Aa</span><span style="position:absolute;right:14px;bottom:12px;font:400 11px var(--font-mono);color:#615E5E">FIGTREE · DM MONO</span>','stone','Montagu Slab for headings, Figtree for reading, DM Mono for labels.'],
+ ['iconography','<img src="assets/icons/ferry-icon-gauge-preview.webp" alt="" style="max-height:66%">','ground','Five drawn icons and the four interface glyphs.'],
+ ['illustration','<img src="assets/illustrations/ferry-illustration-cutaway-05-preview.webp" alt="" style="max-height:80%">','ground','Isometric cutaways and exploded views, like a service manual.'],
+ ['photography','<img src="assets/photography/ferry-photography-in-motion-02-preview.webp" alt="" style="width:100%;height:100%;max-width:none;max-height:none;object-fit:cover">','','Real plants, people in motion.'],
+ ['figures','<img src="assets/illustrations/ferry-illustration-cutaway-03-preview.webp" alt="" style="max-height:70%">','ground','The drawings as live HTML that react to the pointer.'],
+ ['components','<span class="ferry-btn" style="pointer-events:none">Talk to us</span>','stone','Button, badge, card, text action and the lift hover.'],
+ ['templates','<span style="font:500 26px/1.1 var(--font-slab);color:#2B2C30;letter-spacing:-.03em;text-align:center">Decks, documents<br>and posts</span>','stone','Where the PowerPoint, Word and InDesign templates live.']
+].map(([k,vis,g,p])=>`<a class="ex" href="#${k}"><div class="plate ${g}">${vis}</div><h3>${TITLES[k]}</h3><p>${p}</p></a>`).join('')}</div>`)}`,
+
+rationale:()=>`${head('rationale','Why Ferry looks and sounds the way it does. Every rule in this guide comes back to one of these.')}
+${sec('Ferry carries the work across','','<p class="ferry-body">Ferry brings frontier intelligence onto the plant floor. The mark says it in two parts: a pair of brackets, the software, and a boat with its wake, the work moving from one side to the other. When it animates, the brackets draw first and the boat slides out from behind them.</p><div class="plate stone" style="--ar:21/7;margin-top:18px"><img src="assets/logo/ferry-mark-dark.svg" alt="The Ferry mark" style="max-height:46%"></div>')}
+${sec('Stone, ink and one sage part','','<p class="ferry-body">The ground is warm stone, the colour of a plant floor and a manual\'s paper. Type is ink. Sage is the signal: the link you can press, the focus ring, the one part in a drawing that matters. Terracotta is the engineer\'s pencil, used for notes and figure numbers. Dusty blue is kept for data.</p>')}
+${sec('Drawn like a service manual','','<p class="ferry-body">Ferry explains machines, so it draws them the way engineers do: isometric, outlined, opened up in cutaways and pulled apart in exploded views. The drawings show we understand what is inside the equipment, not just the dashboards on top of it.</p><div class="plate ground" style="--ar:21/8;margin-top:18px"><img src="assets/illustrations/ferry-illustration-exploded-03-preview.webp" alt="Exploded view of a production cell" style="max-height:86%"></div>')}
+${sec('Real floors, real people','','<p class="ferry-body">Photography shows working plants with the people who run them, caught in motion. Nobody poses, nothing glows.</p>')}
+${sec('Plain words','','<p class="ferry-body">Ferry writes like an engineer who has spent time on the floor: short, concrete, sure. It names plants, shifts and constraints, and leaves the hype out.</p>')}`,
+
+logo:()=>`${head('logo','Two brackets and a boat, beside the lower case wordmark. Use these files; never redraw the logo or export it from a screenshot.')}
+${sec('Files','SVG for anything on screen. The PNGs are transparent and 1200px wide. The mark files are cut from the official logo SVGs, unchanged.',`<div class="grid" style="--c:3">${LOGOS.map(([f,n,note,g,fm])=>tile(`assets/logo/${f}.svg`,g,n,note,copyBtn(`assets/logo/${f}.svg`)+fm.map(x=>btn(`assets/logo/${f}.${x}`,x.toUpperCase())).join(''),'16/10')).join('')}</div>`)}
+${sec('Clear space'+P,'Keep space equal to the height of the "f" on every side. Nothing else enters that box.','<div class="plate stone" style="--ar:21/7"><span class="cs" style="--p:26px"><img src="assets/logo/ferry-logo-dark.svg" alt="Ferry logo with its clear space"></span></div>')}
+${sec('Rules','',rules([
+ '<b>Ink on light, light on dark.</b> The sage logo is for one-colour placements such as the email signature, on stone or white.',
+ '<b>The wordmark is lower case.</b> In text, write the name "Ferry".',
+ `<b>Minimum size</b> 72px wide on screen. Below that, use the mark alone. ${P}`,
+ '<b>Never</b> recolour, outline, rotate, stretch, add a shadow or set the mark beside another typeface.',
+ '<b>Never</b> place it on a busy part of a photograph. Move it to clear ground.',
+ '<b>On the website</b> the logo is the FerryLogo component: it links home, replays the mark on hover and offers SVG and PNG on right-click.'
+]))}`,
+
+colour:()=>`${head('colour','Stone is the page, ink is the contrast, sage is the signal. Use the token names; hex values are for tools that cannot read CSS.')}
+${sec('Key colours','',`<div class="grid" style="--c:4">${KEY.map(([n,h,t,u])=>`<div><div class="sw" style="background:${h}"></div><div class="swl"><b>${n}</b><span class="hex">${h}</span></div><div class="tok">${t}</div><p class="ferry-small" style="margin:6px 0 0">${u}</p></div>`).join('')}</div>`)}
+${sec('Surfaces','',swRow(SURF))}
+${sec('Text and lines','',swRow(TEXT))}
+${sec('Signals','',swRow(SIG))}
+${sec('Palette','The ramps behind the tokens. Use a ramp step only to define a new semantic token, never directly in a layout.',`<div class="wide">${Object.entries(RAMPS).map(([n,r])=>`<div style="margin-bottom:14px"><div class="ferry-label" style="color:var(--text-muted);margin-bottom:6px">${n}</div><div style="display:grid;grid-template-columns:repeat(11,minmax(44px,1fr));gap:4px">${r.map((h,i)=>`<div title="${n} ${STEPS[i]} ${h}"><div style="height:44px;border-radius:3px;background:${h};box-shadow:0 0 0 1px var(--rule)"></div><div class="hex" style="margin-top:4px;font-size:10px">${STEPS[i]}</div></div>`).join('')}</div></div>`).join('')}</div>`)}
+${sec('Rules','',rules([
+ '<b>Most of any layout is stone.</b> Ink sections mark a change of pace; the footer is the sage field.',
+ '<b>Sage is never body text on light.</b> It is for links, focus and the one part in a drawing. On ink, only <code>--mark-on-ink</code> may be text.',
+ '<b>Terracotta annotates.</b> Figure numbers, notes and the hover shadow on light grounds. Never a button, background or heading.',
+ '<b>Dusty blue is data.</b> Charts and diagrams only. Chart series 1 is <code>--brand-field</code>.',
+ '<b>No gradients</b>, except the fade under a pinned bar.',
+ '<b>Dark is ink</b> <code>#2B2C30</code>, never pure black or navy. The dark column above is read from the website\'s ink sections.'
+]))}`,
+
+type:()=>`${head('type','Montagu Slab for headings, Figtree for reading, DM Mono for the small machine parts. All three are free on Google Fonts.')}
+${sec('Scale','The sizes the website uses. Shrink display sizes on phones with the clamp in ferry.css, never below 30px.',TYPE.map(([n,c,m,s])=>`<div class="spec"><div><div style="font:500 15px var(--font-sans)">${n}</div><div class="meta">${m}<br>.${c}</div></div><div class="${c}" ${c==='ferry-cta'?'role="presentation"':''}>${s}</div></div>`).join(''))}
+${sec('Families','',`<div class="grid" style="--c:3">${[['Montagu Slab','var(--font-slab)','Headings, titles, statements. 400 for large sizes, 500 at 32px and under.','https://fonts.google.com/specimen/Montagu+Slab'],['Figtree','var(--font-sans)','Leads, body, captions, links.','https://fonts.google.com/specimen/Figtree'],['DM Mono','var(--font-mono)','Labels, nav, badges, buttons, chart ticks. Always caps, always small.','https://fonts.google.com/specimen/DM+Mono']].map(([n,f,u,l])=>`<div class="tile"><div class="plate stone" style="--ar:16/9"><span style="font:400 56px/1 ${f};color:#2B2C30;letter-spacing:${f.includes('slab')?'-.04em':'0'}">Ag</span></div><h3>${n}</h3><p>${u}</p><div class="acts"><a class="act" href="${l}" target="_blank" rel="noopener">Google Fonts</a></div></div>`).join('')}</div>`)}
+${sec('Rules','',rules([
+ '<b>Sentence case</b> for headings and body. Capitals only in the mono label and action styles.',
+ '<b>Statements end with a full stop</b> ("Bring every constraint into view."). Names don\'t ("Ferry for Operations").',
+ '<b>No emphasis.</b> No italics, bold or colour to stress a word.',
+ '<b>Never mono for a heading, never slab for body.</b>',
+ '<b>Line length</b>: body 40rem, lead 36rem.'
+]))}`,
+
+iconography:()=>`${head('iconography','Ferry draws its icons in the same isometric style as its illustrations, and uses four typographic glyphs in the interface. There is no icon library.')}
+${sec('Drawn icons','Heavy outline, one sage part, light from the upper left. Use one icon per idea, at 96px or larger, beside the words it stands for.',`<div class="grid" style="--c:5">${ICONS.map(i=>tile(`assets/icons/ferry-icon-${i}-preview.webp`,'ground',i[0].toUpperCase()+i.slice(1),'',btn(`assets/icons/ferry-icon-${i}.webp`,'WebP'),'1/1')).join('')}</div>`)}
+${sec('Interface glyphs','The site\'s controls use DM Mono characters, set in the text colour. They are type, so they scale and recolour with the label.',`<div class="grid" style="--c:4">${[['→','Go','Calls to action, buttons, cards'],['↓','Scroll','The scroll cue under a hero'],['+','Open','A closed step or accordion row'],['×','Close','An open step, a dialog']].map(([g,n,u])=>`<div class="tile"><div class="plate stone" style="--ar:16/10"><span style="font:400 48px/1 var(--font-mono);color:#2B2C30">${g}</span></div><h3>${n}</h3><p>${u}</p><div class="acts"><button class="act" type="button" data-text="${g}">Copy glyph</button></div></div>`).join('')}</div>`)}
+${sec('Rules','',rules([
+ '<b>An icon names a thing.</b> It never decorates a heading or fills space.',
+ '<b>Never recolour</b> a drawn icon or move its sage to another part.',
+ '<b>New icons</b> are drawn in this style by the Ferry design team, never taken from a stock set.'
+]))}`,
+
+voice:()=>`${head('voice','Ferry writes like an engineer who has spent time on the floor. Short, concrete, sure.')}
+${sec('Principles','',rules([
+ '<b>Name real things.</b> Plants, sites, shifts, constraints, materials, capacity.',
+ '<b>One idea per sentence.</b> Cut adjectives before cutting facts.',
+ '<b>Say what the reader can do.</b> "Investigate complex questions in minutes", not "unlock insights".',
+ '<b>Respect the people on the floor.</b> Ferry works alongside them; it does not replace them.'
+]))}
+${sec('Rules from the website review','Signed off in the October 2026 review. They apply to every page and every component.',rules([
+ '<b>No em dashes.</b> Rewrite with a comma or a full stop.',
+ '<b>No leading zeros.</b> "1", never "01", including step numbers and auto-numbering.',
+ '<b>No eyebrow labels over sections.</b> Exceptions: Data / Workflows / Agents on the Platform Mainframe section, and the "Mission statement" label.',
+ '<b>Deployment has two stages</b>: Proof of Concept and Deployment. It appears on Operations and Supply Chain only.',
+ '<b>Each page gets its own images.</b> Never reuse an image across pages.'
+]))}
+${sec('This, not that','',[
+ ['Bring every constraint into view.','Unlock end-to-end visibility across your value chain with AI.'],
+ ['Pursue the questions there was never time to ask.','Revolutionise decision-making with cutting-edge analytics.'],
+ ['Ferry connects disparate systems, giving agents access to the data and engineering knowledge behind every operation.','Ferry seamlessly integrates with your tech stack — no rip and replace needed!']
+].map(([y,n])=>`<div class="pair" style="margin-bottom:16px"><div class="say"><span class="ferry-label">Ferry</span><p>${y}</p></div><div class="say no"><span class="ferry-label">Not Ferry</span><p>${n}</p></div></div>`).join(''))}`,
+
+illustration:()=>`${head('illustration','Isometric technical drawings in the style of a service manual. Warm white faces, taupe and ink shade, one part in sage, light from the upper left.')}
+${sec('Cutaways','Open a machine to show where something happens inside. Use beside text about a process or a system.',`<div class="grid" style="--c:3">${CUT.map(n=>tile(`assets/illustrations/ferry-illustration-cutaway-${n}-preview.webp`,'ground','Cutaway '+(+n),'',btn(`assets/illustrations/ferry-illustration-cutaway-${n}.webp`,'WebP'),'4/3')).join('')}</div>`)}
+${sec('Build sequence','Cutaway 11 in three steps, for a slide or scroll sequence that assembles the machine.',`<div class="grid" style="--c:3">${SEQ.map((n,i)=>tile(`assets/illustrations/ferry-illustration-cutaway-${n}-preview.webp`,'ground','Step '+(i+1),'',btn(`assets/illustrations/ferry-illustration-cutaway-${n}.webp`,'WebP'),'4/3')).join('')}</div>`)}
+${sec('Exploded views','Pull a system apart to show its parts and how they fit. Use beside text about integration or building.',`<div class="grid" style="--c:2">${EXP.map(n=>tile(`assets/illustrations/ferry-illustration-exploded-${n}-preview.webp`,'ground','Exploded '+(+n),'',btn(`assets/illustrations/ferry-illustration-exploded-${n}.webp`,'WebP'),'16/10')).join('')}</div>`)}
+${sec('Rules','',rules([
+ '<b>Show the object whole.</b> Never crop through it, tile it, mask it or set text over it.',
+ '<b>One sage part.</b> Never recolour a drawing to match a section.',
+ '<b>On a plate</b> of stone 200 <code>#ECE9E4</code> or on the canvas. On ink, put the drawing on a stone plate with the 4px radius.',
+ '<b>No text, gradients or glow</b> inside a drawing. Labels go in HTML beside it.'
+]))}`,
+
+photography:()=>`${head('photography','Working plants with the people who run them, caught in motion. Portrait 4:5, warm industrial light, nothing posed.')}
+${sec('In motion','',`<div class="grid" style="--c:2">${PHOTOS.map(n=>tile(`assets/photography/ferry-photography-in-motion-${n}-preview.webp`,'','In motion '+(+n),'',btn(`assets/photography/ferry-photography-in-motion-${n}.jpg`,'JPG'),'4/5','full')).join('')}</div>`)}
+${sec('Rules'+P,'',rules([
+ '<b>One large image</b> beside a heading, or a full-bleed band. Never a grid of thumbnails, never under body copy.',
+ '<b>Keep the movement.</b> The blur is the point: the plant is running.',
+ '<b>Not Ferry</b>: stock offices, people at laptops, glowing data, robots with faces, blue tech grading.'
+]))}`,
+
+figures:()=>`${head('figures','The drawings as live HTML. Each one reacts to the pointer and settles when it leaves. Built with the /ferry-figure skill on the Hairline engine.')}
+${sec('Figures','Move the pointer over a figure. On the website they are placed with the FerryFigure component.',`<div class="grid" style="--c:2">${FIGS.map(([f,n])=>`<div class="tile"><iframe class="fig" src="figures/ferry-${f}.html?embed&theme=${dark()?'dark':'light'}" title="${n}, live figure" loading="lazy"></iframe><h3>${n}</h3><div class="acts">${btn(`figures/ferry-${f}.html`,'HTML')}</div></div>`).join('')}</div>`)}
+${sec('Rules','',rules([
+ '<b>Web pages only</b>, one live figure per screen. Slides, PDFs and email use the still drawings.',
+ '<b>Sage stays on one part</b> and never follows the pointer.',
+ '<b>Two outline weights</b>: heavy for icon-sized objects, fine for detailed ones.'
+]))}`,
+
+templates:()=>`${head('templates','Start from these files instead of building a layout. They live in the Ferry Brand assets folder; ask the design team for access.')}
+${sec('Files','',`<div class="wide"><table><thead><tr><th>Template</th><th>Format</th><th>Folder</th><th>Use</th></tr></thead><tbody>${[
+ ['Deck template 1','PowerPoint, 13 MB','Deck templates','Sales and partner decks'],['Deck template 2','PowerPoint, 38 MB','Deck templates','Longer decks with more layouts'],['Case study','PowerPoint, 19 MB','Case Study','Customer stories'],['Document A and B','Word and Google Docs','Letterhead','Letters, proposals, reports'],['LinkedIn post','PowerPoint, 14 MB','Linkedin post','Square and portrait posts'],['LinkedIn banner','PowerPoint, 2 MB','Linkedin Profile','Company and personal banners'],['Business cards','InDesign and PDF','Business Cards','Print'],['Email signature','HTML generator','Email signature','Fill in your details, copy into your mail app'],['Conveyor belt 1 and 2','MP4 video','Animation','Looping brand motion for screens and social']
+].map(r=>`<tr>${r.map((c,i)=>`<td${i?'':' style="font-weight:500"'}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`)}
+<p class="note" style="margin-top:22px">These files are not copied into this guide: decks and video are large, and they change often. The folder is the source.</p>`,
+
+components:()=>`${head('components','The parts the website is built from, drawn here with ferry.css. On the site they are Framer code components: Button, Badge, CaseStudyCard, FerryMotion, Footer.')}
+${sec('Button','An ink pill with the label in mono capitals and a trailing arrow. Hover turns it sage. Secondary is outlined; plain drops the arrow.',`<div class="demo"><a class="ferry-btn" href="#components">Talk to us</a><a class="ferry-btn ferry-btn--secondary" href="#components">See how we work</a><a class="ferry-btn ferry-btn--plain" href="#components">Send</a></div><div class="demo on-ink" style="margin-top:12px"><a class="ferry-btn" href="#components">Talk to us</a><a class="ferry-btn ferry-btn--secondary" href="#components">See how we work</a></div><pre class="code">${esc('<a class="ferry-btn" href="/talk-with-us">Talk to us</a>\n<a class="ferry-btn ferry-btn--secondary" href="/how-we-work">See how we work</a>')}</pre>`)}
+${sec('Text action','For the call at the foot of a card or section.',`<div class="demo"><a class="ferry-cta" href="#components">Explore</a><a class="ferry-cta" href="#components">Read our research</a></div><div class="demo on-ink" style="margin-top:12px"><a class="ferry-cta" href="#components">Explore</a></div><pre class="code">${esc('<a class="ferry-cta" href="/research">Read our research</a>')}</pre>`)}
+${sec('Badge','Sage wash pill for a status or a category. Not for section labels.',`<div class="demo"><span class="ferry-badge">Investigating</span><span class="ferry-badge">Coordinating</span></div><div class="demo on-ink" style="margin-top:12px"><span class="ferry-badge">Deployment</span></div><pre class="code">${esc('<span class="ferry-badge">Investigating</span>')}</pre>`)}
+${sec('Card and lift','White on stone with no stroke; ink with a hairline on ink. When the whole card is a link, add ferry-lift: it rises 4px over a grainy shadow, terracotta on light, sage on ink. Hover over them.',`<div class="grid" style="--c:2"><a class="ferry-card ferry-lift" href="#components" style="text-decoration:none;display:flex;flex-direction:column;gap:14px"><h3 class="ferry-h3">Ferry for Operations</h3><p class="ferry-small" style="margin:0">Connect every site, system and shift. Agentic reasoning over entire operations.</p><span class="ferry-cta">Explore</span></a><div class="on-ink" style="padding:20px;border-radius:var(--radius)"><a class="ferry-card ferry-lift" href="#components" style="text-decoration:none;display:flex;flex-direction:column;gap:14px"><h3 class="ferry-h3">Research</h3><p class="ferry-small" style="margin:0">How we think about the hardest problems in industrial AI.</p><span class="ferry-cta">Read our research</span></a></div></div><pre class="code">${esc('<a class="ferry-card ferry-lift" href="/operations">…</a>\n<!-- the lift needs the grain filter once per page: see index.html -->')}</pre>`)}
+${sec('Footer','The sage field with link columns headed by mono labels.',`<div class="ferry-footer-field" style="padding:40px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:24px">${[['Solutions',['Ferry for Operations','Ferry for Supply Chains','Platform']],['Company',['Mission statement','Customer stories','Research']],['Get started',['Contact','How we work','Security & compliance']],['Legal',['Privacy policy','Terms of use','Cookie settings']]].map(([h,l])=>`<div><div class="ferry-label" style="font-weight:500;margin-bottom:12px">${h}</div>${l.map(x=>`<div style="font:400 15px/2 var(--font-sans);color:#41503A">${x}</div>`).join('')}</div>`).join('')}</div>`)}
+${sec('Motion','',rules([
+ '<b>Rise once.</b> Things rise and fade in as they scroll into view, staggered 0.25 to 1.25s, eased out. Headings mask-rise line by line.',
+ '<b>Native scroll</b> on content pages: no snapping, no wheel takeover. Only the homepage sequence pins.',
+ '<b>Reduced motion</b> shows the final state at once.'
+]))}`,
+
+agents:()=>`${head('agents','Everything an AI tool needs to make on-brand work. Every file lives at brand.deployferry.io, so an agent can read it by URL. Where a tool cannot browse, attach design.md and ferry.css instead.')}
+${sec('Quick start','',`<div class="qs" style="margin-top:0"><pre>Read https://brand.deployferry.io/design.md and follow it for anything you design or write for Ferry.</pre><div class="acts"><button class="act" type="button" data-text="Read https://brand.deployferry.io/design.md and follow it for anything you design or write for Ferry.">Copy prompt</button>${copyBtn('design.md','Copy design.md')}${copyBtn('ferry.css','Copy ferry.css')}</div></div>`)}
+${sec('Files','',`<div class="wide"><table><thead><tr><th>File</th><th>What it is</th><th></th></tr></thead><tbody>${[['design.md','The rules: brand, colour, type, imagery, components, writing','md'],['ferry.css','Tokens for light and dark, type and component classes','css'],['llms.txt','A map of this guide for agents','txt'],['catalog.json','Every file with its path and use','json']].map(([f,u])=>`<tr><td class="mono"><a href="${f}">brand.deployferry.io/${f}</a></td><td>${u}</td><td style="text-align:right;white-space:nowrap">${copyBtn(f,'Copy')} ${btn(f,'File')}</td></tr>`).join('')}</tbody></table></div>`)}
+${sec('design.md','',`<div class="doc" id="mdview">Loading…</div>`)}`
+};
+
+/* routing */
+const main=$('#main');
+function show(){
+ const k=(location.hash.slice(1)||'home');const key=PAGES[k]?k:'home';
+ main.innerHTML=PAGES[key]();
+ document.title=(key==='home'?'':TITLES[key]+' · ')+'Ferry Brand Guide';
+ document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+key));
+ if(key==='agents')fetch('design.md').then(r=>r.text()).then(t=>{const d=$('#mdview');if(d)d.textContent=t}).catch(()=>{});
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',show);
+
+/* theme follows the viewer's data-theme */
+let mode='system';try{mode=localStorage.getItem('ferry-mode')||'system'}catch(e){}
+function theme(){const t=mode==='system'?document.documentElement.getAttribute('data-theme'):mode;const b=document.body.classList;b.toggle('dark',t==='dark');b.toggle('light',t==='light');document.querySelectorAll('.modes button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.mode===mode));$('#brandlogo').src='assets/logo/ferry-logo-'+(dark()?'light':'dark')+'.svg';document.querySelectorAll('iframe.fig').forEach(f=>{const u=f.src.replace(/theme=\w+/,'theme='+(dark()?'dark':'light'));if(u!==f.src)f.src=u})}
+const themeObs=new MutationObserver(theme);themeObs.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',theme);
+
+/* search */
+const q=$('#q');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();document.querySelectorAll('#nav li').forEach(li=>li.hidden=!!v&&!li.dataset.s.includes(v))});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){const li=[...document.querySelectorAll('#nav li')].find(l=>!l.hidden);if(li){location.hash=li.dataset.k;q.value='';q.dispatchEvent(new Event('input'));q.blur()}}if(e.key==='Escape'){q.value='';q.dispatchEvent(new Event('input'));q.blur()}});
+addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();q.focus()}});
+
+/* copy and download */
+const toast=$('#toast');let tt;
+function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),1800)}
+const cache={};
+['design.md','ferry.css','llms.txt','catalog.json',...LOGOS.map(l=>`assets/logo/${l[0]}.svg`)].forEach(p=>fetch(p).then(r=>r.ok?r.text():null).then(t=>{if(t)cache[p]=t}).catch(()=>{}));
+let downloads=null;
+if(window.claude&&claude.use)claude.use('downloads').then(d=>{downloads=d}).catch(()=>{});
+document.addEventListener('click',async e=>{
+ const c=e.target.closest('[data-copy],[data-text]');
+ if(c){const txt=c.dataset.text??cache[c.dataset.copy];if(txt==null){say('Still loading, try again');return}
+  try{await navigator.clipboard.writeText(txt);say('Copied')}catch(err){say('Copy was blocked here')}return}
+ const d=e.target.closest('[data-dl]');
+ if(d&&downloads){e.preventDefault();const p=d.dataset.dl;
+  try{const b=await (await fetch(p)).blob();await downloads.save({filename:p.split('/').pop(),data:b});say('Saved')}
+  catch(err){if(err&&err.code==='declined')return;window.open(p,'_blank','noopener')}}
+});
+
+document.querySelector('.modes').addEventListener('click',e=>{const x=e.target.closest('[data-mode]');if(!x)return;mode=x.dataset.mode;try{localStorage.setItem('ferry-mode',mode)}catch(err){}theme()});
+theme();show();
+}
+</script>
+</body>
+</html>
